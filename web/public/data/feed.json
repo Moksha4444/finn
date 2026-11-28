@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-28T17:09+05:30",
+ "generated_at": "2026-11-29T02:25+05:30",
  "window": [
-  "2026-10-29",
-  "2026-11-28"
+  "2026-10-30",
+  "2026-11-29"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     1197.6
-    ],
     [
      "2026-09-29",
      1182.0
@@ -206,10 +202,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     719.05
-    ],
     [
      "2026-09-29",
      722.7
@@ -382,10 +374,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     2070.7
-    ],
-    [
      "2026-09-29",
      2032.4
     ],
@@ -557,10 +545,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     1771.4
-    ],
-    [
      "2026-09-29",
      1771.2
     ],
@@ -728,10 +712,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     265.2
-    ],
-    [
      "2026-09-29",
      265.1
     ],
@@ -898,10 +878,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     3766.4
-    ],
     [
      "2026-09-29",
      3749.1
@@ -1074,10 +1050,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     1838.0
-    ],
-    [
      "2026-09-29",
      1865.0
     ],
@@ -1249,10 +1221,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     12008.0
-    ],
-    [
      "2026-09-29",
      11877.0
     ],
@@ -1419,10 +1387,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     985.0
-    ],
     [
      "2026-09-29",
      973.8
@@ -1595,10 +1559,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     2420.0
-    ],
-    [
      "2026-09-29",
      2415.0
     ],
@@ -1770,10 +1730,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     2626.0
-    ],
-    [
      "2026-09-29",
      2635.0
     ],
@@ -1940,10 +1896,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     330.95
-    ],
     [
      "2026-09-29",
      327.85
@@ -2112,10 +2064,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     13640.0
-    ],
-    [
      "2026-09-29",
      13250.0
     ],
@@ -2283,10 +2231,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     5328.5
-    ],
-    [
      "2026-09-29",
      5162.0
     ],
@@ -2453,10 +2397,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     8191.0
-    ],
     [
      "2026-09-29",
      8102.5
@@ -2629,10 +2569,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     361.9
-    ],
-    [
      "2026-09-29",
      359.0
     ],
@@ -2804,10 +2740,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     453.5
-    ],
-    [
      "2026-09-29",
      452.55
     ],
@@ -2975,10 +2907,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     1289.0
-    ],
-    [
      "2026-09-29",
      1261.9
     ],
@@ -3145,10 +3073,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-28",
-     509.0
-    ],
     [
      "2026-09-29",
      519.7
@@ -3321,10 +3245,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-28",
-     1550.8
-    ],
-    [
      "2026-09-29",
      1529.0
     ],
@@ -3489,10 +3409,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-09-28",
-   22780.25
-  ],
   [
    "2026-09-29",
    22716.2
@@ -4250,364 +4166,6 @@
    "collapsed": false
   },
   {
-   "id": "106835025",
-   "symbol": "DEEPAKNTR",
-   "name": "Deepak Nitrite Ltd",
-   "filed": "2026-10-29T18:41",
-   "subject": "Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026183918_NSE-29-10-2026-bm-ufr.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 2.91,
-    "nifty_pct": 0.51,
-    "excess_pct": 2.41,
-    "vol_ratio": 24.07
-   },
-   "score": 450,
-   "reason": "Ranked high: results · 24.1× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834505",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:32",
-   "subject": "Trent Limited has informed the Exchange about Retirement of Mr. Noel N Tata as the Chairman",
-   "headline": null,
-   "note": null,
-   "category": "management_change",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163122_AppointmentofDirector.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "appointed",
-      "role": "Chairman Emeritus",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Bahram Vakil",
-      "change": "appointed",
-      "role": "Chairman",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Rajiv Dube",
-      "change": "appointed",
-      "role": "Additional Director (Non-Executive, Non-Independent)",
-      "effective": "30th October 2026",
-      "bio": "Currently, Mr. Dube is an Independent Director on Boards, an advisory board member and professor of practice at the Deakin Business School, Melbourne and a senior advisor to firms in India and Australia. Over 40 years of multi-sector experience, having served at the highest echelons of two Indian conglomerates - Tata and Aditya Birla. An engineer and a post-graduate in Business Management.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Ms. Kalpana Merchant",
-      "change": "appointed",
-      "role": "Additional Director and Independent Director",
-      "effective": "30th October 2026",
-      "bio": "She has been associated with, and has been a partner at, Kanga & Co., AZB & Partners and Jerome Merchant + Partners. Over 45 years of experience in the legal profession. She holds a Bachelor of Laws degree and a Bachelor of Arts degree with a major in Psychology and is a qualified solicitor.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "retired",
-      "role": "Chairman and Director",
-      "effective": "11th November 2026",
-      "bio": null,
-      "bio_page": null,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: management change · +5.4% (+4.9% vs Nifty) · 3.9× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834503",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:32",
-   "subject": "Trent Limited has informed the Exchange regarding Appointment of Mr Rajiv Dube as Non- Executive Director of the company w.e.f. October 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "management_change",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163044_AppointmentofDirector.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "appointed",
-      "role": "Chairman Emeritus",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Bahram Vakil",
-      "change": "appointed",
-      "role": "Chairman",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Rajiv Dube",
-      "change": "appointed",
-      "role": "Additional Director (Non-Executive, Non-Independent)",
-      "effective": "30th October 2026",
-      "bio": "Currently, Mr. Dube is an Independent Director on Boards, an advisory board member and professor of practice at the Deakin Business School, Melbourne and a senior advisor to firms in India and Australia. Over 40 years of multi-sector experience, having served at the highest echelons of two Indian conglomerates - Tata and Aditya Birla. An engineer and a post-graduate in Business Management.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Ms. Kalpana Merchant",
-      "change": "appointed",
-      "role": "Additional Director and Independent Director",
-      "effective": "30th October 2026",
-      "bio": "She has been associated with, and has been a partner at, Kanga & Co., AZB & Partners and Jerome Merchant + Partners. Over 45 years of experience in the legal profession. She holds a Bachelor of Laws degree and a Bachelor of Arts degree with a major in Psychology and is a qualified solicitor.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "retired",
-      "role": "Chairman and Director",
-      "effective": "11th November 2026",
-      "bio": null,
-      "bio_page": null,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: management change · +5.4% (+4.9% vs Nifty) · 3.9× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834506",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:32",
-   "subject": "Trent Limited has informed the Exchange regarding Appointment of Mrs Kalpana Merchant as Non- Executive Independent Director of the company w.e.f. October 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "management_change",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163140_AppointmentofDirector.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "appointed",
-      "role": "Chairman Emeritus",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Bahram Vakil",
-      "change": "appointed",
-      "role": "Chairman",
-      "effective": "12th November 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Rajiv Dube",
-      "change": "appointed",
-      "role": "Additional Director (Non-Executive, Non-Independent)",
-      "effective": "30th October 2026",
-      "bio": "Currently, Mr. Dube is an Independent Director on Boards, an advisory board member and professor of practice at the Deakin Business School, Melbourne and a senior advisor to firms in India and Australia. Over 40 years of multi-sector experience, having served at the highest echelons of two Indian conglomerates - Tata and Aditya Birla. An engineer and a post-graduate in Business Management.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Ms. Kalpana Merchant",
-      "change": "appointed",
-      "role": "Additional Director and Independent Director",
-      "effective": "30th October 2026",
-      "bio": "She has been associated with, and has been a partner at, Kanga & Co., AZB & Partners and Jerome Merchant + Partners. Over 45 years of experience in the legal profession. She holds a Bachelor of Laws degree and a Bachelor of Arts degree with a major in Psychology and is a qualified solicitor.",
-      "bio_page": 4,
-      "profile_ref": null
-     },
-     {
-      "name": "Mr. Noel N. Tata",
-      "change": "retired",
-      "role": "Chairman and Director",
-      "effective": "11th November 2026",
-      "bio": null,
-      "bio_page": null,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: management change · +5.4% (+4.9% vs Nifty) · 3.9× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834096",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T14:10",
-   "subject": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140936_OutcomeofBM29102026signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.76,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.29,
-    "vol_ratio": 3.71
-   },
-   "card": {
-    "type": "results",
-    "basis": "consolidated",
-    "unit": "₹ crore",
-    "note": "EBITDA = revenue from operations − (total expenses − finance costs − D&A): other income, associates and exceptional items excluded",
-    "periods": [
-     "30.09.2026",
-     "30.06.2026",
-     "30.09.2025"
-    ],
-    "lines": [
-     {
-      "name": "Revenue",
-      "value": 9976.51,
-      "qoq_pct": -5.4,
-      "yoy_pct": 16.9,
-      "values": [
-       9976.51,
-       10541.94,
-       8531.27
-      ]
-     },
-     {
-      "name": "EBITDA",
-      "value": 1557.07,
-      "qoq_pct": -28.2,
-      "yoy_pct": 3.6,
-      "values": [
-       1557.07,
-       2168.76,
-       1503.38
-      ]
-     },
-     {
-      "name": "PBT",
-      "value": 1477.78,
-      "qoq_pct": -29.5,
-      "yoy_pct": 6.2,
-      "values": [
-       1477.78,
-       2095.75,
-       1391.52
-      ]
-     },
-     {
-      "name": "PAT (to owners)",
-      "value": 1067.63,
-      "qoq_pct": -30.6,
-      "yoy_pct": 7.5,
-      "values": [
-       1067.63,
-       1539.25,
-       993.59
-      ]
-     }
-    ],
-    "one_offs": [],
-    "pages": [
-     12
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: results · 3.7× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
    "id": "106870553",
    "symbol": "ASIANPAINT",
    "name": "Asian Paints Ltd",
@@ -5251,206 +4809,6 @@
    "title": null,
    "score": 350,
    "reason": "Ranked high: press release · 3.4× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106835437",
-   "symbol": "DEEPAKNTR",
-   "name": "Deepak Nitrite Ltd",
-   "filed": "2026-10-29T22:14",
-   "subject": "Deepak Nitrite Limited has informed the Exchange about General Updates- Q2 & H1 FY2027 Results Presentation",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_29102026221311_DNL_-_Q2_FY27_Results_Presentation_V2.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 2.91,
-    "nifty_pct": 0.51,
-    "excess_pct": 2.41,
-    "vol_ratio": 24.07
-   },
-   "score": 350,
-   "reason": "Ranked high: results · 24.1× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834466",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:21",
-   "subject": "Trent Limited has informed the Exchange regarding a press release dated October 29, 2026, titled \"Press Release on Unaudited Financial Results (Standalone and Consolidated) for thesecond quarter and half-year ended 30th September 2026\".",
-   "headline": null,
-   "note": null,
-   "category": "press_release",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026162053_PressReleaseOct2026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: press release · +5.4% (+4.9% vs Nifty) · 3.9× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834446",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:17",
-   "subject": "Trent Limited has informed the Exchange about Investor Presentation",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026161637_InvestorPresentationQ2FY27.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "score": 350,
-   "reason": "Ranked high: results · +5.4% (+4.9% vs Nifty) · 3.9× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834102",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T14:14",
-   "subject": "Please find enclosed the Press Release on the performance of the Company for the quarter and half year ended 30th September 2026.",
-   "headline": null,
-   "note": null,
-   "category": "press_release",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141409_OutcomeofBM29102026signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.76,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.29,
-    "vol_ratio": 3.71
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: press release · 3.7× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834098",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T14:12",
-   "subject": "The Board of Directors at their meeting held today i.e., 29th October 2026, has, inter alia, approved the payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027",
-   "headline": null,
-   "note": null,
-   "category": "dividend",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026141215_OutcomeofBM29102026signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.76,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.29,
-    "vol_ratio": 3.71
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: dividend · 3.7× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834090",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T14:08",
-   "subject": "The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027.",
-   "headline": null,
-   "note": null,
-   "category": "dividend",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140642_OutcomeofBM29102026signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.76,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.29,
-    "vol_ratio": 3.71
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: dividend · 3.7× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106834087",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T14:04",
-   "subject": "Asian Paints Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026140213_OutcomeofBM29102026signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.76,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.29,
-    "vol_ratio": 3.71
-   },
-   "score": 350,
-   "reason": "Ranked high: results · 3.7× volume",
    "boosted": true,
    "collapsed": false
   },
@@ -7001,90 +6359,26 @@
    "collapsed": false
   },
   {
-   "id": "106835385",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T21:18",
-   "subject": "Asian Paints Limited has informed the Exchange about Link of Recording",
+   "id": "106873526",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance Ltd",
+   "filed": "2026-11-28T18:04",
+   "subject": "Bajaj Finance Limited has informed the Exchange about establishment of Euro Medium Term Note Programme (\"MTN Programme\")",
    "headline": null,
    "note": null,
-   "category": "earnings_call",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026211830_SE_intimation__Audio_Recording_Q2FY26-27signed.pdf",
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
    "source": "nse",
-   "reaction_day": "2026-10-30",
+   "reaction_day": "2026-11-29",
    "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.78,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.27,
-    "vol_ratio": 1.73
-   },
-   "title": null,
-   "score": 200,
-   "reason": "earnings call · +0.3% vs Nifty",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
    "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "106834553",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-10-29T16:45",
-   "subject": "Asian Paints Limited has informed the Exchange about Investor Presentation",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_29102026164544_SEIntimation_Investor_Presentation_Q2FY26-27pdfsigned.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.78,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.27,
-    "vol_ratio": 1.73
-   },
-   "score": 200,
-   "reason": "results · +0.3% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "106833712",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki India Ltd",
-   "filed": "2026-10-29T10:50",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated October 29, 2026, titled \"Maruti Suzuki, India s No. 1 Electric Vehicle exporter, crosses EV exports of 50,000 units\".",
-   "headline": null,
-   "note": null,
-   "category": "press_release",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/MARUTI_29102026104658_StxIntimation_EVExports.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": -1.32,
-    "nifty_pct": 1.05,
-    "excess_pct": -2.37,
-    "vol_ratio": 0.62
-   },
-   "title": null,
-   "score": 200,
-   "reason": "press release · −2.4% vs Nifty",
-   "boosted": false,
-   "collapsed": false
+   "collapsed": true
   },
   {
    "id": "106873141",
@@ -10433,262 +9727,122 @@
    "reason": "unclassified · +0.9% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "106834504",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:32",
-   "subject": "Trent Limited has informed the Exchange regarding Change in Director(s) of the company.",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026163102_AppointmentofDirector.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "score": 100,
-   "reason": "unclassified · +4.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106834418",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-10-29T16:08",
-   "subject": "Trent Limited has submitted to the Exchange about Outcome of Board Meeting held today i.e. 29th October 2026",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/TRENT_29102026160446_DraftOutcomeofBM.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 5.44,
-    "nifty_pct": 0.51,
-    "excess_pct": 4.93,
-    "vol_ratio": 3.86
-   },
-   "score": 100,
-   "reason": "unclassified · +4.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106834291",
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Ltd",
-   "filed": "2026-10-29T15:33",
-   "subject": "KPIT Technologies Limited has informed the Exchange about Copy of Newspaper Publication of Unaudited Consolidated Financial Results for the quarter and half year ended September 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_29102026153248_Newspaper_Publication_Signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": -2.47,
-    "nifty_pct": 0.51,
-    "excess_pct": -2.98,
-    "vol_ratio": 0.46
-   },
-   "score": 100,
-   "reason": "results · −3.0% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106834064",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Ltd",
-   "filed": "2026-10-29T13:42",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_29102026134154_BhartiAirtelSTXIntimation.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 1.23,
-    "nifty_pct": 1.05,
-    "excess_pct": 0.18,
-    "vol_ratio": 0.75
-   },
-   "score": 100,
-   "reason": "unclassified · +0.2% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106833561",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-10-29T08:55",
-   "subject": "Disclosure under Regulation 30 of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015   Voluntary strike off of Hamleys (Franchising) Limited",
-   "headline": null,
-   "note": "Subsidiary housekeeping (set-up, strike-off, guarantee or letter of comfort), not a deal",
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_29102026084603_SE_29102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-29",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-29",
-    "move_pct": 0.81,
-    "nifty_pct": 1.05,
-    "excess_pct": -0.24,
-    "vol_ratio": 1.36
-   },
-   "score": 100,
-   "reason": "unclassified · −0.2% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "HDFCBANK",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "TCS",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "BHARTIARTL",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "ITC",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "LT",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "MARUTI",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "ASIANPAINT",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "TRENT",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "ETERNAL",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "DIXON",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "PERSISTENT",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "TATAPOWER",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "DEEPAKNTR",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261029&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
   },
   {
    "symbol": "DIXON",
@@ -11157,50 +10311,9 @@
    "date": "2026-10-30",
    "kind": "price",
    "text": "24.1× volume"
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-10-29",
-   "kind": "price",
-   "text": "3.7× volume"
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-10-29",
-   "kind": "filing",
-   "id": "106834096",
-   "text": "results: The Board of Directors at its meeting held today i.e., 29th October 2026, has, inter alia, approved the audited standalone and unaudited consolidated financial results of the Company for the quarter and half year ended 30th September 2026 and payment of interim dividend of Rs. 5.75 (Rupees five and paise seventy-five only) per equity share of the face value of Re. 1 each for the financial year ending 31st March 2027"
-  },
-  {
-   "symbol": "TRENT",
-   "date": "2026-10-29",
-   "kind": "filing",
-   "id": "106834505",
-   "text": "management change: Trent Limited has informed the Exchange about Retirement of Mr. Noel N Tata as the Chairman"
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-10-29",
-   "kind": "price",
-   "text": "+4.1% (+3.0% vs Nifty) · 2.1× volume"
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-10-29",
-   "kind": "filing",
-   "id": "106835025",
-   "text": "results: Deepak Nitrite Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026."
   }
  ],
  "days": [
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-10-29",
-   "move_pct": 0.81,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.24,
-   "vol_ratio": 1.36
-  },
   {
    "symbol": "RELIANCE",
    "date": "2026-10-30",
@@ -11352,14 +10465,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.1,
    "vol_ratio": 0.56
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-10-29",
-   "move_pct": -0.29,
-   "nifty_pct": 1.05,
-   "excess_pct": -1.34,
-   "vol_ratio": 0.97
   },
   {
    "symbol": "HDFCBANK",
@@ -11515,14 +10620,6 @@
   },
   {
    "symbol": "TCS",
-   "date": "2026-10-29",
-   "move_pct": 0.73,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.32,
-   "vol_ratio": 0.57
-  },
-  {
-   "symbol": "TCS",
    "date": "2026-10-30",
    "move_pct": 0.99,
    "nifty_pct": 0.51,
@@ -11672,14 +10769,6 @@
    "nifty_pct": -1.07,
    "excess_pct": -1.5,
    "vol_ratio": 0.91
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "date": "2026-10-29",
-   "move_pct": 1.23,
-   "nifty_pct": 1.05,
-   "excess_pct": 0.18,
-   "vol_ratio": 0.75
   },
   {
    "symbol": "BHARTIARTL",
@@ -11835,14 +10924,6 @@
   },
   {
    "symbol": "ITC",
-   "date": "2026-10-29",
-   "move_pct": 2.12,
-   "nifty_pct": 1.05,
-   "excess_pct": 1.07,
-   "vol_ratio": 1.02
-  },
-  {
-   "symbol": "ITC",
    "date": "2026-10-30",
    "move_pct": 0.23,
    "nifty_pct": 0.51,
@@ -11992,14 +11073,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.32,
    "vol_ratio": 0.53
-  },
-  {
-   "symbol": "LT",
-   "date": "2026-10-29",
-   "move_pct": 0.94,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.11,
-   "vol_ratio": 0.81
   },
   {
    "symbol": "LT",
@@ -12155,14 +11228,6 @@
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-10-29",
-   "move_pct": 0.2,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.85,
-   "vol_ratio": 0.69
-  },
-  {
-   "symbol": "SUNPHARMA",
    "date": "2026-10-30",
    "move_pct": 0.95,
    "nifty_pct": 0.51,
@@ -12312,14 +11377,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.25,
    "vol_ratio": 0.67
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-10-29",
-   "move_pct": -1.32,
-   "nifty_pct": 1.05,
-   "excess_pct": -2.37,
-   "vol_ratio": 0.62
   },
   {
    "symbol": "MARUTI",
@@ -12475,14 +11532,6 @@
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-10-29",
-   "move_pct": 2.36,
-   "nifty_pct": 1.05,
-   "excess_pct": 1.31,
-   "vol_ratio": 1.05
-  },
-  {
-   "symbol": "BAJFINANCE",
    "date": "2026-10-30",
    "move_pct": 0.02,
    "nifty_pct": 0.51,
@@ -12632,14 +11681,6 @@
    "nifty_pct": -1.07,
    "excess_pct": -0.55,
    "vol_ratio": 0.69
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-10-29",
-   "move_pct": 0.76,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.29,
-   "vol_ratio": 3.71
   },
   {
    "symbol": "ASIANPAINT",
@@ -12795,14 +11836,6 @@
   },
   {
    "symbol": "TRENT",
-   "date": "2026-10-29",
-   "move_pct": -1.79,
-   "nifty_pct": 1.05,
-   "excess_pct": -2.84,
-   "vol_ratio": 0.64
-  },
-  {
-   "symbol": "TRENT",
    "date": "2026-10-30",
    "move_pct": 5.44,
    "nifty_pct": 0.51,
@@ -12952,14 +11985,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 1.39,
    "vol_ratio": 0.55
-  },
-  {
-   "symbol": "ETERNAL",
-   "date": "2026-10-29",
-   "move_pct": 3.63,
-   "nifty_pct": 1.05,
-   "excess_pct": 2.59,
-   "vol_ratio": 1.06
   },
   {
    "symbol": "ETERNAL",
@@ -13115,14 +12140,6 @@
   },
   {
    "symbol": "DIXON",
-   "date": "2026-10-29",
-   "move_pct": 0.77,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.28,
-   "vol_ratio": 1.14
-  },
-  {
-   "symbol": "DIXON",
    "date": "2026-10-30",
    "move_pct": -4.25,
    "nifty_pct": 0.51,
@@ -13272,14 +12289,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 4.37,
    "vol_ratio": 1.05
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-10-29",
-   "move_pct": 0.55,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.5,
-   "vol_ratio": 0.59
   },
   {
    "symbol": "PERSISTENT",
@@ -13435,14 +12444,6 @@
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-10-29",
-   "move_pct": 0.85,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.2,
-   "vol_ratio": 0.62
-  },
-  {
-   "symbol": "POLYCAB",
    "date": "2026-10-30",
    "move_pct": 0.54,
    "nifty_pct": 0.51,
@@ -13592,14 +12593,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 2.15,
    "vol_ratio": 1.15
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-10-29",
-   "move_pct": 2.85,
-   "nifty_pct": 1.05,
-   "excess_pct": 1.8,
-   "vol_ratio": 0.73
   },
   {
    "symbol": "TATAPOWER",
@@ -13755,14 +12748,6 @@
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-10-29",
-   "move_pct": 0.3,
-   "nifty_pct": 1.05,
-   "excess_pct": -0.74,
-   "vol_ratio": 0.46
-  },
-  {
-   "symbol": "IRCTC",
    "date": "2026-10-30",
    "move_pct": -1.77,
    "nifty_pct": 0.51,
@@ -13912,14 +12897,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 2.05,
    "vol_ratio": 1.01
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-10-29",
-   "move_pct": 4.06,
-   "nifty_pct": 1.05,
-   "excess_pct": 3.01,
-   "vol_ratio": 2.12
   },
   {
    "symbol": "CDSL",
@@ -14075,14 +13052,6 @@
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-10-29",
-   "move_pct": -1.59,
-   "nifty_pct": 1.05,
-   "excess_pct": -2.64,
-   "vol_ratio": 0.65
-  },
-  {
-   "symbol": "KPITTECH",
    "date": "2026-10-30",
    "move_pct": -2.47,
    "nifty_pct": 0.51,
@@ -14232,14 +13201,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.65,
    "vol_ratio": 0.46
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-10-29",
-   "move_pct": -0.81,
-   "nifty_pct": 1.05,
-   "excess_pct": -1.85,
-   "vol_ratio": 0.93
   },
   {
    "symbol": "DEEPAKNTR",
