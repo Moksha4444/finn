@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-11-29T17:19+05:30",
+ "generated_at": "2026-11-30T02:48+05:30",
  "window": [
-  "2026-10-30",
-  "2026-11-29"
+  "2026-10-31",
+  "2026-11-30"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     1182.0
-    ],
     [
      "2026-09-30",
      1187.0
@@ -202,10 +198,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     722.7
-    ],
     [
      "2026-09-30",
      708.7
@@ -374,10 +366,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     2032.4
-    ],
-    [
      "2026-09-30",
      2050.6
     ],
@@ -545,10 +533,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     1771.2
-    ],
-    [
      "2026-09-30",
      1757.0
     ],
@@ -712,10 +696,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     265.1
-    ],
-    [
      "2026-09-30",
      262.75
     ],
@@ -878,10 +858,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     3749.1
-    ],
     [
      "2026-09-30",
      3760.0
@@ -1050,10 +1026,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     1865.0
-    ],
-    [
      "2026-09-30",
      1816.6
     ],
@@ -1221,10 +1193,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     11877.0
-    ],
-    [
      "2026-09-30",
      11967.0
     ],
@@ -1387,10 +1355,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     973.8
-    ],
     [
      "2026-09-30",
      959.4
@@ -1559,10 +1523,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     2415.0
-    ],
-    [
      "2026-09-30",
      2402.6
     ],
@@ -1730,10 +1690,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     2635.0
-    ],
-    [
      "2026-09-30",
      2621.6
     ],
@@ -1896,10 +1852,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     327.85
-    ],
     [
      "2026-09-30",
      320.0
@@ -2064,10 +2016,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     13250.0
-    ],
-    [
      "2026-09-30",
      13100.0
     ],
@@ -2231,10 +2179,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     5162.0
-    ],
-    [
      "2026-09-30",
      5279.0
     ],
@@ -2397,10 +2341,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     8102.5
-    ],
     [
      "2026-09-30",
      8026.0
@@ -2569,10 +2509,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     359.0
-    ],
-    [
      "2026-09-30",
      359.0
     ],
@@ -2740,10 +2676,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     452.55
-    ],
-    [
      "2026-09-30",
      455.4
     ],
@@ -2907,10 +2839,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     1261.9
-    ],
-    [
      "2026-09-30",
      1264.0
     ],
@@ -3073,10 +3001,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-09-29",
-     519.7
-    ],
     [
      "2026-09-30",
      499.1
@@ -3245,10 +3169,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-09-29",
-     1529.0
-    ],
-    [
      "2026-09-30",
      1529.8
     ],
@@ -3409,10 +3329,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-09-29",
-   22716.2
-  ],
   [
    "2026-09-30",
    22620.45
@@ -3925,247 +3841,6 @@
    "collapsed": false
   },
   {
-   "id": "106837394",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-10-30T19:40",
-   "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193935_SE_30102026_Results.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.6,
-    "nifty_pct": 1.68,
-    "excess_pct": 9.92,
-    "vol_ratio": 5.83
-   },
-   "card": {
-    "type": "results",
-    "basis": "consolidated",
-    "unit": "₹ crore",
-    "note": "Revenue net of excise duty; EBITDA = revenue from operations − (total expenses − finance costs − D&A): other income, associates and exceptional items excluded",
-    "periods": [
-     "30th Sep'26",
-     "30th Jun'26",
-     "30th Sep'25"
-    ],
-    "lines": [
-     {
-      "name": "Revenue",
-      "value": 330601,
-      "qoq_pct": 6.8,
-      "yoy_pct": 29.8,
-      "values": [
-       330601,
-       309468,
-       254623
-      ]
-     },
-     {
-      "name": "EBITDA",
-      "value": 56616,
-      "qoq_pct": 19.1,
-      "yoy_pct": 23.4,
-      "values": [
-       56616,
-       47517,
-       45885
-      ]
-     },
-     {
-      "name": "PBT",
-      "value": 38613,
-      "qoq_pct": 26.1,
-      "yoy_pct": 32.6,
-      "values": [
-       38613,
-       30630,
-       29124
-      ]
-     },
-     {
-      "name": "PAT (to owners)",
-      "value": 25548,
-      "qoq_pct": 22.0,
-      "yoy_pct": 40.6,
-      "values": [
-       25548,
-       20946,
-       18165
-      ]
-     }
-    ],
-    "one_offs": [],
-    "pages": [
-     10
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: results · +11.6% (+9.9% vs Nifty) · 5.8× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837294",
-   "symbol": "CDSL",
-   "name": "Central Depository Services (India) Ltd",
-   "filed": "2026-10-30T19:13",
-   "subject": "CDSL has informed the Exchange about Disclosure under Regulation 30 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations).",
-   "headline": "SEBI imposed penalty of rupees one crore on the company",
-   "note": null,
-   "category": "litigation",
-   "tier": "P1",
-   "classified_by": "llm",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/CDSL_30102026191314_IntimationofPenalty30102026_sd.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": -0.87,
-    "nifty_pct": 1.68,
-    "excess_pct": -2.55,
-    "vol_ratio": 3.02
-   },
-   "title": "SEBI imposed penalty of rupees one crore on the company",
-   "score": 450,
-   "reason": "Ranked high: litigation · 3.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106836523",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-10-30T16:07",
-   "subject": "Dixon Technologies (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160547_Outcome30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.99,
-    "nifty_pct": 1.68,
-    "excess_pct": 10.31,
-    "vol_ratio": 5.95
-   },
-   "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "score": 450,
-   "reason": "Ranked high: results · +12.0% (+10.3% vs Nifty) · 6.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106836275",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-10-30T14:15",
-   "subject": "Unaudited Financial Results for the quarter and half year ended 30 September 2026",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026141321_BMOutcomeFinancialoct26signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.95,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.44,
-    "vol_ratio": 3.43
-   },
-   "card": {
-    "type": "results",
-    "basis": "consolidated",
-    "unit": "₹ crore",
-    "note": "EBITDA = revenue from operations − (total expenses − finance costs − D&A): other income, associates and exceptional items excluded",
-    "periods": [
-     "30.09.2026",
-     "30.06.2026",
-     "30.09.2025"
-    ],
-    "lines": [
-     {
-      "name": "Revenue",
-      "value": 16198.71,
-      "qoq_pct": 5.9,
-      "yoy_pct": 11.9,
-      "values": [
-       16198.71,
-       15299.88,
-       14478.31
-      ]
-     },
-     {
-      "name": "EBITDA",
-      "value": 4743.89,
-      "qoq_pct": 7.4,
-      "yoy_pct": 4.8,
-      "values": [
-       4743.89,
-       4417.67,
-       4527.05
-      ]
-     },
-     {
-      "name": "PBT",
-      "value": 3159.37,
-      "qoq_pct": -22.9,
-      "yoy_pct": -24.2,
-      "values": [
-       3159.37,
-       4098.81,
-       4167.61
-      ]
-     },
-     {
-      "name": "PAT (to owners)",
-      "value": 2501.13,
-      "qoq_pct": -43.3,
-      "yoy_pct": -44.7,
-      "values": [
-       2501.13,
-       4408.32,
-       4525.4
-      ]
-     }
-    ],
-    "one_offs": [
-     "This quarter includes ₹1,269 cr one-off charge",
-     "Previous quarter includes ₹204 cr one-off charge"
-    ],
-    "pages": [
-     12
-    ],
-    "model_note": null
-   },
-   "score": 450,
-   "reason": "Ranked high: results · 3.4× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
    "id": "106870553",
    "symbol": "ASIANPAINT",
    "name": "Asian Paints Ltd",
@@ -4565,250 +4240,6 @@
    "title": "Consolidated net profit grew 24% YoY to ₹173 crore for Q2 FY27",
    "score": 350,
    "reason": "Ranked high: press release · 3.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837485",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-10-30T20:32",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Link of Recording",
-   "headline": null,
-   "note": null,
-   "category": "earnings_call",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026203021_ConferenceCallRecordingIntimation30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.99,
-    "nifty_pct": 1.68,
-    "excess_pct": 10.31,
-    "vol_ratio": 5.95
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: earnings call · +12.0% (+10.3% vs Nifty) · 6.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837454",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-10-30T20:13",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Link of Recording",
-   "headline": null,
-   "note": null,
-   "category": "earnings_call",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_30102026201207_IntimationSE20261030_Q2FY27_Call_Recording_Signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": -0.43,
-    "nifty_pct": 1.68,
-    "excess_pct": -2.11,
-    "vol_ratio": 2.12
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: earnings call · 2.1× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837413",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-10-30T19:47",
-   "subject": "Reliance Industries Limited has informed the Exchange about Investor Presentation",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194557_SE_30102026_IP.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.6,
-    "nifty_pct": 1.68,
-    "excess_pct": 9.92,
-    "vol_ratio": 5.83
-   },
-   "score": 350,
-   "reason": "Ranked high: results · +11.6% (+9.9% vs Nifty) · 5.8× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837406",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-10-30T19:43",
-   "subject": "In continuation of our letter of today's date on the Unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026, we attach a copy of media release being issued by the Company.",
-   "headline": null,
-   "note": null,
-   "category": "press_release",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026194315_SE_30102026_MR.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.6,
-    "nifty_pct": 1.68,
-    "excess_pct": 9.92,
-    "vol_ratio": 5.83
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: press release · +11.6% (+9.9% vs Nifty) · 5.8× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106837395",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-10-30T19:40",
-   "subject": "In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis.",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_30102026193952_SE_30102026_Results.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.6,
-    "nifty_pct": 1.68,
-    "excess_pct": 9.92,
-    "vol_ratio": 5.83
-   },
-   "score": 350,
-   "reason": "Ranked high: results · +11.6% (+9.9% vs Nifty) · 5.8× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106836561",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-10-30T16:19",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Investor Presentation",
-   "headline": null,
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026161836_OutcomewithPPT30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.99,
-    "nifty_pct": 1.68,
-    "excess_pct": 10.31,
-    "vol_ratio": 5.95
-   },
-   "score": 350,
-   "reason": "Ranked high: results · +12.0% (+10.3% vs Nifty) · 6.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106836531",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-10-30T16:10",
-   "subject": "Dixon Technologies (India) Limited has informed the Exchange about change in Management",
-   "headline": null,
-   "note": "Not a CEO, MD, CFO or Chairman joining or leaving",
-   "category": "management_change",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DIXON_30102026160939_Outcome30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.99,
-    "nifty_pct": 1.68,
-    "excess_pct": 10.31,
-    "vol_ratio": 5.95
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "Mr. Prithvi Vachani",
-      "change": "appointed",
-      "role": "Additional Director in the capacity of Executive Director",
-      "effective": "30-10-2026",
-      "bio": "Mr. Prithvi Vachani is currently serving as the Vice President at Dixon Technologies (India) Limited. A 2017 graduate of Bentley University, Mr. Prithvi pursued a Master of Business Administration at the prestigious London Business School.",
-      "bio_page": 3,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 350,
-   "reason": "Ranked high: management change · +12.0% (+10.3% vs Nifty) · 6.0× volume",
-   "boosted": true,
-   "collapsed": false
-  },
-  {
-   "id": "106835654",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-10-30T08:05",
-   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange regarding a press release dated October 30, 2026, titled \"ILUMYA® (tildrakizumab-asmn) approved in the U.S. for the Treatment of Adults with Active Psoriatic Arthritis\".",
-   "headline": null,
-   "note": null,
-   "category": "press_release",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026080437_SE_Intimation_of_Press_Release_ILUMYA_PsA_Approval.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.95,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.44,
-    "vol_ratio": 3.43
-   },
-   "title": null,
-   "score": 350,
-   "reason": "Ranked high: press release · 3.4× volume",
    "boosted": true,
    "collapsed": false
   },
@@ -5240,35 +4671,6 @@
    },
    "score": 300,
    "reason": "results · +1.2% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "106836029",
-   "symbol": "POLYCAB",
-   "name": "Polycab India Ltd",
-   "filed": "2026-10-30T12:20",
-   "subject": "Polycab India Limited has informed the Exchange about the order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026",
-   "headline": null,
-   "note": null,
-   "category": "litigation",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_30102026121954_SECIRP30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.54,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.04,
-    "vol_ratio": 0.75
-   },
-   "title": null,
-   "score": 300,
-   "reason": "litigation · +0.0% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -6326,35 +5728,6 @@
    "title": null,
    "score": 200,
    "reason": "internal restructuring · +0.1% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "106837186",
-   "symbol": "DEEPAKNTR",
-   "name": "Deepak Nitrite Ltd",
-   "filed": "2026-10-30T18:46",
-   "subject": "Deepak Nitrite Limited has informed the Exchange about Link of Recording",
-   "headline": null,
-   "note": null,
-   "category": "earnings_call",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_30102026184526_NSE-CONCALL-AUDIO_RECORDING-882024.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 0.78,
-    "nifty_pct": 1.68,
-    "excess_pct": -0.91,
-    "vol_ratio": 0.73
-   },
-   "title": null,
-   "score": 200,
-   "reason": "earnings call · −0.9% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -9609,262 +8982,122 @@
    "reason": "unclassified · −2.1% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "106837634",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Ltd",
-   "filed": "2026-10-30T22:40",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Action(s) taken or orders passed",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_30102026223927_BhartiAirtelSTXdisclosure.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 0.82,
-    "nifty_pct": 1.68,
-    "excess_pct": -0.86,
-    "vol_ratio": 0.76
-   },
-   "score": 100,
-   "reason": "unclassified · −0.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106836415",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Ltd",
-   "filed": "2026-10-30T15:23",
-   "subject": "Bharti Airtel Limited has informed the Exchange about Copy of Newspaper Publication",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_30102026152337_STXintimationOctober302026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.08,
-    "nifty_pct": 0.51,
-    "excess_pct": -0.43,
-    "vol_ratio": 0.8
-   },
-   "score": 100,
-   "reason": "unclassified · −0.4% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106836401",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-10-30T15:18",
-   "subject": "Appointment of Statutory Auditors Pursuant to Mandatory Auditor Rotation",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_30102026151827_BMOutcome30102026_Conclusion.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.95,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.44,
-    "vol_ratio": 3.43
-   },
-   "score": 100,
-   "reason": "unclassified · +0.4% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106836343",
-   "symbol": "BAJFINANCE",
-   "name": "Bajaj Finance Ltd",
-   "filed": "2026-10-30T14:53",
-   "subject": "Bajaj Finance Limited has informed the Exchange regarding allotment of 2,06,950 securities pursuant to Non Convertible Securities at its meeting held on October 30, 2026",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30102026145301_REG30_Allotment_intimation.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 0.02,
-    "nifty_pct": 0.51,
-    "excess_pct": -0.49,
-    "vol_ratio": 1.14
-   },
-   "score": 100,
-   "reason": "unclassified · −0.5% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "106836184",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Ltd",
-   "filed": "2026-10-30T13:24",
-   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 4675598  Shares.",
-   "headline": null,
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30102026132409_SELetterESOP30102026.pdf",
-   "source": "nse",
-   "reaction_day": "2026-10-30",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-10-30",
-    "move_pct": 1.39,
-    "nifty_pct": 0.51,
-    "excess_pct": 0.88,
-    "vol_ratio": 0.67
-   },
-   "score": 100,
-   "reason": "unclassified · +0.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "HDFCBANK",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "TCS",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "BHARTIARTL",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "ITC",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "LT",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "MARUTI",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "ASIANPAINT",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "TRENT",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "ETERNAL",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "DIXON",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "PERSISTENT",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "TATAPOWER",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "DEEPAKNTR",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261030&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
   {
    "symbol": "DIXON",
@@ -10274,76 +9507,9 @@
    "kind": "filing",
    "id": "106838015",
    "text": "results: CDSL has submitted to the Exchange, the financial results for the quarter and half year ended September 30, 2026."
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-10-30",
-   "kind": "filing",
-   "id": "106837394",
-   "text": "results: In continuation of our letter dated October 27, 2026, we wish to inform you that the Board of Directors of the Company, at its meeting held today, has, inter alia:1. approved the unaudited Financial Results (Consolidated and Standalone) for the quarter and half year ended September 30, 2026; and2. passed an enabling resolution authorising the issuance of listed, secured / unsecured, redeemable non-convertible debentures up to Rs. 15,000 crore, in one or more tranches, on private placement basis."
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "date": "2026-10-30",
-   "kind": "price",
-   "text": "3.4× volume"
-  },
-  {
-   "symbol": "SUNPHARMA",
-   "date": "2026-10-30",
-   "kind": "filing",
-   "id": "106836275",
-   "text": "results: Unaudited Financial Results for the quarter and half year ended 30 September 2026"
-  },
-  {
-   "symbol": "TRENT",
-   "date": "2026-10-30",
-   "kind": "price",
-   "text": "+5.4% (+4.9% vs Nifty) · 3.9× volume"
-  },
-  {
-   "symbol": "DIXON",
-   "date": "2026-10-30",
-   "kind": "price",
-   "text": "−4.2% (−4.8% vs Nifty)"
-  },
-  {
-   "symbol": "DIXON",
-   "date": "2026-10-30",
-   "kind": "filing",
-   "id": "106836523",
-   "text": "results: Dixon Technologies (India) Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026."
-  },
-  {
-   "symbol": "POLYCAB",
-   "date": "2026-10-30",
-   "kind": "filing",
-   "id": "106836029",
-   "text": "litigation: Polycab India Limited has informed the Exchange about the order passed by NCLAT setting aside the order of NCLT Ahmedabad bench dated October 07, 2026"
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-10-30",
-   "kind": "filing",
-   "id": "106837294",
-   "text": "litigation: SEBI imposed penalty of rupees one crore on the company"
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-10-30",
-   "kind": "price",
-   "text": "24.1× volume"
   }
  ],
  "days": [
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-10-30",
-   "move_pct": -0.21,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.72,
-   "vol_ratio": 0.97
-  },
   {
    "symbol": "RELIANCE",
    "date": "2026-11-02",
@@ -10487,14 +9653,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.1,
    "vol_ratio": 0.56
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-10-30",
-   "move_pct": 1.39,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.88,
-   "vol_ratio": 0.67
   },
   {
    "symbol": "HDFCBANK",
@@ -10642,14 +9800,6 @@
   },
   {
    "symbol": "TCS",
-   "date": "2026-10-30",
-   "move_pct": 0.99,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.49,
-   "vol_ratio": 0.5
-  },
-  {
-   "symbol": "TCS",
    "date": "2026-11-02",
    "move_pct": -0.04,
    "nifty_pct": 1.68,
@@ -10791,14 +9941,6 @@
    "nifty_pct": -1.07,
    "excess_pct": -1.5,
    "vol_ratio": 0.91
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "date": "2026-10-30",
-   "move_pct": 0.08,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.43,
-   "vol_ratio": 0.8
   },
   {
    "symbol": "BHARTIARTL",
@@ -10946,14 +10088,6 @@
   },
   {
    "symbol": "ITC",
-   "date": "2026-10-30",
-   "move_pct": 0.23,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.28,
-   "vol_ratio": 0.7
-  },
-  {
-   "symbol": "ITC",
    "date": "2026-11-02",
    "move_pct": 0.3,
    "nifty_pct": 1.68,
@@ -11095,14 +10229,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.32,
    "vol_ratio": 0.53
-  },
-  {
-   "symbol": "LT",
-   "date": "2026-10-30",
-   "move_pct": 0.9,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.39,
-   "vol_ratio": 0.83
   },
   {
    "symbol": "LT",
@@ -11250,14 +10376,6 @@
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-10-30",
-   "move_pct": 0.95,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.44,
-   "vol_ratio": 3.43
-  },
-  {
-   "symbol": "SUNPHARMA",
    "date": "2026-11-02",
    "move_pct": -0.43,
    "nifty_pct": 1.68,
@@ -11399,14 +10517,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.25,
    "vol_ratio": 0.67
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-10-30",
-   "move_pct": -0.25,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.76,
-   "vol_ratio": 0.56
   },
   {
    "symbol": "MARUTI",
@@ -11554,14 +10664,6 @@
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-10-30",
-   "move_pct": 0.02,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.49,
-   "vol_ratio": 1.14
-  },
-  {
-   "symbol": "BAJFINANCE",
    "date": "2026-11-02",
    "move_pct": 2.16,
    "nifty_pct": 1.68,
@@ -11703,14 +10805,6 @@
    "nifty_pct": -1.07,
    "excess_pct": -0.55,
    "vol_ratio": 0.69
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-10-30",
-   "move_pct": 0.78,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.27,
-   "vol_ratio": 1.73
   },
   {
    "symbol": "ASIANPAINT",
@@ -11858,14 +10952,6 @@
   },
   {
    "symbol": "TRENT",
-   "date": "2026-10-30",
-   "move_pct": 5.44,
-   "nifty_pct": 0.51,
-   "excess_pct": 4.93,
-   "vol_ratio": 3.86
-  },
-  {
-   "symbol": "TRENT",
    "date": "2026-11-02",
    "move_pct": 0.96,
    "nifty_pct": 1.68,
@@ -12007,14 +11093,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 1.39,
    "vol_ratio": 0.55
-  },
-  {
-   "symbol": "ETERNAL",
-   "date": "2026-10-30",
-   "move_pct": 1.72,
-   "nifty_pct": 0.51,
-   "excess_pct": 1.21,
-   "vol_ratio": 1.38
   },
   {
    "symbol": "ETERNAL",
@@ -12162,14 +11240,6 @@
   },
   {
    "symbol": "DIXON",
-   "date": "2026-10-30",
-   "move_pct": -4.25,
-   "nifty_pct": 0.51,
-   "excess_pct": -4.76,
-   "vol_ratio": 1.99
-  },
-  {
-   "symbol": "DIXON",
    "date": "2026-11-02",
    "move_pct": 11.99,
    "nifty_pct": 1.68,
@@ -12311,14 +11381,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 4.37,
    "vol_ratio": 1.05
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-10-30",
-   "move_pct": 2.86,
-   "nifty_pct": 0.51,
-   "excess_pct": 2.35,
-   "vol_ratio": 1.44
   },
   {
    "symbol": "PERSISTENT",
@@ -12466,14 +11528,6 @@
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-10-30",
-   "move_pct": 0.54,
-   "nifty_pct": 0.51,
-   "excess_pct": 0.04,
-   "vol_ratio": 0.75
-  },
-  {
-   "symbol": "POLYCAB",
    "date": "2026-11-02",
    "move_pct": 1.71,
    "nifty_pct": 1.68,
@@ -12615,14 +11669,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 2.15,
    "vol_ratio": 1.15
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-10-30",
-   "move_pct": 0.15,
-   "nifty_pct": 0.51,
-   "excess_pct": -0.36,
-   "vol_ratio": 0.81
   },
   {
    "symbol": "TATAPOWER",
@@ -12770,14 +11816,6 @@
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-10-30",
-   "move_pct": -1.77,
-   "nifty_pct": 0.51,
-   "excess_pct": -2.28,
-   "vol_ratio": 0.63
-  },
-  {
-   "symbol": "IRCTC",
    "date": "2026-11-02",
    "move_pct": 2.6,
    "nifty_pct": 1.68,
@@ -12919,14 +11957,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 2.05,
    "vol_ratio": 1.01
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-10-30",
-   "move_pct": -1.48,
-   "nifty_pct": 0.51,
-   "excess_pct": -1.99,
-   "vol_ratio": 1.0
   },
   {
    "symbol": "CDSL",
@@ -13074,14 +12104,6 @@
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-10-30",
-   "move_pct": -2.47,
-   "nifty_pct": 0.51,
-   "excess_pct": -2.98,
-   "vol_ratio": 0.46
-  },
-  {
-   "symbol": "KPITTECH",
    "date": "2026-11-02",
    "move_pct": 0.32,
    "nifty_pct": 1.68,
@@ -13223,14 +12245,6 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.65,
    "vol_ratio": 0.46
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-10-30",
-   "move_pct": 2.91,
-   "nifty_pct": 0.51,
-   "excess_pct": 2.41,
-   "vol_ratio": 24.07
   },
   {
    "symbol": "DEEPAKNTR",
