@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:25+05:30",
+ "generated_at": "2026-11-29T17:19+05:30",
  "window": [
   "2026-10-30",
   "2026-11-29"
@@ -6357,6 +6357,28 @@
    "reason": "earnings call · −0.9% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "106873607",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies (India) Ltd",
+   "filed": "2026-11-29T13:27",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Schedule of meet",
+   "headline": null,
+   "note": null,
+   "category": "earnings_call",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-11-29",
+   "last_bar": "2026-11-27",
+   "reaction": null,
+   "score": 100,
+   "reason": "earnings call · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "106873526",
