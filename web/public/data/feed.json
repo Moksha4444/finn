@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:48+05:30",
+ "generated_at": "2026-11-30T18:53+05:30",
  "window": [
   "2026-10-31",
   "2026-11-30"
@@ -190,6 +190,10 @@
     [
      "2026-11-27",
      1382.6
+    ],
+    [
+     "2026-11-30",
+     1383.4
     ]
    ],
    "credibility": null
@@ -353,6 +357,10 @@
     [
      "2026-11-27",
      857.25
+    ],
+    [
+     "2026-11-30",
+     874.3
     ]
    ],
    "credibility": {
@@ -520,6 +528,10 @@
     [
      "2026-11-27",
      2572.5
+    ],
+    [
+     "2026-11-30",
+     2600.2
     ]
    ],
    "credibility": {
@@ -687,6 +699,10 @@
     [
      "2026-11-27",
      2067.9
+    ],
+    [
+     "2026-11-30",
+     2146.3
     ]
    ],
    "credibility": null
@@ -850,6 +866,10 @@
     [
      "2026-11-27",
      304.7
+    ],
+    [
+     "2026-11-30",
+     310.55
     ]
    ],
    "credibility": null
@@ -1013,6 +1033,10 @@
     [
      "2026-11-27",
      4108.5
+    ],
+    [
+     "2026-11-30",
+     4200.0
     ]
    ],
    "credibility": {
@@ -1180,6 +1204,10 @@
     [
      "2026-11-27",
      1899.9
+    ],
+    [
+     "2026-11-30",
+     1970.0
     ]
    ],
    "credibility": {
@@ -1347,6 +1375,10 @@
     [
      "2026-11-27",
      13765.0
+    ],
+    [
+     "2026-11-30",
+     13880.0
     ]
    ],
    "credibility": null
@@ -1510,6 +1542,10 @@
     [
      "2026-11-27",
      1080.0
+    ],
+    [
+     "2026-11-30",
+     1097.45
     ]
    ],
    "credibility": {
@@ -1677,6 +1713,10 @@
     [
      "2026-11-27",
      2532.6
+    ],
+    [
+     "2026-11-30",
+     2546.1
     ]
    ],
    "credibility": {
@@ -1844,6 +1884,10 @@
     [
      "2026-11-27",
      3273.0
+    ],
+    [
+     "2026-11-30",
+     3309.0
     ]
    ],
    "credibility": null
@@ -2007,6 +2051,10 @@
     [
      "2026-11-27",
      363.0
+    ],
+    [
+     "2026-11-30",
+     381.8
     ]
    ],
    "credibility": null
@@ -2170,6 +2218,10 @@
     [
      "2026-11-27",
      13138.0
+    ],
+    [
+     "2026-11-30",
+     13049.0
     ]
    ],
    "credibility": null
@@ -2333,6 +2385,10 @@
     [
      "2026-11-27",
      6320.0
+    ],
+    [
+     "2026-11-30",
+     6441.5
     ]
    ],
    "credibility": null
@@ -2496,6 +2552,10 @@
     [
      "2026-11-27",
      7429.0
+    ],
+    [
+     "2026-11-30",
+     7591.0
     ]
    ],
    "credibility": {
@@ -2663,6 +2723,10 @@
     [
      "2026-11-27",
      320.05
+    ],
+    [
+     "2026-11-30",
+     323.05
     ]
    ],
    "credibility": {
@@ -2830,6 +2894,10 @@
     [
      "2026-11-27",
      458.65
+    ],
+    [
+     "2026-11-30",
+     457.95
     ]
    ],
    "credibility": null
@@ -2993,6 +3061,10 @@
     [
      "2026-11-27",
      1453.0
+    ],
+    [
+     "2026-11-30",
+     1478.0
     ]
    ],
    "credibility": null
@@ -3156,6 +3228,10 @@
     [
      "2026-11-27",
      520.0
+    ],
+    [
+     "2026-11-30",
+     529.85
     ]
    ],
    "credibility": {
@@ -3323,6 +3399,10 @@
     [
      "2026-11-27",
      1539.0
+    ],
+    [
+     "2026-11-30",
+     1534.1
     ]
    ],
    "credibility": null
@@ -3484,6 +3564,10 @@
   [
    "2026-11-27",
    25607.2
+  ],
+  [
+   "2026-11-30",
+   26150.55
   ]
  ],
  "items": [
@@ -3502,7 +3586,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_24112026150148_Reg30DisclosureArunaJayanthi24112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -3.08,
@@ -3532,7 +3616,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026192204_Regulation_30_KMP.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3562,7 +3646,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_11112026190124_MD_APPT_-_Reg_30.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3606,7 +3690,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026172001_outcome_final.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3698,7 +3782,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_11112026171309_SEintimationopeningofissue.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": 3.36,
@@ -3735,7 +3819,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_06112026152141_SE_Intimation-Srivatsan.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 3.72,
@@ -3765,7 +3849,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_31102026141138_OutcomeBM31102026_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.87,
@@ -3855,7 +3939,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_25112026170311_SEINTIMATIONANALYSTMEETSDEC2026signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.98,
@@ -3884,7 +3968,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026203424_Analyst_Call.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3913,7 +3997,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026174200_Reg_30_Capacity_Addition_Shirwata.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3942,7 +4026,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026173937_Press_Release.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3971,7 +4055,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026173256_Analyst_Presentation_Q2_FY27.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -3999,7 +4083,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_04112026191520_IntimationSE20261104EarningsCallTranscriptQ2FY27_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": 3.14,
@@ -4028,7 +4112,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_04112026111452_NSE-concall_transcript.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 3.8,
@@ -4057,7 +4141,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_04112026104913_PR_04Nov26_signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -2.52,
@@ -4086,7 +4170,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_04112026100317_Reply_to_SEs_-_Rumour_Verification02112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.2,
@@ -4115,7 +4199,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_03112026125814_NSEIntimation_PressRelease_finalsd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 5.43,
@@ -4144,7 +4228,7 @@
    "url": "-",
    "source": "nse",
    "reaction_day": "2026-11-02",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.43,
@@ -4173,7 +4257,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-02",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 11.6,
@@ -4201,7 +4285,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_31102026155542_CDSL_InvestorPresentation_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.87,
@@ -4229,7 +4313,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_31102026142410_Press_release_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.87,
@@ -4258,7 +4342,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_17112026082518_BSENSE_Intimationofallotment.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 1.0,
@@ -4288,7 +4372,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_16112026234915_BSENSE_Intimation_Issue_closing_pricing.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 1.0,
@@ -4318,7 +4402,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/IRCTC_12112026173058_Outcomeofboardmeeting12112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -2.81,
@@ -4411,7 +4495,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_10112026125828_BFL_Reg_30__Allotment_of_warrants_Final_1.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 1.31,
@@ -4448,7 +4532,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220521_SE_intimation_-_Appointment_of_ID.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -1.44,
@@ -4501,7 +4585,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162023_FR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -4595,7 +4679,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181912_SE_Results_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 2.82,
@@ -4689,7 +4773,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_26112026201352_Investor_Presentation_Japan_filingsigned.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.41,
@@ -4717,7 +4801,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_26112026195823_IntimationSE20261126_Investor_Presenatation_Nov2026_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.82,
@@ -4745,7 +4829,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_25112026112131_PressRelease25112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.37,
@@ -4774,7 +4858,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_24112026142403_SEINTIMATIONPROMOTERMEETNOV2026signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.58,
@@ -4803,7 +4887,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_23112026203508_Intimation_to_SE_-_GTC_SP_Credit_Rating.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 2.2,
@@ -4832,7 +4916,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_23112026093338_PressRelease23112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-23",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -2.59,
@@ -4861,7 +4945,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_17112026152929_Q2_FY27_Earning_Call_Transcript.pdf",
    "source": "nse",
    "reaction_day": "2026-11-18",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-18",
     "move_pct": -1.89,
@@ -4890,7 +4974,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_17112026105152_PR_17Nov26_signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 0.07,
@@ -4919,7 +5003,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_16112026195704_KPIT_Avendus_Spark_INDS_outcome_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.87,
@@ -4948,7 +5032,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_16112026185724_ConcallInvite_Nov19_2026_final_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 0.41,
@@ -4977,7 +5061,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_16112026170133_BSENSECARERATING161120260signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.86,
@@ -5006,7 +5090,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_16112026103024_Press_Release16112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-16",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-16",
     "move_pct": -0.72,
@@ -5035,7 +5119,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_12112026172851_Airtel_Stx_Intimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": 0.48,
@@ -5064,7 +5148,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026173223_SE_Intimation-_VSR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -1.02,
@@ -5108,7 +5192,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_10112026115416_STxIntimation_SMCResults_FirstHalfYr_10Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 1.99,
@@ -5137,7 +5221,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_09112026103717_PressRelease09112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-09",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 1.63,
@@ -5166,7 +5250,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026160637_BhartiAirtelSTXdisclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -1.67,
@@ -5195,7 +5279,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_05112026164633_NSEIntimationTranscript02112026Sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": -0.19,
@@ -5224,7 +5308,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026163605_EarningCallTranscriptQ2Intimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 0.07,
@@ -5253,7 +5337,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162542_QR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -5281,7 +5365,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026162337_PR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -5310,7 +5394,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_05112026103413_PR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": 1.26,
@@ -5339,7 +5423,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PVIVINMA_04112026204646_SE_RIL_041126.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": 0.18,
@@ -5368,7 +5452,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_03112026220723_KPIT_Q2FY27_Transcript_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.04,
@@ -5397,7 +5481,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_02112026210459_Transcript_27Oct026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 1.69,
@@ -5426,7 +5510,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_02112026205719_Reply_to_SEs_-_Rumour_Verification02112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": -0.01,
@@ -5455,7 +5539,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_02112026184512_SE_Sproutlife_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 2.82,
@@ -5484,7 +5568,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_02112026183159_SE_Media_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 2.82,
@@ -5513,7 +5597,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_02112026175603_TranscriptSep2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 0.21,
@@ -5542,7 +5626,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_02112026101835_PressRelease02112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-02",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 1.76,
@@ -5571,7 +5655,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01112026143647_STxIntimation_Prod_Oct2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 2.41,
@@ -5600,7 +5684,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01112026133641_StxIntimation_Sales_Oct2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 2.41,
@@ -5629,7 +5713,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_31102026221631_SE_INTIMATION-_Sanjay_Dsouza.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 1.04,
@@ -5673,7 +5757,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_31102026182503_KPIT_Rajiv_Lal_Completion_of_Tenure-S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 0.32,
@@ -5717,7 +5801,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/AB_31102026130022_SEIntimation_ExtensionofBTAVyoma_31102026.pdf",
    "source": "nse",
    "reaction_day": "2026-10-31",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 1.76,
@@ -5730,6 +5814,106 @@
    "reason": "internal restructuring · +0.1% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "106874488",
+   "symbol": "BAJFINANCE",
+   "name": "Bajaj Finance Ltd",
+   "filed": "2026-11-30T18:17",
+   "subject": "Bajaj Finance Limited has informed the Exchange regarding Appointment of Mathan Babu Kasilingam as Group Chief Resilience and Information Security Officer w.e.f. November 30, 2026.",
+   "headline": null,
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_30112026181642_Change_in_SMT_Appoitment_Mathan_Babu_Kasilingam.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "106874408",
+   "symbol": "TRENT",
+   "name": "Trent Ltd",
+   "filed": "2026-11-30T17:36",
+   "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
+   "headline": null,
+   "note": null,
+   "category": "investor_meetings",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/TRENT_30112026173423_InvestorAnalystMeeting30112026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "investor meetings · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "106874024",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Ltd",
+   "filed": "2026-11-30T12:26",
+   "subject": "HDFC Bank Limited has informed the Exchange regarding Allotment of 1194520  Shares.",
+   "headline": null,
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_30112026122539_SELetterESOP30112026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-11-30",
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": 1.99,
+    "nifty_pct": 2.12,
+    "excess_pct": -0.13,
+    "vol_ratio": 0.97
+   },
+   "score": 100,
+   "reason": "unclassified · −0.1% vs Nifty",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "106873999",
+   "symbol": "IRCTC",
+   "name": "Indian Railway Catering & Tourism Corporation Ltd",
+   "filed": "2026-11-30T11:52",
+   "subject": "Indian Railway Catering And Tourism Corporation Limited has informed the Exchange about disclosure of event or information under Regulation 30 of SEBI (LODR) Regulations, 2015",
+   "headline": null,
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://nsearchives.nseindia.in/corporate/IRCTC_30112026115127_STXpenaltynoticesQ2FY27.pdf",
+   "source": "nse",
+   "reaction_day": "2026-11-30",
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": -0.15,
+    "nifty_pct": 2.12,
+    "excess_pct": -2.27,
+    "vol_ratio": 0.61
+   },
+   "score": 100,
+   "reason": "unclassified · −2.3% vs Nifty",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "106873607",
@@ -5746,10 +5930,16 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-29",
-   "last_bar": "2026-11-27",
-   "reaction": null,
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": -0.68,
+    "nifty_pct": 2.12,
+    "excess_pct": -2.8,
+    "vol_ratio": 0.52
+   },
    "score": 100,
-   "reason": "earnings call · Reaction pending",
+   "reason": "earnings call · −2.8% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5768,10 +5958,16 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_28112026180421_BSENSEIntimationMTNCommittee_Approval_for_program_establishment.pdf",
    "source": "nse",
    "reaction_day": "2026-11-29",
-   "last_bar": "2026-11-27",
-   "reaction": null,
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": 1.62,
+    "nifty_pct": 2.12,
+    "excess_pct": -0.51,
+    "vol_ratio": 0.96
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5790,10 +5986,16 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_27112026194907_KPIT_Kotak_Midcap_Conference_outcome_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-28",
-   "last_bar": "2026-11-27",
-   "reaction": null,
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": 1.89,
+    "nifty_pct": 2.12,
+    "excess_pct": -0.23,
+    "vol_ratio": 0.64
+   },
    "score": 100,
-   "reason": "investor meetings · Reaction pending",
+   "reason": "investor meetings · −0.2% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5812,10 +6014,16 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_27112026160926_SEspecialwindowfortransferAdv27112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-28",
-   "last_bar": "2026-11-27",
-   "reaction": null,
+   "last_bar": "2026-11-30",
+   "reaction": {
+    "date": "2026-11-30",
+    "move_pct": 1.99,
+    "nifty_pct": 2.12,
+    "excess_pct": -0.13,
+    "vol_ratio": 0.97
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −0.1% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5834,7 +6042,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_27112026151040_BhartiAirtelReg30disclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -1.65,
@@ -5862,7 +6070,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_27112026144800_IntimationofscheduledpurchasefromthesecondarymarketNov2026Sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": 1.94,
@@ -5890,7 +6098,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_27112026141544_InvestorMeetOutcome27112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": 3.3,
@@ -5918,7 +6126,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_27112026130734_SEINTIMATIONANALYSTMEETSNOV2026_-_cancelled.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.41,
@@ -5946,7 +6154,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026143736_InvestorAnalystMeeting261120261.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -1.72,
@@ -5974,7 +6182,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_26112026111744_InvestorMeetOutcome26112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.0,
@@ -6002,7 +6210,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_26112026105032_InvestorAnalystMeeting26112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -1.72,
@@ -6030,7 +6238,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_25112026184120_BSENSE_Intimation_Investor_meet.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.96,
@@ -6058,7 +6266,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_25112026180104_SE_intimation-_HKB.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": 1.87,
@@ -6086,7 +6294,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_25112026163756_InvestorMeetIntimation25112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.0,
@@ -6114,7 +6322,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_25112026125508_REG30_Allotment_intimation_291_T10.pdf",
    "source": "nse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 3.27,
@@ -6142,7 +6350,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_25112026123715_StxIntimation_ChangeinRTAaddress_25Nov20267.pdf",
    "source": "nse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.36,
@@ -6170,7 +6378,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_24112026173302_Intimation24112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.37,
@@ -6198,7 +6406,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_24112026131238_BhartiAirtelSTXdisclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -0.52,
@@ -6226,7 +6434,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_24112026104607_Intimationtostockexchange.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -0.69,
@@ -6254,7 +6462,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_23112026175353_InvestorMeetOutcome23112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -3.08,
@@ -6282,7 +6490,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_23112026174359_SEINTIMATIONANALYSTMEETSNOV272026signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.58,
@@ -6310,7 +6518,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_23112026153129_KPIT_Investor_Conference_Kotak_Midcap_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -1.81,
@@ -6338,7 +6546,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_23112026074246_CompanyStatementforexchangesreleaseNov232026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-23",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": 2.59,
@@ -6366,7 +6574,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22112026000413_StxIntimation_PriceIncrease_22Nov20267.pdf",
    "source": "nse",
    "reaction_day": "2026-11-22",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -0.01,
@@ -6394,7 +6602,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_21112026203112_VimalClosingAnnouncement21112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-22",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": 2.06,
@@ -6422,7 +6630,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_21112026124625_SEIntimationSpecialWindow21112026_signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-21",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -1.32,
@@ -6450,7 +6658,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_20112026204256_SE_Intimation_-_PB_Results_-20112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-21",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -3.33,
@@ -6478,7 +6686,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_20112026175823_InvestorAnalystMeeting20112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-21",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -1.48,
@@ -6506,7 +6714,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_20112026170748_Analyst_meet.pdf",
    "source": "nse",
    "reaction_day": "2026-11-21",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -3.44,
@@ -6534,7 +6742,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DEEPAKNTR_20112026163129_NSESE20112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-21",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -0.67,
@@ -6562,7 +6770,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_20112026140538_STxIntimation_InvstCall_26Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 3.11,
@@ -6590,7 +6798,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_20112026121311_InvestorMeetOutcome20112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 0.51,
@@ -6618,7 +6826,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_20112026111957_Stock_Exchange_Intimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 0.51,
@@ -6646,7 +6854,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_19112026183441_SE_19112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 0.14,
@@ -6674,7 +6882,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_19112026174056_SEInt19112026_v1.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 1.43,
@@ -6702,7 +6910,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_19112026173306_SE_Intimation_19112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 1.43,
@@ -6730,7 +6938,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_18112026183153_KPIT_JM_Financial_India_Xchange_outcome_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-19",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-19",
     "move_pct": 0.14,
@@ -6758,7 +6966,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_18112026153820_Newspaper_Advertisement.pdf",
    "source": "nse",
    "reaction_day": "2026-11-19",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-19",
     "move_pct": 0.56,
@@ -6786,7 +6994,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_17112026184407_SE_17112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-18",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-18",
     "move_pct": -0.29,
@@ -6814,7 +7022,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_17112026182705_ConCallInvite_Nov20_2026_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-18",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-18",
     "move_pct": -1.61,
@@ -6842,7 +7050,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026155359_SE_Intimation_grant_of_ESOP_17112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-18",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-18",
     "move_pct": -0.83,
@@ -6870,7 +7078,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_17112026152051_final.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.29,
@@ -6898,7 +7106,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_17112026140114_Investor_Analyst_Meeting_17112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.86,
@@ -6926,7 +7134,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_17112026135613_SELetterESOP17112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.19,
@@ -6954,7 +7162,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_16112026201438_Regulation30AnnouncementVimal16112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 1.48,
@@ -6982,7 +7190,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_16112026192449_SE_16112026__1_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 1.65,
@@ -7010,7 +7218,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_16112026190520_BhartiAirtelSTXdisclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -0.71,
@@ -7038,7 +7246,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16112026175513_Intimationtostockexchange.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": -3.19,
@@ -7066,7 +7274,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_16112026174441_InvestorMeetOutcome16112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-17",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-17",
     "move_pct": 1.48,
@@ -7094,7 +7302,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_16112026112810_Intimationtostockexchange.pdf",
    "source": "nse",
    "reaction_day": "2026-11-16",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-16",
     "move_pct": 0.65,
@@ -7122,7 +7330,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_14112026155152_STX_intimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-15",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-16",
     "move_pct": 2.26,
@@ -7150,7 +7358,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_13112026182446_SE_13112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-14",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-16",
     "move_pct": 0.38,
@@ -7178,7 +7386,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_13112026163422_SE_Intimation-_VSR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-14",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-16",
     "move_pct": 1.55,
@@ -7206,7 +7414,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_13112026151900_SE.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": 0.33,
@@ -7234,7 +7442,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/IRCTC_13112026151135_Stxintimationnewspaper_Q2.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -2.81,
@@ -7262,7 +7470,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_13112026112141_Reg_30_-_Dematerialisation_letter_to_shareholders.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -0.47,
@@ -7290,7 +7498,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_12112026202324_SE_12112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": 0.0,
@@ -7318,7 +7526,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_12112026161655_KPIT_Investor_Conference_Avendus_and_JM_Financials_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -1.08,
@@ -7346,7 +7554,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_12112026161901_KPIT_Investor_Conference_Avendus_and_JM_Financials_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-13",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-13",
     "move_pct": -1.08,
@@ -7374,7 +7582,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_12112026143001_new3.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.83,
@@ -7402,7 +7610,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK3_12112026142725_Analystmeetintimation12112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": 0.71,
@@ -7430,7 +7638,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12112026115520_Investor_Meeting_17_18_19Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -1.22,
@@ -7458,7 +7666,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_11112026183310_BhartiAirtelSTXIntimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -0.62,
@@ -7486,7 +7694,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026134527_ESOP_Grant_SE_letter_1126.pdf",
    "source": "nse",
    "reaction_day": "2026-11-11",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 0.0,
@@ -7514,7 +7722,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_11112026095652_Letter_to_SE_Analyst_Meet.pdf",
    "source": "nse",
    "reaction_day": "2026-11-11",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 0.0,
@@ -7542,7 +7750,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_10112026121523_BFL_Reg_30_Outcome_PricingofPIpostVRFinal.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 1.31,
@@ -7570,7 +7778,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_09112026175712_SEINTIMATIONANALYSTMEETSNOV2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 1.63,
@@ -7598,7 +7806,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_09112026180719_ConCallInvite_Nov19_2026_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 3.76,
@@ -7626,7 +7834,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_09112026180456_ConCallInvite_Nov18_2026_Sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 3.76,
@@ -7654,7 +7862,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_09112026180247_ConCallInvite_Nov17_2026_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 3.76,
@@ -7682,7 +7890,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_09112026175741_ConCallInvite_Nov13_2026_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 3.76,
@@ -7710,7 +7918,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_09112026171125_SEIntimation_signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": -0.13,
@@ -7738,7 +7946,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_09112026125235_Investor_Analyst_Meeting_09112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-09",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 1.31,
@@ -7766,7 +7974,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/VPTPCL_07112026184018_reg_30_07-11-2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-08",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 2.13,
@@ -7794,7 +8002,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_07112026162848_Half_yearly_communication_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-08",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -2.11,
@@ -7822,7 +8030,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/HDFCBANK_06112026222722_SEIntimation_PBResults_06112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 1.26,
@@ -7850,7 +8058,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_06112026220329_Intimationtostockexchange.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -0.49,
@@ -7878,7 +8086,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026220150_SE_intimation_-_Appointment_of_ID.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -1.44,
@@ -7906,7 +8114,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_06112026214436_SE_intimation_Result_of_Postal_ballot.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": -1.44,
@@ -7934,7 +8142,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_06112026191022_Pre_CLSA_SE_06112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 0.33,
@@ -7962,7 +8170,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_06112026153645_AnalystMeetIntimation06112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-07",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-09",
     "move_pct": 1.63,
@@ -7990,7 +8198,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026144741_BhartiAirtelReg30disclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -8018,7 +8226,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_06112026130412_StxIntimationNewspaperAdv.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -8046,7 +8254,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_06112026103411_Investor_Analyst_Meeting_06112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 0.79,
@@ -8074,7 +8282,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_05112026233015_PersistentSEOutcomeAllotmentofCPsNovember52026signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": -0.92,
@@ -8102,7 +8310,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026193500_STX_IntimationMAReport.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -8130,7 +8338,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026193332_STX_IntimationMAReport.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 2.45,
@@ -8158,7 +8366,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_05112026171618_Reg30ESOPAllotmentNov.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 0.07,
@@ -8186,7 +8394,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA456_05112026155401_IntimationSE20261105_for_Analyst_and_Investor_meeting_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": 1.69,
@@ -8214,7 +8422,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_05112026140108_StxIntimation__2_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": -0.52,
@@ -8242,7 +8450,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_04112026214407_STXIntimationPostalBallotNotice.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": -0.52,
@@ -8270,7 +8478,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PAM_04112026185041_Intimation04112026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": 2.68,
@@ -8298,7 +8506,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_04112026165700_BhartiAirtelSTXintimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": -0.52,
@@ -8326,7 +8534,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_04112026164737_BhartiAirtelSTXdisclosure.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": -0.52,
@@ -8354,7 +8562,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_04112026153131_STXintimation.pdf",
    "source": "nse",
    "reaction_day": "2026-11-05",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-05",
     "move_pct": -0.52,
@@ -8382,7 +8590,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_04112026152849_SEintimationsScrutinizersReportSignedForUpload.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 2.47,
@@ -8410,7 +8618,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04112026150907_PersistentSEOutcomeAllotmentofNCDsNovember42026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -0.52,
@@ -8438,7 +8646,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04112026150426_PersistentSEOutcomeAllotmentofNCDsNovember42026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -0.52,
@@ -8466,7 +8674,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_04112026121821_SE.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 2.23,
@@ -8494,7 +8702,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KPITTECH_03112026223157_KPIT_RTA_change_in_Corporate_office_S.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.04,
@@ -8522,7 +8730,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_03112026222840_Airtelstx.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.13,
@@ -8550,7 +8758,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TCS_CORPCS_03112026185113_SEInt3112026_signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -2.52,
@@ -8578,7 +8786,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ASIANPAINT_03112026182217_Stock_exchange_intimation_Transcript_Q2FY26.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -0.8,
@@ -8606,7 +8814,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_03112026172946_Regulation30DisclosureRTAAddress.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.16,
@@ -8634,7 +8842,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/POLYCAB_03112026160106_IntimationtoStockexchange.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 1.19,
@@ -8662,7 +8870,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_03112026152936_ConCallInvite_Nov06_2026_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": 0.29,
@@ -8690,7 +8898,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_03112026112356_InvestorMeetOutcome031102026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": -0.4,
@@ -8718,7 +8926,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02112026193032_BFLEGMProceedings.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 1.1,
@@ -8746,7 +8954,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/ITC_02112026181547_SE_Results_.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 2.82,
@@ -8774,7 +8982,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_02112026174345_NSEIntimation_Concall_02Nov2026_sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 5.43,
@@ -8802,7 +9010,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/KSTPCL_02112026171009_Analyst_Call_Q2FY27.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 0.18,
@@ -8830,7 +9038,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/TRENT_02112026132637_Q2FY27_Financial_Results_-_Newspaper_Publication.pdf",
    "source": "nse",
    "reaction_day": "2026-11-02",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 0.96,
@@ -8858,7 +9066,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_01112026143902_Newspaper_31102026_Final_Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.87,
@@ -8886,7 +9094,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_31102026201341_SEIntimationforVR_-_31_October_2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.43,
@@ -8914,7 +9122,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/DIXON_31102026192630_NewspaperAdvertisement31101026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 11.99,
@@ -8942,7 +9150,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/kavinavora_31102026173331_SE_31102026_AR.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": 11.6,
@@ -8970,7 +9178,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_31102026173121_SEIntimationforFinancialResultsNewspaperadvertisement.pdf",
    "source": "nse",
    "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-02",
     "move_pct": -0.43,
@@ -9042,6 +9250,12 @@
   {
    "symbol": "ASIANPAINT",
    "date": "2026-11-30",
+   "kind": "price",
+   "text": "3.0× volume"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "date": "2026-11-30",
    "kind": "error",
    "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
   },
@@ -9050,6 +9264,12 @@
    "date": "2026-11-30",
    "kind": "error",
    "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
+  },
+  {
+   "symbol": "ETERNAL",
+   "date": "2026-11-30",
+   "kind": "price",
+   "text": "+5.2% (+3.1% vs Nifty)"
   },
   {
    "symbol": "ETERNAL",
@@ -9086,6 +9306,12 @@
    "date": "2026-11-30",
    "kind": "error",
    "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261031&str"
+  },
+  {
+   "symbol": "CDSL",
+   "date": "2026-11-30",
+   "kind": "price",
+   "text": "2.0× volume"
   },
   {
    "symbol": "KPITTECH",
@@ -9655,6 +9881,14 @@
    "vol_ratio": 0.56
   },
   {
+   "symbol": "RELIANCE",
+   "date": "2026-11-30",
+   "move_pct": 0.06,
+   "nifty_pct": 2.12,
+   "excess_pct": -2.06,
+   "vol_ratio": 0.62
+  },
+  {
    "symbol": "HDFCBANK",
    "date": "2026-11-02",
    "move_pct": 1.04,
@@ -9797,6 +10031,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.52,
    "vol_ratio": 0.76
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-30",
+   "move_pct": 1.99,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.13,
+   "vol_ratio": 0.97
   },
   {
    "symbol": "TCS",
@@ -9943,6 +10185,14 @@
    "vol_ratio": 0.91
   },
   {
+   "symbol": "TCS",
+   "date": "2026-11-30",
+   "move_pct": 1.08,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.05,
+   "vol_ratio": 1.46
+  },
+  {
    "symbol": "BHARTIARTL",
    "date": "2026-11-02",
    "move_pct": 0.82,
@@ -10085,6 +10335,14 @@
    "nifty_pct": -1.07,
    "excess_pct": -0.57,
    "vol_ratio": 0.43
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "date": "2026-11-30",
+   "move_pct": 3.79,
+   "nifty_pct": 2.12,
+   "excess_pct": 1.67,
+   "vol_ratio": 1.32
   },
   {
    "symbol": "ITC",
@@ -10231,6 +10489,14 @@
    "vol_ratio": 0.53
   },
   {
+   "symbol": "ITC",
+   "date": "2026-11-30",
+   "move_pct": 1.92,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.2,
+   "vol_ratio": 1.01
+  },
+  {
    "symbol": "LT",
    "date": "2026-11-02",
    "move_pct": 1.76,
@@ -10373,6 +10639,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.5,
    "vol_ratio": 0.43
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-11-30",
+   "move_pct": 2.23,
+   "nifty_pct": 2.12,
+   "excess_pct": 0.11,
+   "vol_ratio": 0.94
   },
   {
    "symbol": "SUNPHARMA",
@@ -10519,6 +10793,14 @@
    "vol_ratio": 0.67
   },
   {
+   "symbol": "SUNPHARMA",
+   "date": "2026-11-30",
+   "move_pct": 3.69,
+   "nifty_pct": 2.12,
+   "excess_pct": 1.57,
+   "vol_ratio": 1.91
+  },
+  {
    "symbol": "MARUTI",
    "date": "2026-11-02",
    "move_pct": 2.41,
@@ -10661,6 +10943,14 @@
    "nifty_pct": -1.07,
    "excess_pct": -0.71,
    "vol_ratio": 0.53
+  },
+  {
+   "symbol": "MARUTI",
+   "date": "2026-11-30",
+   "move_pct": 0.84,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.29,
+   "vol_ratio": 0.79
   },
   {
    "symbol": "BAJFINANCE",
@@ -10807,6 +11097,14 @@
    "vol_ratio": 0.69
   },
   {
+   "symbol": "BAJFINANCE",
+   "date": "2026-11-30",
+   "move_pct": 1.62,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.51,
+   "vol_ratio": 0.96
+  },
+  {
    "symbol": "ASIANPAINT",
    "date": "2026-11-02",
    "move_pct": 1.05,
@@ -10949,6 +11247,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.66,
    "vol_ratio": 0.47
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "date": "2026-11-30",
+   "move_pct": 0.53,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.59,
+   "vol_ratio": 2.99
   },
   {
    "symbol": "TRENT",
@@ -11095,6 +11401,14 @@
    "vol_ratio": 0.55
   },
   {
+   "symbol": "TRENT",
+   "date": "2026-11-30",
+   "move_pct": 1.1,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.02,
+   "vol_ratio": 1.24
+  },
+  {
    "symbol": "ETERNAL",
    "date": "2026-11-02",
    "move_pct": 0.1,
@@ -11237,6 +11551,14 @@
    "nifty_pct": -1.07,
    "excess_pct": -0.21,
    "vol_ratio": 0.81
+  },
+  {
+   "symbol": "ETERNAL",
+   "date": "2026-11-30",
+   "move_pct": 5.18,
+   "nifty_pct": 2.12,
+   "excess_pct": 3.06,
+   "vol_ratio": 1.36
   },
   {
    "symbol": "DIXON",
@@ -11383,6 +11705,14 @@
    "vol_ratio": 1.05
   },
   {
+   "symbol": "DIXON",
+   "date": "2026-11-30",
+   "move_pct": -0.68,
+   "nifty_pct": 2.12,
+   "excess_pct": -2.8,
+   "vol_ratio": 0.52
+  },
+  {
    "symbol": "PERSISTENT",
    "date": "2026-11-02",
    "move_pct": 0.05,
@@ -11525,6 +11855,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 3.01,
    "vol_ratio": 0.92
+  },
+  {
+   "symbol": "PERSISTENT",
+   "date": "2026-11-30",
+   "move_pct": 1.92,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.2,
+   "vol_ratio": 1.31
   },
   {
    "symbol": "POLYCAB",
@@ -11671,6 +12009,14 @@
    "vol_ratio": 1.15
   },
   {
+   "symbol": "POLYCAB",
+   "date": "2026-11-30",
+   "move_pct": 2.18,
+   "nifty_pct": 2.12,
+   "excess_pct": 0.06,
+   "vol_ratio": 0.71
+  },
+  {
    "symbol": "TATAPOWER",
    "date": "2026-11-02",
    "move_pct": 3.14,
@@ -11813,6 +12159,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 0.0,
    "vol_ratio": 1.02
+  },
+  {
+   "symbol": "TATAPOWER",
+   "date": "2026-11-30",
+   "move_pct": 0.94,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.18,
+   "vol_ratio": 0.91
   },
   {
    "symbol": "IRCTC",
@@ -11959,6 +12313,14 @@
    "vol_ratio": 1.01
   },
   {
+   "symbol": "IRCTC",
+   "date": "2026-11-30",
+   "move_pct": -0.15,
+   "nifty_pct": 2.12,
+   "excess_pct": -2.27,
+   "vol_ratio": 0.61
+  },
+  {
    "symbol": "CDSL",
    "date": "2026-11-02",
    "move_pct": -0.87,
@@ -12101,6 +12463,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 1.9,
    "vol_ratio": 1.8
+  },
+  {
+   "symbol": "CDSL",
+   "date": "2026-11-30",
+   "move_pct": 1.72,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.4,
+   "vol_ratio": 2.0
   },
   {
    "symbol": "KPITTECH",
@@ -12247,6 +12617,14 @@
    "vol_ratio": 0.46
   },
   {
+   "symbol": "KPITTECH",
+   "date": "2026-11-30",
+   "move_pct": 1.89,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.23,
+   "vol_ratio": 0.64
+  },
+  {
    "symbol": "DEEPAKNTR",
    "date": "2026-11-02",
    "move_pct": 0.78,
@@ -12389,6 +12767,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 2.2,
    "vol_ratio": 0.36
+  },
+  {
+   "symbol": "DEEPAKNTR",
+   "date": "2026-11-30",
+   "move_pct": -0.32,
+   "nifty_pct": 2.12,
+   "excess_pct": -2.44,
+   "vol_ratio": 0.19
   }
  ],
  "failed": []
