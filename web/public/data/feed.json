@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T09:20+05:30",
+ "generated_at": "2026-12-02T02:22+05:30",
  "window": [
-  "2026-11-01",
-  "2026-12-01"
+  "2026-11-02",
+  "2026-12-02"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     1167.7
-    ],
     [
      "2026-10-05",
      1186.4
@@ -198,10 +194,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     721.2
-    ],
     [
      "2026-10-05",
      704.8
@@ -366,10 +358,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     2075.0
-    ],
-    [
      "2026-10-05",
      2114.4
     ],
@@ -533,10 +521,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     1741.1
-    ],
-    [
      "2026-10-05",
      1779.9
     ],
@@ -696,10 +680,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     255.9
-    ],
-    [
      "2026-10-05",
      268.9
     ],
@@ -858,10 +838,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     3693.4
-    ],
     [
      "2026-10-05",
      3750.0
@@ -1026,10 +1002,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     1801.0
-    ],
-    [
      "2026-10-05",
      1779.7
     ],
@@ -1193,10 +1165,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     11386.0
-    ],
-    [
      "2026-10-05",
      11532.0
     ],
@@ -1343,6 +1311,10 @@
     [
      "2026-11-27",
      13765.0
+    ],
+    [
+     "2026-11-30",
+     13880.0
     ]
    ],
    "credibility": null
@@ -1351,10 +1323,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     948.3
-    ],
     [
      "2026-10-05",
      970.0
@@ -1519,10 +1487,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     2407.0
-    ],
-    [
      "2026-10-05",
      2366.0
     ],
@@ -1686,10 +1650,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     2580.0
-    ],
-    [
      "2026-10-05",
      2580.0
     ],
@@ -1848,10 +1808,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     313.9
-    ],
     [
      "2026-10-05",
      320.8
@@ -2012,10 +1968,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     12700.0
-    ],
-    [
      "2026-10-05",
      12748.0
     ],
@@ -2175,10 +2127,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     5367.0
-    ],
-    [
      "2026-10-05",
      5530.0
     ],
@@ -2325,6 +2273,10 @@
     [
      "2026-11-27",
      6320.0
+    ],
+    [
+     "2026-11-30",
+     6441.5
     ]
    ],
    "credibility": null
@@ -2333,10 +2285,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     7990.0
-    ],
     [
      "2026-10-05",
      8080.0
@@ -2501,10 +2449,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     350.15
-    ],
-    [
      "2026-10-05",
      351.5
     ],
@@ -2668,10 +2612,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     454.1
-    ],
-    [
      "2026-10-05",
      452.8
     ],
@@ -2831,10 +2771,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     1242.5
-    ],
-    [
      "2026-10-05",
      1250.0
     ],
@@ -2993,10 +2929,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-01",
-     492.0
-    ],
     [
      "2026-10-05",
      489.5
@@ -3161,10 +3093,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-01",
-     1492.8
-    ],
-    [
      "2026-10-05",
      1497.0
     ],
@@ -3321,10 +3249,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-01",
-   22421.95
-  ],
   [
    "2026-10-05",
    22555.75
@@ -4061,31 +3985,51 @@
    "collapsed": false
   },
   {
-   "id": "106838897",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-11-01T23:09",
-   "subject": "Transcript of the discussion on the Unaudited Financial Results (Consolidated and Standalone) of the Company for the quarter and half year ended September 30, 2026, at the analyst meet held on October 30, 2026, is attached and also available on the website of the Company.",
+   "id": "106875535",
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Ltd",
+   "filed": "2026-12-01T15:59",
+   "subject": "Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP",
    "headline": null,
    "note": null,
-   "category": "results",
-   "tier": "P2",
+   "category": "management_change",
+   "tier": "P1",
    "classified_by": "rule",
    "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_01112026230907_SE_01112026.pdf",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNPHARMA_ROID_105447_KMP_Doc.zip",
    "source": "nse",
-   "reaction_day": "2026-11-02",
+   "reaction_day": "2026-12-02",
    "last_bar": "2026-11-30",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 11.6,
-    "nifty_pct": 1.68,
-    "excess_pct": 9.92,
-    "vol_ratio": 5.83
-   },
-   "score": 350,
-   "reason": "Ranked high: results · +11.6% (+9.9% vs Nifty) · 5.8× volume",
-   "boosted": true,
+   "reaction": null,
+   "title": null,
+   "card_error": "ValueError: unexpected response from nsearchives.nseindia.in: b'PK\\x03\\x04\\x14\\x00\\x08\\x08\\x08\\x00l\\x7f\\x81]\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00 \\x00\\x00\\x00CIMG_524715_01122026155858_1.p'",
+   "score": 300,
+   "reason": "management change · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "106875511",
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Ltd",
+   "filed": "2026-12-01T15:46",
+   "subject": "Resignation of Senior Management Personnel",
+   "headline": null,
+   "note": null,
+   "category": "management_change",
+   "tier": "P1",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-02",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "title": null,
+   "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "score": 300,
+   "reason": "management change · Reaction pending",
+   "boosted": false,
    "collapsed": false
   },
   {
@@ -4544,6 +4488,98 @@
    "collapsed": false
   },
   {
+   "id": "106875396",
+   "symbol": "PERSISTENT",
+   "name": "Persistent Systems Ltd",
+   "filed": "2026-12-01T13:35",
+   "subject": "Persistent Systems Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption \".",
+   "headline": null,
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_01122026133530_PSLPressReleaseDecember12026signed.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "106875319",
+   "symbol": "MARUTI",
+   "name": "Maruti Suzuki India Ltd",
+   "filed": "2026-12-01T12:43",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: November 2026",
+   "headline": null,
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026124211_STxIntimation_Prod_Nov2026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "106875251",
+   "symbol": "MARUTI",
+   "name": "Maruti Suzuki India Ltd",
+   "filed": "2026-12-01T12:29",
+   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated December 01, 2026, titled \"Maruti Suzuki sales in November 2026\".",
+   "headline": null,
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/MARUTI_01122026122054_STxIntimation_Sales_Nov2026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "106875135",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-01T10:41",
+   "subject": "Larsen & Toubro Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+   "headline": null,
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/PAM_01122026104052_PressRelease01122026.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-01",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
    "id": "106872067",
    "symbol": "ASIANPAINT",
    "name": "Asian Paints Ltd",
@@ -4977,7 +5013,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_10112026115416_STxIntimation_SMCResults_FirstHalfYr_10Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-10",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-11",
     "move_pct": 1.99,
@@ -5266,7 +5302,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_02112026210459_Transcript_27Oct026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-03",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-03",
     "move_pct": 1.69,
@@ -5426,62 +5462,92 @@
    "collapsed": false
   },
   {
-   "id": "106838789",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki India Ltd",
-   "filed": "2026-11-01T14:44",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange about Maruti Suzuki Production Volume: October 2026",
+   "id": "106875836",
+   "symbol": "DIXON",
+   "name": "Dixon Technologies (India) Ltd",
+   "filed": "2026-12-01T18:20",
+   "subject": "Dixon Technologies (India) Limited has informed the Exchange about Outcome of Analyst/ Institutional Investor Meet",
    "headline": null,
    "note": null,
-   "category": "press_release",
-   "tier": "P2",
+   "category": "investor_meetings",
+   "tier": "P3",
    "classified_by": "rule",
    "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01112026143647_STxIntimation_Prod_Oct2026.pdf",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_01122026182017_InvestorMeetOutcome01122026.pdf",
    "source": "nse",
-   "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 2.41,
-    "nifty_pct": 1.68,
-    "excess_pct": 0.73,
-    "vol_ratio": 0.84
-   },
-   "title": null,
-   "score": 200,
-   "reason": "press release · +0.7% vs Nifty",
+   "reaction_day": "2026-12-02",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "investor meetings · Reaction pending",
    "boosted": false,
-   "collapsed": false
+   "collapsed": true
   },
   {
-   "id": "106838779",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki India Ltd",
-   "filed": "2026-11-01T13:45",
-   "subject": "Maruti Suzuki India Limited has informed the Exchange regarding a press release dated November 01, 2026, titled \"Maruti Suzuki sales in October 2026\".",
+   "id": "106875602",
+   "symbol": "TRENT",
+   "name": "Trent Ltd",
+   "filed": "2026-12-01T16:34",
+   "subject": "Trent Limited has informed the Exchange about Intimation of schedule of Analyst / Institutional Investors Meeting",
    "headline": null,
    "note": null,
-   "category": "press_release",
-   "tier": "P2",
+   "category": "investor_meetings",
+   "tier": "P3",
    "classified_by": "rule",
    "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_01112026133641_StxIntimation_Sales_Oct2026.pdf",
+   "url": "https://nsearchives.nseindia.in/corporate/TRENT_01122026163238_InvestorAnalystMeeting1122026.pdf",
    "source": "nse",
-   "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-27",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": 2.41,
-    "nifty_pct": 1.68,
-    "excess_pct": 0.73,
-    "vol_ratio": 0.84
-   },
-   "title": null,
-   "score": 200,
-   "reason": "press release · +0.7% vs Nifty",
+   "reaction_day": "2026-12-02",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "investor meetings · Reaction pending",
    "boosted": false,
-   "collapsed": false
+   "collapsed": true
+  },
+  {
+   "id": "106875589",
+   "symbol": "ETERNAL",
+   "name": "Eternal Ltd",
+   "filed": "2026-12-01T16:26",
+   "subject": "Eternal Limited has filed with exchange ESG Rating assigned by NSE Sustainability Ratings and Analytics Limited.",
+   "headline": null,
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_01122026162153_ESGRatingdisclosureNSEsigned.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-02",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "106875584",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd",
+   "filed": "2026-12-01T16:23",
+   "subject": "Reliance Industries Limited has informed the Exchange about Action(s) taken or orders passed",
+   "headline": null,
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://nsearchives.nseindia.in/corporate/Bparekh_01122026162251_RIL_SE_011226.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-02",
+   "last_bar": "2026-11-30",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "106874756",
@@ -5804,7 +5870,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_27112026144800_IntimationofscheduledpurchasefromthesecondarymarketNov2026Sd.pdf",
    "source": "nse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": 1.94,
@@ -6084,7 +6150,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_25112026123715_StxIntimation_ChangeinRTAaddress_25Nov20267.pdf",
    "source": "nse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.36,
@@ -6280,7 +6346,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_23112026074246_CompanyStatementforexchangesreleaseNov232026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-23",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": 2.59,
@@ -6308,7 +6374,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_22112026000413_StxIntimation_PriceIncrease_22Nov20267.pdf",
    "source": "nse",
    "reaction_day": "2026-11-22",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-23",
     "move_pct": -0.01,
@@ -6504,7 +6570,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_20112026140538_STxIntimation_InvstCall_26Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-20",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-20",
     "move_pct": 3.11,
@@ -7372,7 +7438,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_12112026115520_Investor_Meeting_17_18_19Nov2026.pdf",
    "source": "nse",
    "reaction_day": "2026-11-12",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-12",
     "move_pct": -1.22,
@@ -8016,7 +8082,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_05112026233015_PersistentSEOutcomeAllotmentofCPsNovember52026signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-06",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-06",
     "move_pct": -0.92,
@@ -8352,7 +8418,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04112026150907_PersistentSEOutcomeAllotmentofNCDsNovember42026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -0.52,
@@ -8380,7 +8446,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_04112026150426_PersistentSEOutcomeAllotmentofNCDsNovember42026Signed.pdf",
    "source": "nse",
    "reaction_day": "2026-11-04",
-   "last_bar": "2026-11-27",
+   "last_bar": "2026-11-30",
    "reaction": {
     "date": "2026-11-04",
     "move_pct": -0.52,
@@ -8784,150 +8850,129 @@
    "reason": "results · −0.7% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "106838788",
-   "symbol": "CDSL",
-   "name": "Central Depository Services (India) Ltd",
-   "filed": "2026-11-01T14:40",
-   "subject": "CDSL has informed the Exchange about Copy of Newspaper Publication",
-   "headline": "Company published newspaper advertisement of financial results for September 30, 2026",
-   "note": null,
-   "category": "results",
-   "tier": "P3",
-   "classified_by": "llm",
-   "classify_error": null,
-   "url": "https://nsearchives.nseindia.in/corporate/CDSL_01112026143902_Newspaper_31102026_Final_Signed.pdf",
-   "source": "nse",
-   "reaction_day": "2026-11-01",
-   "last_bar": "2026-11-30",
-   "reaction": {
-    "date": "2026-11-02",
-    "move_pct": -0.87,
-    "nifty_pct": 1.68,
-    "excess_pct": -2.55,
-    "vol_ratio": 3.02
-   },
-   "score": 100,
-   "reason": "results · −2.5% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
   {
    "symbol": "RELIANCE",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "HDFCBANK",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "TCS",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "BHARTIARTL",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "ITC",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "LT",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "MARUTI",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "TRENT",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "ETERNAL",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "DIXON",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "PERSISTENT",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "POLYCAB",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "TATAPOWER",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "IRCTC",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "KPITTECH",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
+  },
+  {
+   "symbol": "DEEPAKNTR",
+   "date": "2026-12-02",
+   "kind": "error",
+   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261102&str"
   },
   {
    "symbol": "SUNPHARMA",
    "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "TRENT",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "ETERNAL",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "DIXON",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "POLYCAB",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "IRCTC",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "KPITTECH",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-12-01",
-   "kind": "error",
-   "text": "BSE failed, used NSE: HTTPStatusError: Client error '403 Forbidden' for url 'https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&subcategory=-1&strSearch=P&strType=C&strPrevDate=20261101&str"
+   "kind": "filing",
+   "id": "106875535",
+   "text": "management change: Sun Pharmaceutical Industries Limited has informed the Exchange about Resignation of Director/KMP/SMP"
   },
   {
    "symbol": "HDFCBANK",
@@ -10567,6 +10612,14 @@
    "vol_ratio": 0.53
   },
   {
+   "symbol": "MARUTI",
+   "date": "2026-11-30",
+   "move_pct": 0.84,
+   "nifty_pct": 2.12,
+   "excess_pct": -1.29,
+   "vol_ratio": 0.79
+  },
+  {
    "symbol": "BAJFINANCE",
    "date": "2026-11-02",
    "move_pct": 2.16,
@@ -11469,6 +11522,14 @@
    "nifty_pct": -1.07,
    "excess_pct": 3.01,
    "vol_ratio": 0.92
+  },
+  {
+   "symbol": "PERSISTENT",
+   "date": "2026-11-30",
+   "move_pct": 1.92,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.2,
+   "vol_ratio": 1.31
   },
   {
    "symbol": "POLYCAB",
