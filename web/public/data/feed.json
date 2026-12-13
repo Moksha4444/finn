@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-12T23:29+05:30",
+ "generated_at": "2026-12-13T10:43+05:30",
  "window": [
-  "2026-11-12",
-  "2026-12-12"
+  "2026-11-13",
+  "2026-12-13"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     1158.9
-    ],
     [
      "2026-10-13",
      1166.7
@@ -210,10 +206,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     704.9
-    ],
     [
      "2026-10-13",
      714.0
@@ -390,10 +382,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     2125.0
-    ],
-    [
      "2026-10-13",
      2269.3
     ],
@@ -569,10 +557,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     1778.7
-    ],
-    [
      "2026-10-13",
      1806.5
     ],
@@ -744,10 +728,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     257.9
-    ],
-    [
      "2026-10-13",
      261.0
     ],
@@ -918,10 +898,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     3627.5
-    ],
     [
      "2026-10-13",
      3675.0
@@ -1098,10 +1074,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     1760.0
-    ],
-    [
      "2026-10-13",
      1770.7
     ],
@@ -1277,10 +1249,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     11315.0
-    ],
-    [
      "2026-10-13",
      11245.0
     ],
@@ -1451,10 +1419,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     957.25
-    ],
     [
      "2026-10-13",
      982.75
@@ -1631,10 +1595,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     2331.0
-    ],
-    [
      "2026-10-13",
      2376.0
     ],
@@ -1810,10 +1770,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     2913.0
-    ],
-    [
      "2026-10-13",
      2987.8
     ],
@@ -1984,10 +1940,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     323.0
-    ],
     [
      "2026-10-13",
      320.45
@@ -2160,10 +2112,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     12660.0
-    ],
-    [
      "2026-10-13",
      12740.0
     ],
@@ -2335,10 +2283,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     5787.0
-    ],
-    [
      "2026-10-13",
      5988.0
     ],
@@ -2509,10 +2453,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     8405.0
-    ],
     [
      "2026-10-13",
      8290.0
@@ -2689,10 +2629,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     343.7
-    ],
-    [
      "2026-10-13",
      345.0
     ],
@@ -2868,10 +2804,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     462.7
-    ],
-    [
      "2026-10-13",
      468.9
     ],
@@ -3043,10 +2975,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     1266.0
-    ],
-    [
      "2026-10-13",
      1292.0
     ],
@@ -3217,10 +3145,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-12",
-     481.0
-    ],
     [
      "2026-10-13",
      513.75
@@ -3397,10 +3321,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-12",
-     1618.3
-    ],
-    [
      "2026-10-13",
      1622.1
     ],
@@ -3569,10 +3489,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-12",
-   22363.35
-  ],
   [
    "2026-10-13",
    22721.95
@@ -4115,99 +4031,6 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "fund raise · +0.6% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "5ce51e74-0fd4-400e-bdd9-cb12db0cd2c6",
-   "symbol": "IRCTC",
-   "name": "Indian Railway Catering & Tourism Corporation Ltd",
-   "filed": "2026-11-12T17:45",
-   "subject": "Unaudited Financial Results (Standalone & Consolidated)\r\nFor The Quarter And Half Year Ended On September 30, 2026",
-   "headline": "Please find attached herewith Unaudited Financial Results for the quarter and half year ended on September 30, 2026.",
-   "note": null,
-   "category": "results",
-   "tier": "P1",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/788c2d34-b575-4343-b984-f1628be0e6c6.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -2.81,
-    "nifty_pct": -0.61,
-    "excess_pct": -2.2,
-    "vol_ratio": 1.6
-   },
-   "card": {
-    "type": "results",
-    "basis": "consolidated",
-    "unit": "₹ crore",
-    "note": "EBITDA = revenue from operations − (total expenses − finance costs − D&A): other income, associates and exceptional items excluded",
-    "periods": [
-     "30.09.2026",
-     "30.06.2026",
-     "30.09.2025"
-    ],
-    "lines": [
-     {
-      "name": "Revenue",
-      "value": 1333.07,
-      "qoq_pct": -2.7,
-      "yoy_pct": 16.3,
-      "values": [
-       1333.07,
-       1369.53,
-       1145.99
-      ]
-     },
-     {
-      "name": "EBITDA",
-      "value": 408.36,
-      "qoq_pct": 5.7,
-      "yoy_pct": 1.0,
-      "values": [
-       408.36,
-       386.28,
-       404.23
-      ]
-     },
-     {
-      "name": "PBT",
-      "value": 355.95,
-      "qoq_pct": -19.4,
-      "yoy_pct": -22.1,
-      "values": [
-       355.95,
-       441.68,
-       457.21
-      ]
-     },
-     {
-      "name": "PAT (to owners)",
-      "value": 263.56,
-      "qoq_pct": -20.2,
-      "yoy_pct": -22.9,
-      "values": [
-       263.56,
-       330.16,
-       342.02
-      ]
-     }
-    ],
-    "one_offs": [
-     "This quarter includes ₹116 cr one-off charge",
-     "Year-ago quarter includes ₹6 cr one-off gain"
-    ],
-    "pages": [
-     10
-    ],
-    "model_note": null
-   },
-   "score": 300,
-   "reason": "results · −2.2% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -5032,107 +4855,6 @@
    },
    "score": 200,
    "reason": "management change · +1.0% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "84eb3673-6777-498a-b5b9-db6515b0a7cb",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Ltd",
-   "filed": "2026-11-12T17:37",
-   "subject": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-   "headline": "Transcript of the Earnings Call dated November 6, 2026.",
-   "note": null,
-   "category": "earnings_call",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ff3e14f-7e97-4074-89c7-049408721c5e.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": 0.48,
-    "nifty_pct": -0.61,
-    "excess_pct": 1.09,
-    "vol_ratio": 0.57
-   },
-   "title": "Transcript of the Earnings Call dated November 6, 2026",
-   "score": 200,
-   "reason": "earnings call · +1.1% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "9e462613-1858-436b-b7e9-71d5b7086c6b",
-   "symbol": "IRCTC",
-   "name": "Indian Railway Catering & Tourism Corporation Ltd",
-   "filed": "2026-11-12T17:29",
-   "subject": "Board Meeting Outcome for Outcome Of Meeting Of The Board Of Directors Held On Thursday, November 12, 2026.",
-   "headline": "Board approved unaudited standalone and consolidated financial results for the quarter and half year ended September 30, 2026",
-   "note": null,
-   "category": "results",
-   "tier": "P2",
-   "classified_by": "llm",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85fd0472-5794-49ac-9025-a7b18f17e91d.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -2.81,
-    "nifty_pct": -0.61,
-    "excess_pct": -2.2,
-    "vol_ratio": 1.6
-   },
-   "score": 200,
-   "reason": "results · −2.2% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "16286674-572c-48bc-a47c-b8a9d5c07363",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Ltd",
-   "filed": "2026-11-12T17:27",
-   "subject": "Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
-   "headline": "Approval from the Reserve Bank of India for re-appointment of Mr. V. Srinivasa Rangan as the Whole-time Director (designated as Executive Director) of HDFC Bank Limited",
-   "note": "Re-appointment or change of designation; nobody joins or leaves",
-   "category": "management_change",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6df1f05c-9926-47ce-9896-94c41bdb71ab.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -1.02,
-    "nifty_pct": -0.61,
-    "excess_pct": -0.41,
-    "vol_ratio": 0.59
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "V. Srinivasa Rangan",
-      "change": "re-appointed",
-      "role": "Whole-time Director (designated as Executive Director)",
-      "effective": "November 23, 2026",
-      "bio": "Profile not in this filing",
-      "bio_page": null,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 200,
-   "reason": "management change · −0.4% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -8281,174 +8003,6 @@
    "reason": "unclassified · +0.1% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "874ba6d8-144c-4f43-8a43-cec2927ea144",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-11-12T20:22",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Please note that the Company executives will be participating in the Institutional Investors'' Meeting - JM Financial India Conference, scheduled to be held on November 17, 2026 at Mumbai. ....",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/55f9d4f5-8638-4669-abdb-7cc4127221fc.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": 0.0,
-    "nifty_pct": -0.61,
-    "excess_pct": 0.61,
-    "vol_ratio": 0.63
-   },
-   "score": 100,
-   "reason": "investor meetings · +0.6% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "11e7e700-4f15-431d-8fca-b32a49c3b975",
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Ltd",
-   "filed": "2026-11-12T16:32",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Intimation of the investor / analyst conference scheduled on Wednesday, November 18, 2026.",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7320672-e51f-4047-b49e-e53cbe71a0ad.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -1.08,
-    "nifty_pct": -0.61,
-    "excess_pct": -0.47,
-    "vol_ratio": 0.5
-   },
-   "score": 100,
-   "reason": "investor meetings · −0.5% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "a1bf53a3-9bed-4f91-bfde-ca40a6c2f528",
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Ltd",
-   "filed": "2026-11-12T16:28",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Intimation of the investor / analyst conference scheduled on Monday, November 16, 2026",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/df35ab63-de36-4daf-b7c4-04c5d2fba0b9.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -1.08,
-    "nifty_pct": -0.61,
-    "excess_pct": -0.47,
-    "vol_ratio": 0.5
-   },
-   "score": 100,
-   "reason": "investor meetings · −0.5% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "31e07b34-c3d0-45ff-aaa2-7be527aea4eb",
-   "symbol": "TATAPOWER",
-   "name": "Tata Power Company Ltd",
-   "filed": "2026-11-12T14:32",
-   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "Newspaper Advertisement - Financial results for Q2 FY27",
-   "note": null,
-   "category": "results",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1570c4a2-da85-4152-8c92-38fc6ab69878.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-12",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-12",
-    "move_pct": -0.83,
-    "nifty_pct": 0.18,
-    "excess_pct": -1.01,
-    "vol_ratio": 3.73
-   },
-   "score": 100,
-   "reason": "results · −1.0% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "79f22cb2-fee0-4d03-a8c0-1fe31e06e341",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Ltd",
-   "filed": "2026-11-12T14:21",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Intimation of Schedule of Analyst/Institutional Investor Meetings under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d01ef203-cd61-4f19-b88b-7a373979e5b5.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-12",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-12",
-    "move_pct": 0.71,
-    "nifty_pct": 0.18,
-    "excess_pct": 0.53,
-    "vol_ratio": 1.0
-   },
-   "score": 100,
-   "reason": "investor meetings · +0.5% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "baf9dbfc-15c7-4c76-b287-b1346de91f5b",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki India Ltd",
-   "filed": "2026-11-12T11:57",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Schedule of Investor Meetings",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/19833a7e-2123-409e-990d-b9c1bfd1a543.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-12",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-12",
-    "move_pct": -1.22,
-    "nifty_pct": 0.18,
-    "excess_pct": -1.4,
-    "vol_ratio": 1.29
-   },
-   "score": 100,
-   "reason": "investor meetings · −1.4% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
@@ -8799,42 +8353,9 @@
    "date": "2026-11-13",
    "kind": "price",
    "text": "2.0× volume"
-  },
-  {
-   "symbol": "BAJFINANCE",
-   "date": "2026-11-12",
-   "kind": "price",
-   "text": "+3.4% (+3.2% vs Nifty)"
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-11-12",
-   "kind": "price",
-   "text": "3.7× volume"
-  },
-  {
-   "symbol": "IRCTC",
-   "date": "2026-11-12",
-   "kind": "filing",
-   "id": "5ce51e74-0fd4-400e-bdd9-cb12db0cd2c6",
-   "text": "results: Please find attached herewith Unaudited Financial Results for the quarter and half year ended on September 30, 2026."
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-11-12",
-   "kind": "price",
-   "text": "+3.4% (+3.2% vs Nifty) · 3.3× volume"
   }
  ],
  "days": [
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-12",
-   "move_pct": 0.32,
-   "nifty_pct": 0.18,
-   "excess_pct": 0.15,
-   "vol_ratio": 0.64
-  },
   {
    "symbol": "RELIANCE",
    "date": "2026-11-13",
@@ -8994,14 +8515,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.33,
    "vol_ratio": 0.8
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-12",
-   "move_pct": 0.71,
-   "nifty_pct": 0.18,
-   "excess_pct": 0.53,
-   "vol_ratio": 1.0
   },
   {
    "symbol": "HDFCBANK",
@@ -9165,14 +8678,6 @@
   },
   {
    "symbol": "TCS",
-   "date": "2026-11-12",
-   "move_pct": -1.2,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.38,
-   "vol_ratio": 0.37
-  },
-  {
-   "symbol": "TCS",
    "date": "2026-11-13",
    "move_pct": -1.43,
    "nifty_pct": -0.61,
@@ -9329,14 +8834,6 @@
    "move_pct": -0.88,
    "nifty_pct": 0.79,
    "excess_pct": -1.67,
-   "vol_ratio": 0.72
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "date": "2026-11-12",
-   "move_pct": -0.62,
-   "nifty_pct": 0.18,
-   "excess_pct": -0.79,
    "vol_ratio": 0.72
   },
   {
@@ -9501,14 +8998,6 @@
   },
   {
    "symbol": "ITC",
-   "date": "2026-11-12",
-   "move_pct": -0.33,
-   "nifty_pct": 0.18,
-   "excess_pct": -0.51,
-   "vol_ratio": 0.91
-  },
-  {
-   "symbol": "ITC",
    "date": "2026-11-13",
    "move_pct": 0.33,
    "nifty_pct": -0.61,
@@ -9666,14 +9155,6 @@
    "nifty_pct": 0.79,
    "excess_pct": 0.67,
    "vol_ratio": 0.8
-  },
-  {
-   "symbol": "LT",
-   "date": "2026-11-12",
-   "move_pct": -1.25,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.43,
-   "vol_ratio": 0.99
   },
   {
    "symbol": "LT",
@@ -9837,14 +9318,6 @@
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-11-12",
-   "move_pct": -0.91,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.08,
-   "vol_ratio": 1.09
-  },
-  {
-   "symbol": "SUNPHARMA",
    "date": "2026-11-13",
    "move_pct": -0.27,
    "nifty_pct": -0.61,
@@ -10002,14 +9475,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.32,
    "vol_ratio": 0.91
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-11-12",
-   "move_pct": -1.22,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.4,
-   "vol_ratio": 1.29
   },
   {
    "symbol": "MARUTI",
@@ -10173,14 +9638,6 @@
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-11-12",
-   "move_pct": 3.36,
-   "nifty_pct": 0.18,
-   "excess_pct": 3.18,
-   "vol_ratio": 1.21
-  },
-  {
-   "symbol": "BAJFINANCE",
    "date": "2026-11-13",
    "move_pct": 0.18,
    "nifty_pct": -0.61,
@@ -10338,14 +9795,6 @@
    "nifty_pct": 0.79,
    "excess_pct": 1.32,
    "vol_ratio": 0.72
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-11-12",
-   "move_pct": -0.54,
-   "nifty_pct": 0.18,
-   "excess_pct": -0.72,
-   "vol_ratio": 0.76
   },
   {
    "symbol": "ASIANPAINT",
@@ -10509,14 +9958,6 @@
   },
   {
    "symbol": "TRENT",
-   "date": "2026-11-12",
-   "move_pct": -1.32,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.5,
-   "vol_ratio": 0.59
-  },
-  {
-   "symbol": "TRENT",
    "date": "2026-11-13",
    "move_pct": -0.47,
    "nifty_pct": -0.61,
@@ -10674,14 +10115,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.42,
    "vol_ratio": 0.38
-  },
-  {
-   "symbol": "ETERNAL",
-   "date": "2026-11-12",
-   "move_pct": 0.9,
-   "nifty_pct": 0.18,
-   "excess_pct": 0.72,
-   "vol_ratio": 0.54
   },
   {
    "symbol": "ETERNAL",
@@ -10845,14 +10278,6 @@
   },
   {
    "symbol": "DIXON",
-   "date": "2026-11-12",
-   "move_pct": 0.74,
-   "nifty_pct": 0.18,
-   "excess_pct": 0.57,
-   "vol_ratio": 0.78
-  },
-  {
-   "symbol": "DIXON",
    "date": "2026-11-13",
    "move_pct": -1.49,
    "nifty_pct": -0.61,
@@ -11010,14 +10435,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.81,
    "vol_ratio": 0.99
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-11-12",
-   "move_pct": 0.95,
-   "nifty_pct": 0.18,
-   "excess_pct": 0.77,
-   "vol_ratio": 0.48
   },
   {
    "symbol": "PERSISTENT",
@@ -11181,14 +10598,6 @@
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-11-12",
-   "move_pct": 1.67,
-   "nifty_pct": 0.18,
-   "excess_pct": 1.49,
-   "vol_ratio": 1.33
-  },
-  {
-   "symbol": "POLYCAB",
    "date": "2026-11-13",
    "move_pct": -2.18,
    "nifty_pct": -0.61,
@@ -11346,14 +10755,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.08,
    "vol_ratio": 0.47
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-11-12",
-   "move_pct": -0.83,
-   "nifty_pct": 0.18,
-   "excess_pct": -1.01,
-   "vol_ratio": 3.73
   },
   {
    "symbol": "TATAPOWER",
@@ -11517,14 +10918,6 @@
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-11-12",
-   "move_pct": -0.24,
-   "nifty_pct": 0.18,
-   "excess_pct": -0.42,
-   "vol_ratio": 1.71
-  },
-  {
-   "symbol": "IRCTC",
    "date": "2026-11-13",
    "move_pct": -2.81,
    "nifty_pct": -0.61,
@@ -11682,14 +11075,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.32,
    "vol_ratio": 0.74
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-11-12",
-   "move_pct": 3.41,
-   "nifty_pct": 0.18,
-   "excess_pct": 3.24,
-   "vol_ratio": 3.27
   },
   {
    "symbol": "CDSL",
@@ -11853,14 +11238,6 @@
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-11-12",
-   "move_pct": 2.21,
-   "nifty_pct": 0.18,
-   "excess_pct": 2.03,
-   "vol_ratio": 0.49
-  },
-  {
-   "symbol": "KPITTECH",
    "date": "2026-11-13",
    "move_pct": -1.08,
    "nifty_pct": -0.61,
@@ -12018,14 +11395,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -3.88,
    "vol_ratio": 0.63
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-11-12",
-   "move_pct": 2.28,
-   "nifty_pct": 0.18,
-   "excess_pct": 2.11,
-   "vol_ratio": 0.51
   },
   {
    "symbol": "DEEPAKNTR",
