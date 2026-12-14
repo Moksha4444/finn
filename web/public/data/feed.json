@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T09:52+05:30",
+ "generated_at": "2026-12-15T00:30+05:30",
  "window": [
-  "2026-11-14",
-  "2026-12-14"
+  "2026-11-15",
+  "2026-12-15"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     1174.6
-    ],
     [
      "2026-10-15",
      1215.0
@@ -202,10 +198,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     710.7
-    ],
     [
      "2026-10-15",
      726.85
@@ -374,10 +366,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     2304.9
-    ],
-    [
      "2026-10-15",
      2350.0
     ],
@@ -545,10 +533,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     1794.6
-    ],
-    [
      "2026-10-15",
      1854.0
     ],
@@ -712,10 +696,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     261.5
-    ],
-    [
      "2026-10-15",
      263.9
     ],
@@ -878,10 +858,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     3642.0
-    ],
     [
      "2026-10-15",
      3632.0
@@ -1050,10 +1026,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     1746.4
-    ],
-    [
      "2026-10-15",
      1764.0
     ],
@@ -1221,10 +1193,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     11178.0
-    ],
-    [
      "2026-10-15",
      11445.0
     ],
@@ -1387,10 +1355,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     957.0
-    ],
     [
      "2026-10-15",
      965.25
@@ -1559,10 +1523,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     2344.7
-    ],
-    [
      "2026-10-15",
      2350.0
     ],
@@ -1730,10 +1690,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     2971.0
-    ],
-    [
      "2026-10-15",
      2949.7
     ],
@@ -1896,10 +1852,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     316.0
-    ],
     [
      "2026-10-15",
      323.0
@@ -2064,10 +2016,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     12820.0
-    ],
-    [
      "2026-10-15",
      12666.0
     ],
@@ -2231,10 +2179,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     5898.0
-    ],
-    [
      "2026-10-15",
      5840.0
     ],
@@ -2397,10 +2341,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     8335.0
-    ],
     [
      "2026-10-15",
      8207.0
@@ -2569,10 +2509,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     353.0
-    ],
-    [
      "2026-10-15",
      349.8
     ],
@@ -2740,10 +2676,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     477.1
-    ],
-    [
      "2026-10-15",
      469.35
     ],
@@ -2907,10 +2839,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     1284.0
-    ],
-    [
      "2026-10-15",
      1293.0
     ],
@@ -3073,10 +3001,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-14",
-     523.8
-    ],
     [
      "2026-10-15",
      526.0
@@ -3245,10 +3169,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-14",
-     1645.4
-    ],
-    [
      "2026-10-15",
      1599.6
     ],
@@ -3409,10 +3329,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-14",
-   22622.7
-  ],
   [
    "2026-10-15",
    22997.35
@@ -3627,6 +3543,54 @@
    "score": 350,
    "reason": "Ranked high: results · 2.6× volume",
    "boosted": true,
+   "collapsed": false
+  },
+  {
+   "id": "5e4e9028-0723-4e91-95a0-5ec1a33f88a2",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-14T20:17",
+   "subject": "Execution Of Shareholders'' Agreement And Share Subscription Agreement By Vyoma.AI Limited And Its Subsidiary, LTN Compute Private Limited, With NVIDIA Corporation And Allotment Of Shares Subscribed",
+   "headline": "Execution of Shareholders'' Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed",
+   "note": null,
+   "category": "fund_raise",
+   "tier": "P1",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-15",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "title": null,
+   "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "score": 300,
+   "reason": "fund raise · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "6627d104-a8da-4384-a757-fe32453b2b33",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Ltd",
+   "filed": "2026-12-14T20:02",
+   "subject": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "headline": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+   "note": null,
+   "category": "management_change",
+   "tier": "P1",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-15",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "title": null,
+   "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "score": 300,
+   "reason": "management change · Reaction pending",
+   "boosted": false,
    "collapsed": false
   },
   {
@@ -3947,6 +3911,52 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "fund raise · +0.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "f70e5196-10c4-42a2-967f-323d7a83da5d",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-14T13:19",
+   "subject": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Please find enclosed intimation with respect to ESG Rating",
+   "note": null,
+   "category": "credit_rating",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e82e276-9f19-487c-b44e-570dd1ea7785.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-14",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "credit rating · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "200876d7-21ae-4123-b418-bed685d1e2b7",
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Ltd",
+   "filed": "2026-12-14T11:31",
+   "subject": "Press Release - TCS Launches 10Th Gemini Experience Center Globally And First In UK&I And Europe To Help Accelerate Agentic AI Transformation",
+   "headline": "Press Release - TCS launches 10th Gemini Experience Center globally and first in UK&I and Europe to help accelerate agentic AI transformation",
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/063b0181-a6ea-4891-ada1-20e0d812921b.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-14",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
@@ -4729,6 +4739,72 @@
    "reason": "press release · −1.3% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "432aa753-c3a2-425c-8433-513fe444c3d0",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Ltd",
+   "filed": "2026-12-14T19:47",
+   "subject": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
+   "headline": "Grant of Stock Options and Restricted Stock Units under ESOP/ RSU scheme",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-15",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "e5e0ba3b-409f-419f-8bdf-dafd819e0bd6",
+   "symbol": "ITC",
+   "name": "ITC Ltd",
+   "filed": "2026-12-14T19:06",
+   "subject": "Strategic Combination Of ITC Infotech India Limited\r\nAnd Happiest Minds Technologies Limited - Update\r\n",
+   "headline": "Strategic combination of ITC Infotech India Limited and Happiest Minds Technologies Limited - Update",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7dfcaf5-b026-4c36-ae51-ec9ac15345bd.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-15",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "6de06340-327b-4403-97a6-69afc932c121",
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Ltd",
+   "filed": "2026-12-14T18:14",
+   "subject": " Enterprise Cyber Resilience - TCS Pov",
+   "headline": "Enterprise Cyber Resilience - TCS PoV",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db933338-2d0d-4686-9de3-8933d5a65070.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-15",
+   "last_bar": "2026-12-11",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "64191046-85ac-4a6e-afb9-1cb6ef915135",
@@ -7735,37 +7811,23 @@
    "reason": "investor meetings · +0.1% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "31275412-5df1-4bf8-9c4f-731ef6d33956",
-   "symbol": "BHARTIARTL",
-   "name": "Bharti Airtel Ltd",
-   "filed": "2026-11-14T16:01",
-   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "Publication of Newspaper Advertisements w.r.t. claiming proceeds of fractional entitlements of the Company.",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a68bf781-d41a-4320-a9f5-2d8d4c8a08a3.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-15",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-16",
-    "move_pct": 2.26,
-    "nifty_pct": 0.58,
-    "excess_pct": 1.67,
-    "vol_ratio": 0.89
-   },
-   "score": 100,
-   "reason": "unclassified · +1.7% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-14",
+   "kind": "filing",
+   "id": "6627d104-a8da-4384-a757-fe32453b2b33",
+   "text": "management change: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015"
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-12-14",
+   "kind": "filing",
+   "id": "5e4e9028-0723-4e91-95a0-5ec1a33f88a2",
+   "text": "fund raise: Execution of Shareholders'' Agreement and Share Subscription Agreement by Vyoma.AI Limited and its subsidiary, LTN Compute Private Limited, with NVIDIA Corporation and allotment of shares subscribed"
+  },
   {
    "symbol": "SUNPHARMA",
    "date": "2026-12-11",
