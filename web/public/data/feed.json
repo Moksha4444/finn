@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-13T10:43+05:30",
+ "generated_at": "2026-12-14T09:52+05:30",
  "window": [
-  "2026-11-13",
-  "2026-12-13"
+  "2026-11-14",
+  "2026-12-14"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     1166.7
-    ],
     [
      "2026-10-14",
      1174.6
@@ -206,10 +202,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     714.0
-    ],
     [
      "2026-10-14",
      710.7
@@ -382,10 +374,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     2269.3
-    ],
-    [
      "2026-10-14",
      2304.9
     ],
@@ -557,10 +545,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     1806.5
-    ],
-    [
      "2026-10-14",
      1794.6
     ],
@@ -728,10 +712,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     261.0
-    ],
-    [
      "2026-10-14",
      261.5
     ],
@@ -898,10 +878,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     3675.0
-    ],
     [
      "2026-10-14",
      3642.0
@@ -1074,10 +1050,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     1770.7
-    ],
-    [
      "2026-10-14",
      1746.4
     ],
@@ -1249,10 +1221,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     11245.0
-    ],
-    [
      "2026-10-14",
      11178.0
     ],
@@ -1419,10 +1387,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     982.75
-    ],
     [
      "2026-10-14",
      957.0
@@ -1595,10 +1559,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     2376.0
-    ],
-    [
      "2026-10-14",
      2344.7
     ],
@@ -1770,10 +1730,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     2987.8
-    ],
-    [
      "2026-10-14",
      2971.0
     ],
@@ -1940,10 +1896,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     320.45
-    ],
     [
      "2026-10-14",
      316.0
@@ -2112,10 +2064,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     12740.0
-    ],
-    [
      "2026-10-14",
      12820.0
     ],
@@ -2283,10 +2231,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     5988.0
-    ],
-    [
      "2026-10-14",
      5898.0
     ],
@@ -2453,10 +2397,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     8290.0
-    ],
     [
      "2026-10-14",
      8335.0
@@ -2629,10 +2569,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     345.0
-    ],
-    [
      "2026-10-14",
      353.0
     ],
@@ -2804,10 +2740,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     468.9
-    ],
-    [
      "2026-10-14",
      477.1
     ],
@@ -2975,10 +2907,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     1292.0
-    ],
-    [
      "2026-10-14",
      1284.0
     ],
@@ -3145,10 +3073,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-13",
-     513.75
-    ],
     [
      "2026-10-14",
      523.8
@@ -3321,10 +3245,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-13",
-     1622.1
-    ],
-    [
      "2026-10-14",
      1645.4
     ],
@@ -3489,10 +3409,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-13",
-   22721.95
-  ],
   [
    "2026-10-14",
    22622.7
@@ -4811,50 +4727,6 @@
    "title": null,
    "score": 200,
    "reason": "press release · −1.3% vs Nifty",
-   "boosted": false,
-   "collapsed": false
-  },
-  {
-   "id": "44ba0161-d9e4-4bd1-aae7-eb3bc46319dd",
-   "symbol": "HDFCBANK",
-   "name": "HDFC Bank Ltd",
-   "filed": "2026-11-13T16:30",
-   "subject": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-   "headline": "Re-appointment of Mr. V. Srinivasa Rangan as the Whole-time Director(designated as Executive Director) of HDFC Bank Limited.",
-   "note": "Re-appointment or change of designation; nobody joins or leaves",
-   "category": "management_change",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b9eb8a8-fa88-453b-810f-b55034589aac.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-14",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-16",
-    "move_pct": 1.55,
-    "nifty_pct": 0.58,
-    "excess_pct": 0.97,
-    "vol_ratio": 0.69
-   },
-   "title": null,
-   "card": {
-    "type": "management_change",
-    "people": [
-     {
-      "name": "Mr. V. Srinivasa Rangan",
-      "change": "re-appointed",
-      "role": "Whole-time Director (designated as Executive Director)",
-      "effective": "November 23, 2026",
-      "bio": "Mr. V. Srinivasa Rangan is the Executive Director of the Bank and heads the Human Resources, Corporate Legal, Group Oversight & Secretarial, Investment Banking, Information Security Group, Ethics Function and Fraud & Vigilance functions of the Bank. Mr. Rangan was an Executive Director & Chief Financial Officer of HDFC Limited prior to its amalgamation with the Bank w.e.f. July 1, 2023. He holds a Bachelor’s degree in Commerce from University of Delhi and is an Associate of the Institute of Chartered Accountants of India (ICAI).",
-      "bio_page": 4,
-      "profile_ref": null
-     }
-    ],
-    "model_note": null
-   },
-   "score": 200,
-   "reason": "management change · +1.0% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -7891,118 +7763,6 @@
    "reason": "unclassified · +1.7% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "5fd0fe11-f12c-44ab-8be0-16d1748e154e",
-   "symbol": "RELIANCE",
-   "name": "Reliance Industries Ltd",
-   "filed": "2026-11-13T18:23",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Please note that the Company executives will be participating in the Institutional Investors'' Meeting - Morgan Stanley 25th Annual Asia-Pacific Summit, scheduled to be held on November ....",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3f614a9e-94b0-42ef-8145-ba0055ba7be5.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-14",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-16",
-    "move_pct": 0.38,
-    "nifty_pct": 0.58,
-    "excess_pct": -0.2,
-    "vol_ratio": 0.35
-   },
-   "score": 100,
-   "reason": "investor meetings · −0.2% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "0bd775cb-5a70-4d6d-8636-d960b219b4fd",
-   "symbol": "ITC",
-   "name": "ITC Ltd",
-   "filed": "2026-11-13T15:16",
-   "subject": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "headline": "Allotment of Shares under the Company''s Employee Stock Option Schemes",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/549cc510-62f9-4022-b62b-58e3e72ad671.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": 0.33,
-    "nifty_pct": -0.61,
-    "excess_pct": 0.95,
-    "vol_ratio": 0.41
-   },
-   "score": 100,
-   "reason": "unclassified · +0.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "f0470855-d9c4-4ed0-a777-c5d6b19074e0",
-   "symbol": "IRCTC",
-   "name": "Indian Railway Catering & Tourism Corporation Ltd",
-   "filed": "2026-11-13T15:10",
-   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "IRCTC published newspaper notice of financial results for September 30, 2026",
-   "note": null,
-   "category": "press_release",
-   "tier": "P3",
-   "classified_by": "llm",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/95651ec6-7981-473a-9005-26a5d06d478c.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -2.81,
-    "nifty_pct": -0.61,
-    "excess_pct": -2.2,
-    "vol_ratio": 1.6
-   },
-   "score": 100,
-   "reason": "press release · −2.2% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "ae1fadc1-1107-422a-9a6d-097e5d56319c",
-   "symbol": "TRENT",
-   "name": "Trent Ltd",
-   "filed": "2026-11-13T11:25",
-   "subject": "Reminder Letter To Shareholders To Dematerialise The Shares",
-   "headline": "Company sent reminder letter to shareholders to dematerialise physical shares",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "llm",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce3cb1dd-0d97-4fd3-8c15-78b958145ad4.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-13",
-   "last_bar": "2026-12-11",
-   "reaction": {
-    "date": "2026-11-13",
-    "move_pct": -0.47,
-    "nifty_pct": -0.61,
-    "excess_pct": 0.15,
-    "vol_ratio": 0.57
-   },
-   "score": 100,
-   "reason": "unclassified · +0.1% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
@@ -8347,23 +8107,9 @@
    "date": "2026-11-16",
    "kind": "price",
    "text": "−2.8% (−3.4% vs Nifty)"
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-11-13",
-   "kind": "price",
-   "text": "2.0× volume"
   }
  ],
  "days": [
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-13",
-   "move_pct": 0.0,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.61,
-   "vol_ratio": 0.63
-  },
   {
    "symbol": "RELIANCE",
    "date": "2026-11-16",
@@ -8515,14 +8261,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.33,
    "vol_ratio": 0.8
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-13",
-   "move_pct": -1.02,
-   "nifty_pct": -0.61,
-   "excess_pct": -0.41,
-   "vol_ratio": 0.59
   },
   {
    "symbol": "HDFCBANK",
@@ -8678,14 +8416,6 @@
   },
   {
    "symbol": "TCS",
-   "date": "2026-11-13",
-   "move_pct": -1.43,
-   "nifty_pct": -0.61,
-   "excess_pct": -0.82,
-   "vol_ratio": 0.63
-  },
-  {
-   "symbol": "TCS",
    "date": "2026-11-16",
    "move_pct": -0.1,
    "nifty_pct": 0.58,
@@ -8835,14 +8565,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.67,
    "vol_ratio": 0.72
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "date": "2026-11-13",
-   "move_pct": 0.48,
-   "nifty_pct": -0.61,
-   "excess_pct": 1.09,
-   "vol_ratio": 0.57
   },
   {
    "symbol": "BHARTIARTL",
@@ -8998,14 +8720,6 @@
   },
   {
    "symbol": "ITC",
-   "date": "2026-11-13",
-   "move_pct": 0.33,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.95,
-   "vol_ratio": 0.41
-  },
-  {
-   "symbol": "ITC",
    "date": "2026-11-16",
    "move_pct": 3.54,
    "nifty_pct": 0.58,
@@ -9155,14 +8869,6 @@
    "nifty_pct": 0.79,
    "excess_pct": 0.67,
    "vol_ratio": 0.8
-  },
-  {
-   "symbol": "LT",
-   "date": "2026-11-13",
-   "move_pct": -0.37,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.24,
-   "vol_ratio": 0.64
   },
   {
    "symbol": "LT",
@@ -9318,14 +9024,6 @@
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-11-13",
-   "move_pct": -0.27,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.35,
-   "vol_ratio": 0.88
-  },
-  {
-   "symbol": "SUNPHARMA",
    "date": "2026-11-16",
    "move_pct": -0.66,
    "nifty_pct": 0.58,
@@ -9475,14 +9173,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.32,
    "vol_ratio": 0.91
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-11-13",
-   "move_pct": -1.31,
-   "nifty_pct": -0.61,
-   "excess_pct": -0.69,
-   "vol_ratio": 0.88
   },
   {
    "symbol": "MARUTI",
@@ -9638,14 +9328,6 @@
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-11-13",
-   "move_pct": 0.18,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.79,
-   "vol_ratio": 1.18
-  },
-  {
-   "symbol": "BAJFINANCE",
    "date": "2026-11-16",
    "move_pct": -0.63,
    "nifty_pct": 0.58,
@@ -9795,14 +9477,6 @@
    "nifty_pct": 0.79,
    "excess_pct": 1.32,
    "vol_ratio": 0.72
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-11-13",
-   "move_pct": 0.53,
-   "nifty_pct": -0.61,
-   "excess_pct": 1.15,
-   "vol_ratio": 0.56
   },
   {
    "symbol": "ASIANPAINT",
@@ -9958,14 +9632,6 @@
   },
   {
    "symbol": "TRENT",
-   "date": "2026-11-13",
-   "move_pct": -0.47,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.15,
-   "vol_ratio": 0.57
-  },
-  {
-   "symbol": "TRENT",
    "date": "2026-11-16",
    "move_pct": 1.22,
    "nifty_pct": 0.58,
@@ -10115,14 +9781,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.42,
    "vol_ratio": 0.38
-  },
-  {
-   "symbol": "ETERNAL",
-   "date": "2026-11-13",
-   "move_pct": -0.19,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.42,
-   "vol_ratio": 0.49
   },
   {
    "symbol": "ETERNAL",
@@ -10278,14 +9936,6 @@
   },
   {
    "symbol": "DIXON",
-   "date": "2026-11-13",
-   "move_pct": -1.49,
-   "nifty_pct": -0.61,
-   "excess_pct": -0.88,
-   "vol_ratio": 0.5
-  },
-  {
-   "symbol": "DIXON",
    "date": "2026-11-16",
    "move_pct": 0.72,
    "nifty_pct": 0.58,
@@ -10435,14 +10085,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.81,
    "vol_ratio": 0.99
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-11-13",
-   "move_pct": -0.45,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.17,
-   "vol_ratio": 0.44
   },
   {
    "symbol": "PERSISTENT",
@@ -10598,14 +10240,6 @@
   },
   {
    "symbol": "POLYCAB",
-   "date": "2026-11-13",
-   "move_pct": -2.18,
-   "nifty_pct": -0.61,
-   "excess_pct": -1.57,
-   "vol_ratio": 1.1
-  },
-  {
-   "symbol": "POLYCAB",
    "date": "2026-11-16",
    "move_pct": 0.65,
    "nifty_pct": 0.58,
@@ -10755,14 +10389,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -1.08,
    "vol_ratio": 0.47
-  },
-  {
-   "symbol": "TATAPOWER",
-   "date": "2026-11-13",
-   "move_pct": -2.52,
-   "nifty_pct": -0.61,
-   "excess_pct": -1.91,
-   "vol_ratio": 1.92
   },
   {
    "symbol": "TATAPOWER",
@@ -10918,14 +10544,6 @@
   },
   {
    "symbol": "IRCTC",
-   "date": "2026-11-13",
-   "move_pct": -2.81,
-   "nifty_pct": -0.61,
-   "excess_pct": -2.2,
-   "vol_ratio": 1.6
-  },
-  {
-   "symbol": "IRCTC",
    "date": "2026-11-16",
    "move_pct": -1.32,
    "nifty_pct": 0.58,
@@ -11075,14 +10693,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -0.32,
    "vol_ratio": 0.74
-  },
-  {
-   "symbol": "CDSL",
-   "date": "2026-11-13",
-   "move_pct": -0.55,
-   "nifty_pct": -0.61,
-   "excess_pct": 0.06,
-   "vol_ratio": 2.01
   },
   {
    "symbol": "CDSL",
@@ -11238,14 +10848,6 @@
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-11-13",
-   "move_pct": -1.08,
-   "nifty_pct": -0.61,
-   "excess_pct": -0.47,
-   "vol_ratio": 0.5
-  },
-  {
-   "symbol": "KPITTECH",
    "date": "2026-11-16",
    "move_pct": -2.84,
    "nifty_pct": 0.58,
@@ -11395,14 +10997,6 @@
    "nifty_pct": 0.79,
    "excess_pct": -3.88,
    "vol_ratio": 0.63
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-11-13",
-   "move_pct": -1.9,
-   "nifty_pct": -0.61,
-   "excess_pct": -1.28,
-   "vol_ratio": 0.25
   },
   {
    "symbol": "DEEPAKNTR",
