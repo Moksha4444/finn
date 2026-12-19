@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T14:33+05:30",
+ "generated_at": "2026-12-19T23:06+05:30",
  "window": [
   "2026-11-19",
   "2026-12-19"
@@ -4296,6 +4296,29 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "management change · +1.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "c8f2c447-0657-4825-8c0b-fec288311a09",
+   "symbol": "IRCTC",
+   "name": "Indian Railway Catering & Tourism Corporation Ltd",
+   "filed": "2026-12-19T14:43",
+   "subject": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "headline": "Please find attached herewith Press Release - IRCTC Partners with Quality Council of India for Pan-India Third Party Customer Satisfaction Survey Across its Catering and Hospitality Network.",
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d83a40fb-24cd-48a5-9b36-d54d94e489af.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-19",
+   "last_bar": "2026-12-18",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
