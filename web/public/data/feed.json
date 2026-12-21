@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-21T15:56+05:30",
+ "generated_at": "2026-12-22T03:09+05:30",
  "window": [
-  "2026-11-21",
-  "2026-12-21"
+  "2026-11-22",
+  "2026-12-22"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     1209.0
-    ],
     [
      "2026-10-22",
      1184.5
@@ -206,10 +202,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     706.95
-    ],
     [
      "2026-10-22",
      694.05
@@ -382,10 +374,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     2529.0
-    ],
-    [
      "2026-10-22",
      2506.9
     ],
@@ -557,10 +545,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     1891.7
-    ],
-    [
      "2026-10-22",
      1895.0
     ],
@@ -728,10 +712,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     262.0
-    ],
-    [
      "2026-10-22",
      258.9
     ],
@@ -898,10 +878,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     3636.0
-    ],
     [
      "2026-10-22",
      3638.3
@@ -1074,10 +1050,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     1745.1
-    ],
-    [
      "2026-10-22",
      1758.0
     ],
@@ -1249,10 +1221,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     11200.0
-    ],
-    [
      "2026-10-22",
      11170.0
     ],
@@ -1419,10 +1387,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     926.0
-    ],
     [
      "2026-10-22",
      942.1
@@ -1595,10 +1559,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     2319.4
-    ],
-    [
      "2026-10-22",
      2284.8
     ],
@@ -1770,10 +1730,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     2822.0
-    ],
-    [
      "2026-10-22",
      2775.8
     ],
@@ -1940,10 +1896,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     312.35
-    ],
     [
      "2026-10-22",
      304.45
@@ -2112,10 +2064,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     11689.0
-    ],
-    [
      "2026-10-22",
      11594.0
     ],
@@ -2283,10 +2231,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     5858.5
-    ],
-    [
      "2026-10-22",
      5740.5
     ],
@@ -2453,10 +2397,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     7770.5
-    ],
     [
      "2026-10-22",
      7671.0
@@ -2629,10 +2569,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     352.0
-    ],
-    [
      "2026-10-22",
      353.5
     ],
@@ -2804,10 +2740,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     450.65
-    ],
-    [
      "2026-10-22",
      451.3
     ],
@@ -2975,10 +2907,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     1237.2
-    ],
-    [
      "2026-10-22",
      1225.0
     ],
@@ -3145,10 +3073,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-21",
-     544.7
-    ],
     [
      "2026-10-22",
      537.75
@@ -3321,10 +3245,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-21",
-     1506.2
-    ],
-    [
      "2026-10-22",
      1487.4
     ],
@@ -3489,10 +3409,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-21",
-   22811.35
-  ],
   [
    "2026-10-22",
    22687.65
@@ -4236,6 +4152,29 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "management change · +1.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "5cc51833-a34e-463d-8d52-4f34b4d5e830",
+   "symbol": "IRCTC",
+   "name": "Indian Railway Catering & Tourism Corporation Ltd",
+   "filed": "2026-12-21T19:03",
+   "subject": "Corporate Action-Board to consider Dividend",
+   "headline": "The Company has fixed Friday, January 01, 2027 as the Record Date for determining eligibility of shareholders for payment of Interim Dividend, if declared by the Board of Directors in its ....",
+   "note": null,
+   "category": "dividend",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/706ed5dd-34d0-4fef-bd8c-947c56f8581d.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-22",
+   "last_bar": "2026-12-18",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "dividend · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
@@ -5145,6 +5084,72 @@
    "reason": "press release · −0.8% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "b34757b3-1f6f-4c93-87f6-d75449350e85",
+   "symbol": "IRCTC",
+   "name": "Indian Railway Catering & Tourism Corporation Ltd",
+   "filed": "2026-12-21T19:15",
+   "subject": "Closure of Trading Window",
+   "headline": "Please find attached herewith intimation regarding Closure of Trading Window w.e.f. 21.12.2026 for insiders.",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/574edd72-c0c8-4449-9c5a-2b363d79e934.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-22",
+   "last_bar": "2026-12-18",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "29867475-15d0-44aa-bc6e-dd6ecddb3155",
+   "symbol": "IRCTC",
+   "name": "Indian Railway Catering & Tourism Corporation Ltd",
+   "filed": "2026-12-21T18:53",
+   "subject": "Board Meeting Intimation for For Consideration Of Declaration Of Interim Dividend For FY 2026-27, If Any & Record Date Thereof; And Closure Of Trading Window.\r\n",
+   "headline": "Indian Railway Catering And Tourism Corporation Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 28/12/2026 ,inter alia, to consider and approve ....",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba08b8f3-256d-47c7-be33-6d287c4c51f2.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-22",
+   "last_bar": "2026-12-18",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "6e37eeaf-9d3c-4ce0-965a-0c88ec6cf716",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Ltd",
+   "filed": "2026-12-21T16:51",
+   "subject": "Board Meeting Intimation for Intimation Under Regulations 29 And 50 Of The SEBI (Listing Obligation & Disclosure Requirements) Regulations, 2015 And SEBI (Prohibition Of Insider Trading) Regulation, 2015",
+   "headline": "HDFC Bank Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 16/01/2027 ,inter alia, to consider and approve unaudited standalone and consolidated ....",
+   "note": null,
+   "category": "insider_trading",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-22",
+   "last_bar": "2026-12-18",
+   "reaction": null,
+   "score": 100,
+   "reason": "insider trading · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "eae373d1-023a-493d-8c97-39cd7ffce014",
@@ -8121,62 +8126,6 @@
    },
    "score": 100,
    "reason": "unclassified · +1.7% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "8e1db404-6eac-478f-b1cb-11715a7205fc",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-11-21T20:29",
-   "subject": "Announcement Under Regulation 30 Of SEBI LODR-Update",
-   "headline": "Announcement under Regulation 30 of SEBI LODR- Update on Asset Purchase Agreement executed between Dixon Technologies (India) Limited and Vimal Plast (India) Private Limited",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20a44726-e8b7-4a23-b0e8-ab8638aff9f7.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-22",
-   "last_bar": "2026-12-18",
-   "reaction": {
-    "date": "2026-11-23",
-    "move_pct": 2.06,
-    "nifty_pct": -1.75,
-    "excess_pct": 3.81,
-    "vol_ratio": 1.29
-   },
-   "score": 100,
-   "reason": "unclassified · +3.8% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "54c8c687-eb9e-457d-acf8-744ae603f225",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-11-21T12:46",
-   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "headline": "Newspaper Advertisements about opening of Special Window for transfer of physical shares",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1fd338f2-022f-47dc-b7a6-504d659ec203.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-21",
-   "last_bar": "2026-12-18",
-   "reaction": {
-    "date": "2026-11-23",
-    "move_pct": -1.32,
-    "nifty_pct": -1.75,
-    "excess_pct": 0.43,
-    "vol_ratio": 0.67
-   },
-   "score": 100,
-   "reason": "unclassified · +0.4% vs Nifty",
    "boosted": false,
    "collapsed": true
   }
