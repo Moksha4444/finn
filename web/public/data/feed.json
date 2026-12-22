@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-22T15:31+05:30",
+ "generated_at": "2026-12-23T01:26+05:30",
  "window": [
-  "2026-11-22",
-  "2026-12-22"
+  "2026-11-23",
+  "2026-12-23"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -31,14 +31,348 @@
   "DEEPAKNTR"
  ],
  "companies": {
+  "RELIANCE": {
+   "name": "Reliance Industries Ltd",
+   "sector": null,
+   "closes": [
+    [
+     "2026-10-23",
+     1190.0
+    ],
+    [
+     "2026-10-26",
+     1201.8
+    ],
+    [
+     "2026-10-27",
+     1196.2
+    ],
+    [
+     "2026-10-28",
+     1158.0
+    ],
+    [
+     "2026-10-29",
+     1167.4
+    ],
+    [
+     "2026-10-30",
+     1164.9
+    ],
+    [
+     "2026-11-02",
+     1300.0
+    ],
+    [
+     "2026-11-03",
+     1307.9
+    ],
+    [
+     "2026-11-04",
+     1311.0
+    ],
+    [
+     "2026-11-05",
+     1313.4
+    ],
+    [
+     "2026-11-06",
+     1320.0
+    ],
+    [
+     "2026-11-09",
+     1324.4
+    ],
+    [
+     "2026-11-11",
+     1335.4
+    ],
+    [
+     "2026-11-12",
+     1339.7
+    ],
+    [
+     "2026-11-13",
+     1339.7
+    ],
+    [
+     "2026-11-16",
+     1344.8
+    ],
+    [
+     "2026-11-17",
+     1367.0
+    ],
+    [
+     "2026-11-18",
+     1363.0
+    ],
+    [
+     "2026-11-19",
+     1375.6
+    ],
+    [
+     "2026-11-20",
+     1377.5
+    ],
+    [
+     "2026-11-23",
+     1351.0
+    ],
+    [
+     "2026-11-25",
+     1373.9
+    ],
+    [
+     "2026-11-26",
+     1396.2
+    ],
+    [
+     "2026-11-27",
+     1382.6
+    ],
+    [
+     "2026-11-30",
+     1383.4
+    ],
+    [
+     "2026-12-01",
+     1369.1
+    ],
+    [
+     "2026-12-02",
+     1349.1
+    ],
+    [
+     "2026-12-03",
+     1335.7
+    ],
+    [
+     "2026-12-04",
+     1341.6
+    ],
+    [
+     "2026-12-07",
+     1339.0
+    ],
+    [
+     "2026-12-08",
+     1327.1
+    ],
+    [
+     "2026-12-09",
+     1324.9
+    ],
+    [
+     "2026-12-10",
+     1278.8
+    ],
+    [
+     "2026-12-11",
+     1284.7
+    ],
+    [
+     "2026-12-14",
+     1283.7
+    ],
+    [
+     "2026-12-15",
+     1271.0
+    ],
+    [
+     "2026-12-16",
+     1240.0
+    ],
+    [
+     "2026-12-17",
+     1244.0
+    ],
+    [
+     "2026-12-18",
+     1246.0
+    ],
+    [
+     "2026-12-21",
+     1235.5
+    ]
+   ],
+   "credibility": null
+  },
+  "HDFCBANK": {
+   "name": "HDFC Bank Ltd",
+   "sector": null,
+   "closes": [
+    [
+     "2026-10-23",
+     692.8
+    ],
+    [
+     "2026-10-26",
+     688.05
+    ],
+    [
+     "2026-10-27",
+     680.2
+    ],
+    [
+     "2026-10-28",
+     685.3
+    ],
+    [
+     "2026-10-29",
+     683.3
+    ],
+    [
+     "2026-10-30",
+     692.8
+    ],
+    [
+     "2026-11-02",
+     700.0
+    ],
+    [
+     "2026-11-03",
+     725.5
+    ],
+    [
+     "2026-11-04",
+     736.7
+    ],
+    [
+     "2026-11-05",
+     760.0
+    ],
+    [
+     "2026-11-06",
+     788.25
+    ],
+    [
+     "2026-11-09",
+     798.15
+    ],
+    [
+     "2026-11-11",
+     806.6
+    ],
+    [
+     "2026-11-12",
+     812.3
+    ],
+    [
+     "2026-11-13",
+     804.0
+    ],
+    [
+     "2026-11-16",
+     816.5
+    ],
+    [
+     "2026-11-17",
+     814.95
+    ],
+    [
+     "2026-11-18",
+     808.15
+    ],
+    [
+     "2026-11-19",
+     821.8
+    ],
+    [
+     "2026-11-20",
+     846.0
+    ],
+    [
+     "2026-11-23",
+     817.8
+    ],
+    [
+     "2026-11-25",
+     846.2
+    ],
+    [
+     "2026-11-26",
+     862.0
+    ],
+    [
+     "2026-11-27",
+     857.25
+    ],
+    [
+     "2026-11-30",
+     874.3
+    ],
+    [
+     "2026-12-01",
+     868.05
+    ],
+    [
+     "2026-12-02",
+     858.15
+    ],
+    [
+     "2026-12-03",
+     862.0
+    ],
+    [
+     "2026-12-04",
+     862.1
+    ],
+    [
+     "2026-12-07",
+     869.0
+    ],
+    [
+     "2026-12-08",
+     870.9
+    ],
+    [
+     "2026-12-09",
+     866.5
+    ],
+    [
+     "2026-12-10",
+     854.0
+    ],
+    [
+     "2026-12-11",
+     867.65
+    ],
+    [
+     "2026-12-14",
+     875.0
+    ],
+    [
+     "2026-12-15",
+     874.2
+    ],
+    [
+     "2026-12-16",
+     879.0
+    ],
+    [
+     "2026-12-17",
+     877.5
+    ],
+    [
+     "2026-12-18",
+     876.45
+    ],
+    [
+     "2026-12-21",
+     868.45
+    ]
+   ],
+   "credibility": {
+    "kept": 1,
+    "missed": 1,
+    "open": 0
+   }
+  },
   "TCS": {
    "name": "Tata Consultancy Services Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     2506.9
-    ],
     [
      "2026-10-23",
      2530.0
@@ -211,10 +545,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     1895.0
-    ],
-    [
      "2026-10-23",
      1892.1
     ],
@@ -382,10 +712,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     258.9
-    ],
-    [
      "2026-10-23",
      257.9
     ],
@@ -552,10 +878,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     3638.3
-    ],
     [
      "2026-10-23",
      3647.0
@@ -728,10 +1050,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     1758.0
-    ],
-    [
      "2026-10-23",
      1748.0
     ],
@@ -903,10 +1221,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     11170.0
-    ],
-    [
      "2026-10-23",
      11230.0
     ],
@@ -1073,10 +1387,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     942.1
-    ],
     [
      "2026-10-23",
      928.95
@@ -1249,10 +1559,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     2284.8
-    ],
-    [
      "2026-10-23",
      2307.0
     ],
@@ -1424,10 +1730,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     2775.8
-    ],
-    [
      "2026-10-23",
      2727.5
     ],
@@ -1594,10 +1896,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     304.45
-    ],
     [
      "2026-10-23",
      317.4
@@ -1766,10 +2064,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     11594.0
-    ],
-    [
      "2026-10-23",
      11191.0
     ],
@@ -1937,10 +2231,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     5740.5
-    ],
-    [
      "2026-10-23",
      5727.5
     ],
@@ -2107,10 +2397,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     7671.0
-    ],
     [
      "2026-10-23",
      7440.0
@@ -2283,10 +2569,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     353.5
-    ],
-    [
      "2026-10-23",
      348.1
     ],
@@ -2458,10 +2740,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     451.3
-    ],
-    [
      "2026-10-23",
      441.4
     ],
@@ -2629,10 +2907,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     1225.0
-    ],
-    [
      "2026-10-23",
      1188.5
     ],
@@ -2799,10 +3073,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-22",
-     537.75
-    ],
     [
      "2026-10-23",
      532.65
@@ -2975,10 +3245,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-22",
-     1487.4
-    ],
-    [
      "2026-10-23",
      1446.8
     ],
@@ -3140,353 +3406,9 @@
     ]
    ],
    "credibility": null
-  },
-  "RELIANCE": {
-   "name": "Reliance Industries Ltd",
-   "sector": null,
-   "closes": [
-    [
-     "2026-10-22",
-     1184.5
-    ],
-    [
-     "2026-10-23",
-     1190.0
-    ],
-    [
-     "2026-10-26",
-     1201.8
-    ],
-    [
-     "2026-10-27",
-     1196.2
-    ],
-    [
-     "2026-10-28",
-     1158.0
-    ],
-    [
-     "2026-10-29",
-     1167.4
-    ],
-    [
-     "2026-10-30",
-     1164.9
-    ],
-    [
-     "2026-11-02",
-     1300.0
-    ],
-    [
-     "2026-11-03",
-     1307.9
-    ],
-    [
-     "2026-11-04",
-     1311.0
-    ],
-    [
-     "2026-11-05",
-     1313.4
-    ],
-    [
-     "2026-11-06",
-     1320.0
-    ],
-    [
-     "2026-11-09",
-     1324.4
-    ],
-    [
-     "2026-11-11",
-     1335.4
-    ],
-    [
-     "2026-11-12",
-     1339.7
-    ],
-    [
-     "2026-11-13",
-     1339.7
-    ],
-    [
-     "2026-11-16",
-     1344.8
-    ],
-    [
-     "2026-11-17",
-     1367.0
-    ],
-    [
-     "2026-11-18",
-     1363.0
-    ],
-    [
-     "2026-11-19",
-     1375.6
-    ],
-    [
-     "2026-11-20",
-     1377.5
-    ],
-    [
-     "2026-11-23",
-     1351.0
-    ],
-    [
-     "2026-11-25",
-     1373.9
-    ],
-    [
-     "2026-11-26",
-     1396.2
-    ],
-    [
-     "2026-11-27",
-     1382.6
-    ],
-    [
-     "2026-11-30",
-     1383.4
-    ],
-    [
-     "2026-12-01",
-     1369.1
-    ],
-    [
-     "2026-12-02",
-     1349.1
-    ],
-    [
-     "2026-12-03",
-     1335.7
-    ],
-    [
-     "2026-12-04",
-     1341.6
-    ],
-    [
-     "2026-12-07",
-     1339.0
-    ],
-    [
-     "2026-12-08",
-     1327.1
-    ],
-    [
-     "2026-12-09",
-     1324.9
-    ],
-    [
-     "2026-12-10",
-     1278.8
-    ],
-    [
-     "2026-12-11",
-     1284.7
-    ],
-    [
-     "2026-12-14",
-     1283.7
-    ],
-    [
-     "2026-12-15",
-     1271.0
-    ],
-    [
-     "2026-12-16",
-     1240.0
-    ],
-    [
-     "2026-12-17",
-     1244.0
-    ],
-    [
-     "2026-12-18",
-     1246.0
-    ]
-   ],
-   "credibility": null,
-   "stale_as_of": "2026-12-22T03:09+05:30"
-  },
-  "HDFCBANK": {
-   "name": "HDFC Bank Ltd",
-   "sector": null,
-   "closes": [
-    [
-     "2026-10-22",
-     694.05
-    ],
-    [
-     "2026-10-23",
-     692.8
-    ],
-    [
-     "2026-10-26",
-     688.05
-    ],
-    [
-     "2026-10-27",
-     680.2
-    ],
-    [
-     "2026-10-28",
-     685.3
-    ],
-    [
-     "2026-10-29",
-     683.3
-    ],
-    [
-     "2026-10-30",
-     692.8
-    ],
-    [
-     "2026-11-02",
-     700.0
-    ],
-    [
-     "2026-11-03",
-     725.5
-    ],
-    [
-     "2026-11-04",
-     736.7
-    ],
-    [
-     "2026-11-05",
-     760.0
-    ],
-    [
-     "2026-11-06",
-     788.25
-    ],
-    [
-     "2026-11-09",
-     798.15
-    ],
-    [
-     "2026-11-11",
-     806.6
-    ],
-    [
-     "2026-11-12",
-     812.3
-    ],
-    [
-     "2026-11-13",
-     804.0
-    ],
-    [
-     "2026-11-16",
-     816.5
-    ],
-    [
-     "2026-11-17",
-     814.95
-    ],
-    [
-     "2026-11-18",
-     808.15
-    ],
-    [
-     "2026-11-19",
-     821.8
-    ],
-    [
-     "2026-11-20",
-     846.0
-    ],
-    [
-     "2026-11-23",
-     817.8
-    ],
-    [
-     "2026-11-25",
-     846.2
-    ],
-    [
-     "2026-11-26",
-     862.0
-    ],
-    [
-     "2026-11-27",
-     857.25
-    ],
-    [
-     "2026-11-30",
-     874.3
-    ],
-    [
-     "2026-12-01",
-     868.05
-    ],
-    [
-     "2026-12-02",
-     858.15
-    ],
-    [
-     "2026-12-03",
-     862.0
-    ],
-    [
-     "2026-12-04",
-     862.1
-    ],
-    [
-     "2026-12-07",
-     869.0
-    ],
-    [
-     "2026-12-08",
-     870.9
-    ],
-    [
-     "2026-12-09",
-     866.5
-    ],
-    [
-     "2026-12-10",
-     854.0
-    ],
-    [
-     "2026-12-11",
-     867.65
-    ],
-    [
-     "2026-12-14",
-     875.0
-    ],
-    [
-     "2026-12-15",
-     874.2
-    ],
-    [
-     "2026-12-16",
-     879.0
-    ],
-    [
-     "2026-12-17",
-     877.5
-    ],
-    [
-     "2026-12-18",
-     876.45
-    ]
-   ],
-   "credibility": {
-    "kept": 1,
-    "missed": 1,
-    "open": 0
-   },
-   "stale_as_of": "2026-12-22T03:09+05:30"
   }
  },
  "nifty": [
-  [
-   "2026-10-22",
-   22687.65
-  ],
   [
    "2026-10-23",
    22600.0
@@ -3825,6 +3747,29 @@
    "collapsed": false
   },
   {
+   "id": "730df9b5-c7c4-4a01-830e-d30c7f1917cc",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-22T17:21",
+   "subject": "Announcement under Regulation 30 (LODR)-Acquisition",
+   "headline": "Acquisition of further stake in L&T-MHI Power Boilers Private Limited and L&T-MHI Power Turbine Generators Private Limited.",
+   "note": null,
+   "category": "m_and_a",
+   "tier": "P1",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/059feb5e-698d-422d-9d6f-af3b6e92bbad.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-23",
+   "last_bar": "2026-12-21",
+   "reaction": null,
+   "title": null,
+   "score": 300,
+   "reason": "M&A · Reaction pending",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
    "id": "63666d60-ce14-42da-bfee-7466cca985aa",
    "symbol": "BAJFINANCE",
    "name": "Bajaj Finance Ltd",
@@ -3927,7 +3872,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": 0.55,
@@ -3986,7 +3931,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.09,
@@ -4045,7 +3990,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.22,
@@ -4164,7 +4109,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -0.71,
@@ -4224,7 +4169,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/74191bfa-12e0-4cc3-9e25-56875f02c1a5.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": 1.87,
@@ -4236,6 +4181,29 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "management change · +1.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "3c1a5347-ea8d-4d1c-89dc-aed1e8efcc47",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd",
+   "filed": "2026-12-22T21:34",
+   "subject": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "headline": "Intimation of re-affirmation of credit rating by India Ratings and Research Private Limited is attached.",
+   "note": null,
+   "category": "credit_rating",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-23",
+   "last_bar": "2026-12-21",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "credit rating · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
@@ -4416,7 +4384,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.32,
@@ -4590,7 +4558,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.46,
@@ -5211,6 +5179,50 @@
    "collapsed": false
   },
   {
+   "id": "9d9939da-543c-4097-9112-e4bc37d58d94",
+   "symbol": "MARUTI",
+   "name": "Maruti Suzuki India Ltd",
+   "filed": "2026-12-22T17:49",
+   "subject": "Fire Incident At One Of The Company'S Suppliers",
+   "headline": "Fire incident at one of the Company''s suppliers",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad56702-1b5b-4ca5-98d9-11e558b411d6.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-23",
+   "last_bar": "2026-12-21",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "a858a5c8-003b-46e2-8b59-82490cacbd41",
+   "symbol": "TATAPOWER",
+   "name": "Tata Power Company Ltd",
+   "filed": "2026-12-22T16:03",
+   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper Advertisement",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e620543f-7360-4daf-9c04-e6aaae08902e.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-23",
+   "last_bar": "2026-12-21",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
    "id": "b34757b3-1f6f-4c93-87f6-d75449350e85",
    "symbol": "IRCTC",
    "name": "Indian Railway Catering & Tourism Corporation Ltd",
@@ -5269,7 +5281,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": null,
    "score": 100,
    "reason": "insider trading · Reaction pending",
@@ -5291,10 +5303,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e009973-3373-472d-9c1f-3fda62fea5eb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-18",
-   "reaction": null,
+   "last_bar": "2026-12-21",
+   "reaction": {
+    "date": "2026-12-21",
+    "move_pct": -0.84,
+    "nifty_pct": -0.65,
+    "excess_pct": -0.2,
+    "vol_ratio": 0.65
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −0.2% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5425,7 +5443,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.17,
@@ -5677,7 +5695,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0874c7e4-431d-4726-a008-28f72cb6184f.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.17,
@@ -5957,7 +5975,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.09,
@@ -6237,7 +6255,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.46,
@@ -6321,7 +6339,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -1.44,
@@ -6377,7 +6395,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -1.44,
@@ -7385,7 +7403,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82bf33a6-11e7-4136-8c94-f66c46967e26.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -1.46,
@@ -7413,7 +7431,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/51a3be29-d00d-49b8-bcef-79293eb0f702.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -1.03,
@@ -7525,7 +7543,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
    "source": "bse",
    "reaction_day": "2026-11-30",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.99,
@@ -7665,7 +7683,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2309ded-112f-4e57-9d7b-b4634d79834a.pdf",
    "source": "bse",
    "reaction_day": "2026-11-28",
-   "last_bar": "2026-12-18",
+   "last_bar": "2026-12-21",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.99,
@@ -8237,37 +8255,16 @@
    "reason": "unclassified · +4.3% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "e0cd09e1-ad73-4b27-b4a2-aecacc557647",
-   "symbol": "MARUTI",
-   "name": "Maruti Suzuki India Ltd",
-   "filed": "2026-11-22T00:07",
-   "subject": "Price Increase",
-   "headline": "Price increase",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a6ae83d-a595-41a3-98db-f9270111f00b.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-22",
-   "last_bar": "2026-12-21",
-   "reaction": {
-    "date": "2026-11-23",
-    "move_pct": -0.01,
-    "nifty_pct": -1.75,
-    "excess_pct": 1.74,
-    "vol_ratio": 1.83
-   },
-   "score": 100,
-   "reason": "unclassified · +1.7% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
+  {
+   "symbol": "LT",
+   "date": "2026-12-22",
+   "kind": "filing",
+   "id": "730df9b5-c7c4-4a01-830e-d30c7f1917cc",
+   "text": "M&A: Acquisition of further stake in L&T-MHI Power Boilers Private Limited and L&T-MHI Power Turbine Generators Private Limited."
+  },
   {
    "symbol": "BAJFINANCE",
    "date": "2026-12-21",
@@ -8325,6 +8322,13 @@
    "text": "pledging: The Exchange has received Disclosure under Regulation 31(1) and 31(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 on December 16, 2026 for Sattva Holding and ...."
   },
   {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-15",
+   "kind": "filing",
+   "id": "2edfa866-63b9-4dd2-9f94-7ee4c8950126",
+   "text": "management change: Appointment of Independent Directors"
+  },
+  {
    "symbol": "LT",
    "date": "2026-12-15",
    "kind": "price",
@@ -8346,10 +8350,10 @@
   },
   {
    "symbol": "HDFCBANK",
-   "date": "2026-12-15",
+   "date": "2026-12-14",
    "kind": "filing",
-   "id": "2edfa866-63b9-4dd2-9f94-7ee4c8950126",
-   "text": "management change: Appointment of Independent Directors"
+   "id": "6627d104-a8da-4384-a757-fe32453b2b33",
+   "text": "management change: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015"
   },
   {
    "symbol": "LT",
@@ -8363,13 +8367,6 @@
    "date": "2026-12-14",
    "kind": "price",
    "text": "+3.3% (+3.3% vs Nifty) · 2.6× volume"
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-14",
-   "kind": "filing",
-   "id": "6627d104-a8da-4384-a757-fe32453b2b33",
-   "text": "management change: Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015"
   },
   {
    "symbol": "SUNPHARMA",
@@ -8422,6 +8419,13 @@
    "text": "+4.6% (+4.6% vs Nifty)"
   },
   {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-07",
+   "kind": "filing",
+   "id": "e4006808-3b31-4773-9c11-38cbace86be1",
+   "text": "management change: Change in senior management personnel"
+  },
+  {
    "symbol": "TCS",
    "date": "2026-12-07",
    "kind": "price",
@@ -8451,13 +8455,6 @@
    "date": "2026-12-07",
    "kind": "price",
    "text": "+7.1% (+6.3% vs Nifty) · 8.6× volume"
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-07",
-   "kind": "filing",
-   "id": "e4006808-3b31-4773-9c11-38cbace86be1",
-   "text": "management change: Change in senior management personnel"
   },
   {
    "symbol": "BAJFINANCE",
@@ -8510,6 +8507,13 @@
    "text": "+2.2% (+3.2% vs Nifty)"
   },
   {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-30",
+   "kind": "filing",
+   "id": "8d26f2cb-95eb-478b-8cb5-d2b23cc6624f",
+   "text": "management change: Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank"
+  },
+  {
    "symbol": "BAJFINANCE",
    "date": "2026-11-30",
    "kind": "filing",
@@ -8533,13 +8537,6 @@
    "date": "2026-11-30",
    "kind": "price",
    "text": "2.0× volume"
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-30",
-   "kind": "filing",
-   "id": "8d26f2cb-95eb-478b-8cb5-d2b23cc6624f",
-   "text": "management change: Superannuation of Mr. Srinivasan Vaidyanathan, Chief Financial Officer of the Bank"
   },
   {
    "symbol": "DIXON",
@@ -8570,6 +8567,13 @@
    "date": "2026-11-26",
    "kind": "price",
    "text": "−3.0% (−3.2% vs Nifty)"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-25",
+   "kind": "filing",
+   "id": "9280e112-5802-4780-b428-844959a29312",
+   "text": "management change: Re-appointment of Dr. (Mr.) Harsh Kumar Bhanwala as an Independent Director of the Bank"
   },
   {
    "symbol": "DIXON",
@@ -8608,13 +8612,6 @@
    "text": "−1.7% (−3.6% vs Nifty)"
   },
   {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-25",
-   "kind": "filing",
-   "id": "9280e112-5802-4780-b428-844959a29312",
-   "text": "management change: Re-appointment of Dr. (Mr.) Harsh Kumar Bhanwala as an Independent Director of the Bank"
-  },
-  {
    "symbol": "DIXON",
    "date": "2026-11-24",
    "kind": "filing",
@@ -8647,6 +8644,326 @@
   }
  ],
  "days": [
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-11-23",
+   "move_pct": -1.92,
+   "nifty_pct": -1.75,
+   "excess_pct": -0.18,
+   "vol_ratio": 0.73
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-11-25",
+   "move_pct": 1.7,
+   "nifty_pct": 1.85,
+   "excess_pct": -0.16,
+   "vol_ratio": 0.89
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-11-26",
+   "move_pct": 1.62,
+   "nifty_pct": 0.25,
+   "excess_pct": 1.37,
+   "vol_ratio": 0.93
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-11-27",
+   "move_pct": -0.97,
+   "nifty_pct": -1.07,
+   "excess_pct": 0.1,
+   "vol_ratio": 0.56
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-11-30",
+   "move_pct": 0.06,
+   "nifty_pct": 2.12,
+   "excess_pct": -2.06,
+   "vol_ratio": 0.62
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-01",
+   "move_pct": -1.03,
+   "nifty_pct": -0.98,
+   "excess_pct": -0.05,
+   "vol_ratio": 0.98
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-02",
+   "move_pct": -1.46,
+   "nifty_pct": -0.86,
+   "excess_pct": -0.6,
+   "vol_ratio": 0.76
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-03",
+   "move_pct": -0.99,
+   "nifty_pct": -0.08,
+   "excess_pct": -0.91,
+   "vol_ratio": 1.46
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-04",
+   "move_pct": 0.44,
+   "nifty_pct": 0.2,
+   "excess_pct": 0.25,
+   "vol_ratio": 0.98
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-07",
+   "move_pct": -0.19,
+   "nifty_pct": 0.87,
+   "excess_pct": -1.06,
+   "vol_ratio": 1.1
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-08",
+   "move_pct": -0.89,
+   "nifty_pct": 0.05,
+   "excess_pct": -0.94,
+   "vol_ratio": 1.38
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-09",
+   "move_pct": -0.17,
+   "nifty_pct": 0.11,
+   "excess_pct": -0.27,
+   "vol_ratio": 1.34
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-10",
+   "move_pct": -3.48,
+   "nifty_pct": -0.94,
+   "excess_pct": -2.54,
+   "vol_ratio": 1.23
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-11",
+   "move_pct": 0.46,
+   "nifty_pct": 0.79,
+   "excess_pct": -0.33,
+   "vol_ratio": 0.8
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-14",
+   "move_pct": -0.08,
+   "nifty_pct": 0.04,
+   "excess_pct": -0.12,
+   "vol_ratio": 0.5
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-15",
+   "move_pct": -0.99,
+   "nifty_pct": -0.12,
+   "excess_pct": -0.87,
+   "vol_ratio": 0.93
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-16",
+   "move_pct": -2.44,
+   "nifty_pct": -0.9,
+   "excess_pct": -1.54,
+   "vol_ratio": 0.66
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-17",
+   "move_pct": 0.32,
+   "nifty_pct": -0.03,
+   "excess_pct": 0.35,
+   "vol_ratio": 1.07
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-18",
+   "move_pct": 0.16,
+   "nifty_pct": 0.27,
+   "excess_pct": -0.11,
+   "vol_ratio": 0.84
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-21",
+   "move_pct": -0.84,
+   "nifty_pct": -0.65,
+   "excess_pct": -0.2,
+   "vol_ratio": 0.65
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-23",
+   "move_pct": -3.33,
+   "nifty_pct": -1.75,
+   "excess_pct": -1.59,
+   "vol_ratio": 1.43
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-25",
+   "move_pct": 3.47,
+   "nifty_pct": 1.85,
+   "excess_pct": 1.62,
+   "vol_ratio": 1.18
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-26",
+   "move_pct": 1.87,
+   "nifty_pct": 0.25,
+   "excess_pct": 1.61,
+   "vol_ratio": 1.68
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-27",
+   "move_pct": -0.55,
+   "nifty_pct": -1.07,
+   "excess_pct": 0.52,
+   "vol_ratio": 0.76
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-11-30",
+   "move_pct": 1.99,
+   "nifty_pct": 2.12,
+   "excess_pct": -0.13,
+   "vol_ratio": 0.97
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-01",
+   "move_pct": -0.71,
+   "nifty_pct": -0.98,
+   "excess_pct": 0.27,
+   "vol_ratio": 0.81
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-02",
+   "move_pct": -1.14,
+   "nifty_pct": -0.86,
+   "excess_pct": -0.28,
+   "vol_ratio": 0.48
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-03",
+   "move_pct": 0.45,
+   "nifty_pct": -0.08,
+   "excess_pct": 0.53,
+   "vol_ratio": 0.56
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-04",
+   "move_pct": 0.01,
+   "nifty_pct": 0.2,
+   "excess_pct": -0.18,
+   "vol_ratio": 0.7
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-07",
+   "move_pct": 0.8,
+   "nifty_pct": 0.87,
+   "excess_pct": -0.06,
+   "vol_ratio": 0.38
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-08",
+   "move_pct": 0.22,
+   "nifty_pct": 0.05,
+   "excess_pct": 0.16,
+   "vol_ratio": 0.8
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-09",
+   "move_pct": -0.51,
+   "nifty_pct": 0.11,
+   "excess_pct": -0.61,
+   "vol_ratio": 0.6
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-10",
+   "move_pct": -1.44,
+   "nifty_pct": -0.94,
+   "excess_pct": -0.5,
+   "vol_ratio": 0.64
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-11",
+   "move_pct": 1.6,
+   "nifty_pct": 0.79,
+   "excess_pct": 0.81,
+   "vol_ratio": 0.75
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-14",
+   "move_pct": 0.85,
+   "nifty_pct": 0.04,
+   "excess_pct": 0.81,
+   "vol_ratio": 0.42
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-15",
+   "move_pct": -0.09,
+   "nifty_pct": -0.12,
+   "excess_pct": 0.03,
+   "vol_ratio": 0.95
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-16",
+   "move_pct": 0.55,
+   "nifty_pct": -0.9,
+   "excess_pct": 1.45,
+   "vol_ratio": 0.53
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-17",
+   "move_pct": -0.17,
+   "nifty_pct": -0.03,
+   "excess_pct": -0.15,
+   "vol_ratio": 0.87
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-18",
+   "move_pct": -0.12,
+   "nifty_pct": 0.27,
+   "excess_pct": -0.39,
+   "vol_ratio": 0.7
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-21",
+   "move_pct": -0.91,
+   "nifty_pct": -0.65,
+   "excess_pct": -0.27,
+   "vol_ratio": 0.51
+  },
   {
    "symbol": "TCS",
    "date": "2026-11-23",
@@ -11526,322 +11843,7 @@
    "nifty_pct": -0.65,
    "excess_pct": -0.32,
    "vol_ratio": 0.51
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-23",
-   "move_pct": -1.92,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.18,
-   "vol_ratio": 0.73
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-25",
-   "move_pct": 1.7,
-   "nifty_pct": 1.85,
-   "excess_pct": -0.16,
-   "vol_ratio": 0.89
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-26",
-   "move_pct": 1.62,
-   "nifty_pct": 0.25,
-   "excess_pct": 1.37,
-   "vol_ratio": 0.93
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-27",
-   "move_pct": -0.97,
-   "nifty_pct": -1.07,
-   "excess_pct": 0.1,
-   "vol_ratio": 0.56
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-30",
-   "move_pct": 0.06,
-   "nifty_pct": 2.12,
-   "excess_pct": -2.06,
-   "vol_ratio": 0.62
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-01",
-   "move_pct": -1.03,
-   "nifty_pct": -0.98,
-   "excess_pct": -0.05,
-   "vol_ratio": 0.98
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-02",
-   "move_pct": -1.46,
-   "nifty_pct": -0.86,
-   "excess_pct": -0.6,
-   "vol_ratio": 0.76
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-03",
-   "move_pct": -0.99,
-   "nifty_pct": -0.08,
-   "excess_pct": -0.91,
-   "vol_ratio": 1.46
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-04",
-   "move_pct": 0.44,
-   "nifty_pct": 0.2,
-   "excess_pct": 0.25,
-   "vol_ratio": 0.98
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-07",
-   "move_pct": -0.19,
-   "nifty_pct": 0.87,
-   "excess_pct": -1.06,
-   "vol_ratio": 1.1
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-08",
-   "move_pct": -0.89,
-   "nifty_pct": 0.05,
-   "excess_pct": -0.94,
-   "vol_ratio": 1.38
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-09",
-   "move_pct": -0.17,
-   "nifty_pct": 0.11,
-   "excess_pct": -0.27,
-   "vol_ratio": 1.34
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-10",
-   "move_pct": -3.48,
-   "nifty_pct": -0.94,
-   "excess_pct": -2.54,
-   "vol_ratio": 1.23
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-11",
-   "move_pct": 0.46,
-   "nifty_pct": 0.79,
-   "excess_pct": -0.33,
-   "vol_ratio": 0.8
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-14",
-   "move_pct": -0.08,
-   "nifty_pct": 0.04,
-   "excess_pct": -0.12,
-   "vol_ratio": 0.5
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-15",
-   "move_pct": -0.99,
-   "nifty_pct": -0.12,
-   "excess_pct": -0.87,
-   "vol_ratio": 0.93
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-16",
-   "move_pct": -2.44,
-   "nifty_pct": -0.9,
-   "excess_pct": -1.54,
-   "vol_ratio": 0.66
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-17",
-   "move_pct": 0.32,
-   "nifty_pct": -0.03,
-   "excess_pct": 0.35,
-   "vol_ratio": 1.07
-  },
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-12-18",
-   "move_pct": 0.16,
-   "nifty_pct": 0.27,
-   "excess_pct": -0.11,
-   "vol_ratio": 0.84
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-23",
-   "move_pct": -3.33,
-   "nifty_pct": -1.75,
-   "excess_pct": -1.59,
-   "vol_ratio": 1.43
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-25",
-   "move_pct": 3.47,
-   "nifty_pct": 1.85,
-   "excess_pct": 1.62,
-   "vol_ratio": 1.18
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-26",
-   "move_pct": 1.87,
-   "nifty_pct": 0.25,
-   "excess_pct": 1.61,
-   "vol_ratio": 1.68
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-27",
-   "move_pct": -0.55,
-   "nifty_pct": -1.07,
-   "excess_pct": 0.52,
-   "vol_ratio": 0.76
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-30",
-   "move_pct": 1.99,
-   "nifty_pct": 2.12,
-   "excess_pct": -0.13,
-   "vol_ratio": 0.97
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-01",
-   "move_pct": -0.71,
-   "nifty_pct": -0.98,
-   "excess_pct": 0.27,
-   "vol_ratio": 0.81
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-02",
-   "move_pct": -1.14,
-   "nifty_pct": -0.86,
-   "excess_pct": -0.28,
-   "vol_ratio": 0.48
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-03",
-   "move_pct": 0.45,
-   "nifty_pct": -0.08,
-   "excess_pct": 0.53,
-   "vol_ratio": 0.56
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-04",
-   "move_pct": 0.01,
-   "nifty_pct": 0.2,
-   "excess_pct": -0.18,
-   "vol_ratio": 0.7
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-07",
-   "move_pct": 0.8,
-   "nifty_pct": 0.87,
-   "excess_pct": -0.06,
-   "vol_ratio": 0.38
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-08",
-   "move_pct": 0.22,
-   "nifty_pct": 0.05,
-   "excess_pct": 0.16,
-   "vol_ratio": 0.8
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-09",
-   "move_pct": -0.51,
-   "nifty_pct": 0.11,
-   "excess_pct": -0.61,
-   "vol_ratio": 0.6
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-10",
-   "move_pct": -1.44,
-   "nifty_pct": -0.94,
-   "excess_pct": -0.5,
-   "vol_ratio": 0.64
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-11",
-   "move_pct": 1.6,
-   "nifty_pct": 0.79,
-   "excess_pct": 0.81,
-   "vol_ratio": 0.75
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-14",
-   "move_pct": 0.85,
-   "nifty_pct": 0.04,
-   "excess_pct": 0.81,
-   "vol_ratio": 0.42
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-15",
-   "move_pct": -0.09,
-   "nifty_pct": -0.12,
-   "excess_pct": 0.03,
-   "vol_ratio": 0.95
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-16",
-   "move_pct": 0.55,
-   "nifty_pct": -0.9,
-   "excess_pct": 1.45,
-   "vol_ratio": 0.53
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-17",
-   "move_pct": -0.17,
-   "nifty_pct": -0.03,
-   "excess_pct": -0.15,
-   "vol_ratio": 0.87
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-12-18",
-   "move_pct": -0.12,
-   "nifty_pct": 0.27,
-   "excess_pct": -0.39,
-   "vol_ratio": 0.7
   }
  ],
- "failed": [
-  {
-   "symbol": "RELIANCE",
-   "error": "TypeError: fromisoformat: argument must be str",
-   "as_of": "2026-12-22T03:09+05:30"
-  },
-  {
-   "symbol": "HDFCBANK",
-   "error": "TypeError: fromisoformat: argument must be str",
-   "as_of": "2026-12-22T03:09+05:30"
-  }
- ]
+ "failed": []
 }
