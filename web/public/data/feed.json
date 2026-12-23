@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T15:19+05:30",
+ "generated_at": "2026-12-24T01:04+05:30",
  "window": [
-  "2026-11-23",
-  "2026-12-23"
+  "2026-11-24",
+  "2026-12-24"
  ],
  "thresholds": {
   "volume_multiple": 2.0,
@@ -35,10 +35,6 @@
    "name": "Reliance Industries Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     1190.0
-    ],
     [
      "2026-10-26",
      1201.8
@@ -206,10 +202,6 @@
    "name": "HDFC Bank Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     692.8
-    ],
     [
      "2026-10-26",
      688.05
@@ -382,10 +374,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     2530.0
-    ],
-    [
      "2026-10-26",
      2535.0
     ],
@@ -557,10 +545,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     1892.1
-    ],
-    [
      "2026-10-26",
      1917.5
     ],
@@ -728,10 +712,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     257.9
-    ],
-    [
      "2026-10-26",
      260.5
     ],
@@ -898,10 +878,6 @@
    "name": "Larsen & Toubro Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     3647.0
-    ],
     [
      "2026-10-26",
      3680.0
@@ -1074,10 +1050,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     1748.0
-    ],
-    [
      "2026-10-26",
      1740.0
     ],
@@ -1249,10 +1221,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     11230.0
-    ],
-    [
      "2026-10-26",
      11220.0
     ],
@@ -1419,10 +1387,6 @@
    "name": "Bajaj Finance Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     928.95
-    ],
     [
      "2026-10-26",
      918.7
@@ -1595,10 +1559,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     2307.0
-    ],
-    [
      "2026-10-26",
      2322.0
     ],
@@ -1770,10 +1730,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     2727.5
-    ],
-    [
      "2026-10-26",
      2754.0
     ],
@@ -1940,10 +1896,6 @@
    "name": "Eternal Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     317.4
-    ],
     [
      "2026-10-26",
      325.55
@@ -2112,10 +2064,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     11191.0
-    ],
-    [
      "2026-10-26",
      11161.0
     ],
@@ -2283,10 +2231,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     5727.5
-    ],
-    [
      "2026-10-26",
      5850.0
     ],
@@ -2453,10 +2397,6 @@
    "name": "Polycab India Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     7440.0
-    ],
     [
      "2026-10-26",
      7739.0
@@ -2629,10 +2569,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     348.1
-    ],
-    [
      "2026-10-26",
      338.5
     ],
@@ -2804,10 +2740,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     441.4
-    ],
-    [
      "2026-10-26",
      438.65
     ],
@@ -2975,10 +2907,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     1188.5
-    ],
-    [
      "2026-10-26",
      1196.0
     ],
@@ -3145,10 +3073,6 @@
    "name": "KPIT Technologies Ltd",
    "sector": null,
    "closes": [
-    [
-     "2026-10-23",
-     532.65
-    ],
     [
      "2026-10-26",
      536.55
@@ -3321,10 +3245,6 @@
    "sector": null,
    "closes": [
     [
-     "2026-10-23",
-     1446.8
-    ],
-    [
      "2026-10-26",
      1442.5
     ],
@@ -3489,10 +3409,6 @@
   }
  },
  "nifty": [
-  [
-   "2026-10-23",
-   22600.0
-  ],
   [
    "2026-10-26",
    22753.2
@@ -4261,6 +4177,29 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "management change · +1.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "8e8317d4-28b7-44a8-84e5-6d3e3d694258",
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Ltd",
+   "filed": "2026-12-23T16:44",
+   "subject": "Corporate Action-Board to consider Dividend",
+   "headline": "The third interim dividend, if declared, shall be paid to the equity shareholders of the Company whose names appear on the Register of Members of the Company or in the records of the Depositories ....",
+   "note": null,
+   "category": "dividend",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-22",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "dividend · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
@@ -5236,62 +5175,136 @@
    "collapsed": false
   },
   {
-   "id": "4fd407d2-9ee2-4f92-bbb6-3099de69eb30",
-   "symbol": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd",
-   "filed": "2026-11-23T20:35",
-   "subject": "Announcement under Regulation 30 (LODR)-Credit Rating",
-   "headline": "International Credit Ratings",
+   "id": "389ea58e-4636-4e3d-90b2-952a91e9267b",
+   "symbol": "RELIANCE",
+   "name": "Reliance Industries Ltd",
+   "filed": "2026-12-23T20:40",
+   "subject": "Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "headline": "Pursuant to the inter-se transfer of 78,55,68,919 shares amongst the promoters, Network18 Media & Investments Limited has become a direct subsidiary of the Company.",
    "note": null,
-   "category": "credit_rating",
-   "tier": "P2",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/56eb8f42-7196-433c-af67-ea52b2a7bd97.pdf",
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/032487df-20a9-43e0-9931-881930d6b88f.pdf",
    "source": "bse",
-   "reaction_day": "2026-11-24",
+   "reaction_day": "2026-12-24",
    "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-25",
-    "move_pct": 2.2,
-    "nifty_pct": 1.85,
-    "excess_pct": 0.35,
-    "vol_ratio": 1.0
-   },
-   "title": null,
-   "score": 200,
-   "reason": "credit rating · +0.3% vs Nifty",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
    "boosted": false,
-   "collapsed": false
+   "collapsed": true
   },
   {
-   "id": "414edffa-5b30-4aa0-ab6b-a1e1948edf33",
-   "symbol": "LT",
-   "name": "Larsen & Toubro Ltd",
-   "filed": "2026-11-23T09:30",
-   "subject": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-   "headline": "Larsen & Toubro Secures (Large*) Order for Deploying AI Cluster",
+   "id": "efe1a7d5-e42f-42ba-8260-8668a6b1226e",
+   "symbol": "ETERNAL",
+   "name": "Eternal Ltd",
+   "filed": "2026-12-23T19:50",
+   "subject": "ESG Rating",
+   "headline": "Eternal Limited has filed with exchange ESG rating assigned by SES ESG Research Private Limited.",
    "note": null,
-   "category": "press_release",
-   "tier": "P2",
+   "category": "unclassified",
+   "tier": "P3",
    "classified_by": "rule",
    "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6961c994-01be-4b8d-85ac-5c857530ea43.pdf",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/284a56b8-916d-4ff7-a1d4-2bf1409f82fc.pdf",
    "source": "bse",
-   "reaction_day": "2026-11-23",
+   "reaction_day": "2026-12-24",
    "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-23",
-    "move_pct": -2.59,
-    "nifty_pct": -1.75,
-    "excess_pct": -0.85,
-    "vol_ratio": 0.54
-   },
-   "title": null,
-   "score": 200,
-   "reason": "press release · −0.8% vs Nifty",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
    "boosted": false,
-   "collapsed": false
+   "collapsed": true
+  },
+  {
+   "id": "9adb6660-a065-45f5-9fc3-0dd14579f217",
+   "symbol": "KPITTECH",
+   "name": "KPIT Technologies Ltd",
+   "filed": "2026-12-23T16:59",
+   "subject": "Closure of Trading Window",
+   "headline": "Trading window for trading in the securities of the Company will be closed from Friday, January 01, 2027, and shall open 48 hours after the declaration of unaudited financial results of ....",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76b78267-f31f-4182-acc7-1b6b13fcf5eb.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-22",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "289f251e-8002-4425-9715-7e90fe5383f9",
+   "symbol": "TCS",
+   "name": "Tata Consultancy Services Ltd",
+   "filed": "2026-12-23T16:35",
+   "subject": "Board Meeting Intimation for Approval Of Financial Results And Consideration Of Declaration Of Third Interim Dividend For The Quarter Ended December 31, 2026",
+   "headline": "Tata Consultancy Services Ltdhas informed BSE that the meeting of the Board of Directors of the Company is scheduled on 12/01/2027 ,inter alia, to consider and approve i. approve and take ....",
+   "note": null,
+   "category": "results",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f55819d-4f42-4c36-980f-dedbd9c8c871.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-22",
+   "reaction": null,
+   "score": 100,
+   "reason": "results · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "a8f978e5-b11f-4315-ab45-e36cf25ad76a",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-23T15:43",
+   "subject": "Closure of Trading Window",
+   "headline": "Intimation of closure of trading window",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b3eca0f-2111-482f-8484-8dc18b79555c.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-22",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
+  },
+  {
+   "id": "82ea323c-ceb7-4203-a507-d7119feb3412",
+   "symbol": "LT",
+   "name": "Larsen & Toubro Ltd",
+   "filed": "2026-12-23T15:38",
+   "subject": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "headline": "Newspaper Publication",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "default",
+   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/835432f3-bb7b-4481-9993-9e68c113c94a.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-22",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "878ddbd5-25d9-408e-b0a0-e4a2bfe079de",
@@ -8298,118 +8311,6 @@
    "reason": "investor meetings · −2.5% vs Nifty",
    "boosted": false,
    "collapsed": true
-  },
-  {
-   "id": "9f22a25f-df75-4b64-adf9-146531bd274e",
-   "symbol": "DIXON",
-   "name": "Dixon Technologies (India) Ltd",
-   "filed": "2026-11-23T17:56",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "headline": "Pursuant to the provisions of Regulations 30 and 46 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 read with Para A and Part A of Schedule III of the said ....",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a7322e4c-db56-440d-b959-598efb0d2ad4.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-25",
-    "move_pct": -3.08,
-    "nifty_pct": 1.85,
-    "excess_pct": -4.93,
-    "vol_ratio": 1.34
-   },
-   "score": 100,
-   "reason": "investor meetings · −4.9% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "522f4ee6-cf07-4f8f-8c9c-49db68c888b4",
-   "symbol": "ASIANPAINT",
-   "name": "Asian Paints Ltd",
-   "filed": "2026-11-23T17:41",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Find enclosed communication with respect to the institutional investor meeting to be held on 27th November 2026.",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f08028ba-34c7-421f-b1a6-d861d4bd9700.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-25",
-    "move_pct": 1.58,
-    "nifty_pct": 1.85,
-    "excess_pct": -0.27,
-    "vol_ratio": 0.67
-   },
-   "score": 100,
-   "reason": "investor meetings · −0.3% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "63dfbd65-69c8-448f-95fa-18a03bf2b6d9",
-   "symbol": "KPITTECH",
-   "name": "KPIT Technologies Ltd",
-   "filed": "2026-11-23T15:43",
-   "subject": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "headline": "Intimation of the investor / analyst conference scheduled on Friday, November 27, 2026",
-   "note": null,
-   "category": "investor_meetings",
-   "tier": "P3",
-   "classified_by": "rule",
-   "classify_error": null,
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/24d59434-af12-4d7e-8c5f-f4d4a92c4905.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-25",
-    "move_pct": -1.81,
-    "nifty_pct": 1.85,
-    "excess_pct": -3.66,
-    "vol_ratio": 0.53
-   },
-   "score": 100,
-   "reason": "investor meetings · −3.7% vs Nifty",
-   "boosted": false,
-   "collapsed": true
-  },
-  {
-   "id": "f17ccb65-6885-4a42-8559-0d478fb6e481",
-   "symbol": "PERSISTENT",
-   "name": "Persistent Systems Ltd",
-   "filed": "2026-11-23T07:45",
-   "subject": "Company Statement",
-   "headline": "The Company Statement dated November 23, 2026, is as enclosed.",
-   "note": null,
-   "category": "unclassified",
-   "tier": "P3",
-   "classified_by": "default",
-   "classify_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
-   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0be22638-c6d1-4e15-bd51-01e7be54ddcb.pdf",
-   "source": "bse",
-   "reaction_day": "2026-11-23",
-   "last_bar": "2026-12-22",
-   "reaction": {
-    "date": "2026-11-23",
-    "move_pct": 2.59,
-    "nifty_pct": -1.75,
-    "excess_pct": 4.34,
-    "vol_ratio": 2.1
-   },
-   "score": 100,
-   "reason": "unclassified · +4.3% vs Nifty",
-   "boosted": false,
-   "collapsed": true
   }
  ],
  "alerts": [
@@ -8778,41 +8679,9 @@
    "kind": "filing",
    "id": "4eef5cc4-b266-4040-9edd-44e07e70dd71",
    "text": "management change: Announcement under Regulation 30 of SEBI LODR- Change in Management (Appointment of Director)"
-  },
-  {
-   "symbol": "TCS",
-   "date": "2026-11-23",
-   "kind": "price",
-   "text": "+3.5% (+5.3% vs Nifty) · 2.1× volume"
-  },
-  {
-   "symbol": "DIXON",
-   "date": "2026-11-23",
-   "kind": "price",
-   "text": "+2.1% (+3.8% vs Nifty)"
-  },
-  {
-   "symbol": "PERSISTENT",
-   "date": "2026-11-23",
-   "kind": "price",
-   "text": "+2.6% (+4.3% vs Nifty) · 2.1× volume"
-  },
-  {
-   "symbol": "KPITTECH",
-   "date": "2026-11-23",
-   "kind": "price",
-   "text": "+1.2% (+3.0% vs Nifty)"
   }
  ],
  "days": [
-  {
-   "symbol": "RELIANCE",
-   "date": "2026-11-23",
-   "move_pct": -1.92,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.18,
-   "vol_ratio": 0.73
-  },
   {
    "symbol": "RELIANCE",
    "date": "2026-11-25",
@@ -8972,14 +8841,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.52
-  },
-  {
-   "symbol": "HDFCBANK",
-   "date": "2026-11-23",
-   "move_pct": -3.33,
-   "nifty_pct": -1.75,
-   "excess_pct": -1.59,
-   "vol_ratio": 1.43
   },
   {
    "symbol": "HDFCBANK",
@@ -9143,14 +9004,6 @@
   },
   {
    "symbol": "TCS",
-   "date": "2026-11-23",
-   "move_pct": 3.53,
-   "nifty_pct": -1.75,
-   "excess_pct": 5.27,
-   "vol_ratio": 2.12
-  },
-  {
-   "symbol": "TCS",
    "date": "2026-11-25",
    "move_pct": 2.33,
    "nifty_pct": 1.85,
@@ -9308,14 +9161,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.45
-  },
-  {
-   "symbol": "BHARTIARTL",
-   "date": "2026-11-23",
-   "move_pct": -1.54,
-   "nifty_pct": -1.75,
-   "excess_pct": 0.21,
-   "vol_ratio": 0.64
   },
   {
    "symbol": "BHARTIARTL",
@@ -9479,14 +9324,6 @@
   },
   {
    "symbol": "ITC",
-   "date": "2026-11-23",
-   "move_pct": 0.64,
-   "nifty_pct": -1.75,
-   "excess_pct": 2.38,
-   "vol_ratio": 1.23
-  },
-  {
-   "symbol": "ITC",
    "date": "2026-11-25",
    "move_pct": 2.74,
    "nifty_pct": 1.85,
@@ -9644,14 +9481,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.47
-  },
-  {
-   "symbol": "LT",
-   "date": "2026-11-23",
-   "move_pct": -2.59,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.85,
-   "vol_ratio": 0.54
   },
   {
    "symbol": "LT",
@@ -9815,14 +9644,6 @@
   },
   {
    "symbol": "SUNPHARMA",
-   "date": "2026-11-23",
-   "move_pct": -1.32,
-   "nifty_pct": -1.75,
-   "excess_pct": 0.43,
-   "vol_ratio": 0.67
-  },
-  {
-   "symbol": "SUNPHARMA",
    "date": "2026-11-25",
    "move_pct": 2.2,
    "nifty_pct": 1.85,
@@ -9980,14 +9801,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.64
-  },
-  {
-   "symbol": "MARUTI",
-   "date": "2026-11-23",
-   "move_pct": -0.01,
-   "nifty_pct": -1.75,
-   "excess_pct": 1.74,
-   "vol_ratio": 1.83
   },
   {
    "symbol": "MARUTI",
@@ -10151,14 +9964,6 @@
   },
   {
    "symbol": "BAJFINANCE",
-   "date": "2026-11-23",
-   "move_pct": -2.36,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.61,
-   "vol_ratio": 1.02
-  },
-  {
-   "symbol": "BAJFINANCE",
    "date": "2026-11-25",
    "move_pct": 3.27,
    "nifty_pct": 1.85,
@@ -10316,14 +10121,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.53
-  },
-  {
-   "symbol": "ASIANPAINT",
-   "date": "2026-11-23",
-   "move_pct": -1.07,
-   "nifty_pct": -1.75,
-   "excess_pct": 0.68,
-   "vol_ratio": 0.46
   },
   {
    "symbol": "ASIANPAINT",
@@ -10487,14 +10284,6 @@
   },
   {
    "symbol": "TRENT",
-   "date": "2026-11-23",
-   "move_pct": -1.48,
-   "nifty_pct": -1.75,
-   "excess_pct": 0.27,
-   "vol_ratio": 0.43
-  },
-  {
-   "symbol": "TRENT",
    "date": "2026-11-25",
    "move_pct": 3.48,
    "nifty_pct": 1.85,
@@ -10655,14 +10444,6 @@
   },
   {
    "symbol": "ETERNAL",
-   "date": "2026-11-23",
-   "move_pct": -0.52,
-   "nifty_pct": -1.75,
-   "excess_pct": 1.23,
-   "vol_ratio": 0.57
-  },
-  {
-   "symbol": "ETERNAL",
    "date": "2026-11-25",
    "move_pct": 2.65,
    "nifty_pct": 1.85,
@@ -10819,14 +10600,6 @@
    "move_pct": -0.86,
    "nifty_pct": null,
    "excess_pct": null,
-   "vol_ratio": 1.29
-  },
-  {
-   "symbol": "DIXON",
-   "date": "2026-11-23",
-   "move_pct": 2.06,
-   "nifty_pct": -1.75,
-   "excess_pct": 3.81,
    "vol_ratio": 1.29
   },
   {
@@ -10991,14 +10764,6 @@
   },
   {
    "symbol": "PERSISTENT",
-   "date": "2026-11-23",
-   "move_pct": 2.59,
-   "nifty_pct": -1.75,
-   "excess_pct": 4.34,
-   "vol_ratio": 2.1
-  },
-  {
-   "symbol": "PERSISTENT",
    "date": "2026-11-25",
    "move_pct": -2.59,
    "nifty_pct": 1.85,
@@ -11156,14 +10921,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.55
-  },
-  {
-   "symbol": "POLYCAB",
-   "date": "2026-11-23",
-   "move_pct": -1.85,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.1,
-   "vol_ratio": 1.28
   },
   {
    "symbol": "POLYCAB",
@@ -11327,14 +11084,6 @@
   },
   {
    "symbol": "TATAPOWER",
-   "date": "2026-11-23",
-   "move_pct": -3.44,
-   "nifty_pct": -1.75,
-   "excess_pct": -1.7,
-   "vol_ratio": 1.0
-  },
-  {
-   "symbol": "TATAPOWER",
    "date": "2026-11-25",
    "move_pct": -1.52,
    "nifty_pct": 1.85,
@@ -11492,14 +11241,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.59
-  },
-  {
-   "symbol": "IRCTC",
-   "date": "2026-11-23",
-   "move_pct": -0.19,
-   "nifty_pct": -1.75,
-   "excess_pct": 1.56,
-   "vol_ratio": 0.54
   },
   {
    "symbol": "IRCTC",
@@ -11663,14 +11404,6 @@
   },
   {
    "symbol": "CDSL",
-   "date": "2026-11-23",
-   "move_pct": -2.45,
-   "nifty_pct": -1.75,
-   "excess_pct": -0.7,
-   "vol_ratio": 0.68
-  },
-  {
-   "symbol": "CDSL",
    "date": "2026-11-25",
    "move_pct": 1.29,
    "nifty_pct": 1.85,
@@ -11831,14 +11564,6 @@
   },
   {
    "symbol": "KPITTECH",
-   "date": "2026-11-23",
-   "move_pct": 1.25,
-   "nifty_pct": -1.75,
-   "excess_pct": 3.0,
-   "vol_ratio": 1.41
-  },
-  {
-   "symbol": "KPITTECH",
    "date": "2026-11-25",
    "move_pct": -1.81,
    "nifty_pct": 1.85,
@@ -11996,14 +11721,6 @@
    "nifty_pct": null,
    "excess_pct": null,
    "vol_ratio": 0.53
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-11-23",
-   "move_pct": -0.67,
-   "nifty_pct": -1.75,
-   "excess_pct": 1.08,
-   "vol_ratio": 0.23
   },
   {
    "symbol": "DEEPAKNTR",
