@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:04+05:30",
+ "generated_at": "2026-12-24T15:39+05:30",
  "window": [
   "2026-11-24",
   "2026-12-24"
@@ -194,6 +194,10 @@
     [
      "2026-12-22",
      1235.0
+    ],
+    [
+     "2026-12-23",
+     1235.0
     ]
    ],
    "credibility": null
@@ -361,6 +365,10 @@
     [
      "2026-12-22",
      864.7
+    ],
+    [
+     "2026-12-23",
+     865.0
     ]
    ],
    "credibility": {
@@ -532,6 +540,10 @@
     [
      "2026-12-22",
      2533.0
+    ],
+    [
+     "2026-12-23",
+     2500.0
     ]
    ],
    "credibility": {
@@ -703,6 +715,10 @@
     [
      "2026-12-22",
      1990.0
+    ],
+    [
+     "2026-12-23",
+     1990.0
     ]
    ],
    "credibility": null
@@ -870,6 +886,10 @@
     [
      "2026-12-22",
      301.9
+    ],
+    [
+     "2026-12-23",
+     303.9
     ]
    ],
    "credibility": null
@@ -1037,6 +1057,10 @@
     [
      "2026-12-22",
      4259.0
+    ],
+    [
+     "2026-12-23",
+     4285.4
     ]
    ],
    "credibility": {
@@ -1208,6 +1232,10 @@
     [
      "2026-12-22",
      2150.0
+    ],
+    [
+     "2026-12-23",
+     2154.0
     ]
    ],
    "credibility": {
@@ -1379,6 +1407,10 @@
     [
      "2026-12-22",
      13625.0
+    ],
+    [
+     "2026-12-23",
+     13450.0
     ]
    ],
    "credibility": null
@@ -1546,6 +1578,10 @@
     [
      "2026-12-22",
      1067.7
+    ],
+    [
+     "2026-12-23",
+     1087.0
     ]
    ],
    "credibility": {
@@ -1717,6 +1753,10 @@
     [
      "2026-12-22",
      2485.0
+    ],
+    [
+     "2026-12-23",
+     2515.0
     ]
    ],
    "credibility": {
@@ -1888,6 +1928,10 @@
     [
      "2026-12-22",
      3225.2
+    ],
+    [
+     "2026-12-23",
+     3203.5
     ]
    ],
    "credibility": null
@@ -2055,6 +2099,10 @@
     [
      "2026-12-22",
      397.95
+    ],
+    [
+     "2026-12-23",
+     410.5
     ]
    ],
    "credibility": null
@@ -2222,6 +2270,10 @@
     [
      "2026-12-22",
      12605.0
+    ],
+    [
+     "2026-12-23",
+     12420.0
     ]
    ],
    "credibility": null
@@ -2389,6 +2441,10 @@
     [
      "2026-12-22",
      6325.0
+    ],
+    [
+     "2026-12-23",
+     6230.0
     ]
    ],
    "credibility": null
@@ -2556,6 +2612,10 @@
     [
      "2026-12-22",
      7260.5
+    ],
+    [
+     "2026-12-23",
+     7145.0
     ]
    ],
    "credibility": {
@@ -2727,6 +2787,10 @@
     [
      "2026-12-22",
      322.6
+    ],
+    [
+     "2026-12-23",
+     318.9
     ]
    ],
    "credibility": {
@@ -2898,6 +2962,10 @@
     [
      "2026-12-22",
      429.05
+    ],
+    [
+     "2026-12-23",
+     430.25
     ]
    ],
    "credibility": null
@@ -3065,6 +3133,10 @@
     [
      "2026-12-22",
      1383.2
+    ],
+    [
+     "2026-12-23",
+     1379.9
     ]
    ],
    "credibility": null
@@ -3232,6 +3304,10 @@
     [
      "2026-12-22",
      559.1
+    ],
+    [
+     "2026-12-23",
+     552.8
     ]
    ],
    "credibility": {
@@ -3403,6 +3479,10 @@
     [
      "2026-12-22",
      1581.8
+    ],
+    [
+     "2026-12-23",
+     1604.7
     ]
    ],
    "credibility": null
@@ -3564,6 +3644,14 @@
   [
    "2026-12-21",
    25562.55
+  ],
+  [
+   "2026-12-22",
+   25465.2
+  ],
+  [
+   "2026-12-23",
+   25526.0
   ]
  ],
  "items": [
@@ -3582,7 +3670,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": 0.68,
@@ -3611,7 +3699,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": 2.05,
@@ -3641,7 +3729,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2aff9fda-4672-4077-942f-53c5fb2ff950.pdf",
    "source": "bse",
    "reaction_day": "2026-12-12",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": 3.32,
@@ -3670,7 +3758,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b67aeb99-3c59-4400-afb3-6fa878acaef4.pdf",
    "source": "bse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -3.08,
@@ -3700,7 +3788,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5aa2dd6c-5158-4793-8af2-e91c530d03c2.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": 2.04,
@@ -3729,7 +3817,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e922fe84-872b-4a4a-b337-574c6014e573.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 2.02,
@@ -3757,11 +3845,17 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/059feb5e-698d-422d-9d6f-af3b6e92bbad.pdf",
    "source": "bse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": 0.62,
+    "nifty_pct": 0.24,
+    "excess_pct": 0.38,
+    "vol_ratio": 0.65
+   },
    "title": null,
    "score": 300,
-   "reason": "M&A · Reaction pending",
+   "reason": "M&A · +0.4% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -3780,7 +3874,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5f8e8c02-6c16-42d1-a258-01f6e22127e2.pdf",
    "source": "bse",
    "reaction_day": "2026-12-21",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -0.28,
@@ -3810,7 +3904,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/C7444B05_8C86_452C_B5F0_7EBDBF8AB3BA_180144.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.93,
@@ -3839,7 +3933,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/105CE758_6788_4B45_9944_5E17B35B639F_163158.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.93,
@@ -3868,7 +3962,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cd719304-3f1f-455b-9976-63202256a92b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": 0.55,
@@ -3898,7 +3992,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6EEFC943_14DE_4C60_9857_74FBA27ADF3F_141404.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.67,
@@ -3927,7 +4021,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.09,
@@ -3957,7 +4051,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0802BEA5_176C_4C03_A2C8_50FF44FB3CA7_175707.pdf",
    "source": "bse",
    "reaction_day": "2026-12-09",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-09",
     "move_pct": -0.92,
@@ -3986,7 +4080,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.22,
@@ -4016,7 +4110,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83503ba5-4c6b-4fe1-9945-8bac83920536.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.24,
@@ -4046,7 +4140,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/00b9ce9f-c3e5-4e40-85ac-2da0e67f92a0.pdf",
    "source": "bse",
    "reaction_day": "2026-12-04",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-04",
     "move_pct": -1.2,
@@ -4075,7 +4169,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5900fdd-9989-4787-8dd0-b612aaa1dd6d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -0.94,
@@ -4105,7 +4199,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -0.71,
@@ -4135,7 +4229,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/734b7a80-2ba6-4add-9259-fe9c315defd9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -1.04,
@@ -4165,7 +4259,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/74191bfa-12e0-4cc3-9e25-56875f02c1a5.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": 1.87,
@@ -4177,6 +4271,29 @@
    "card_error": "ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://aistudio.google.com/docs/api-key.",
    "score": 300,
    "reason": "management change · +1.6% vs Nifty",
+   "boosted": false,
+   "collapsed": false
+  },
+  {
+   "id": "106896567",
+   "symbol": "CDSL",
+   "name": "Central Depository Services (India) Ltd",
+   "filed": "2026-12-24T11:59",
+   "subject": "CDSL has informed the Exchange regarding a press release dated December 24, 2026, titled \"CDSL Launches Extended eCAS, adding Bank Deposit Data to Investors' Consolidated Statement.\".",
+   "headline": null,
+   "note": null,
+   "category": "press_release",
+   "tier": "P2",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://nsearchives.nseindia.in/corporate/CDSL_24122026115753_NSEIntimationfinalsd.pdf",
+   "source": "nse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-23",
+   "reaction": null,
+   "title": null,
+   "score": 200,
+   "reason": "press release · Reaction pending",
    "boosted": false,
    "collapsed": false
   },
@@ -4195,7 +4312,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3eada9b3-eb29-46b5-bd72-0c50d392fb30.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "title": null,
    "score": 200,
@@ -4218,11 +4335,17 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_23122026132404_PressRelease20crDematAccountssd.pdf",
    "source": "nse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": -0.24,
+    "nifty_pct": 0.24,
+    "excess_pct": -0.48,
+    "vol_ratio": 0.39
+   },
    "title": null,
    "score": 200,
-   "reason": "press release · Reaction pending",
+   "reason": "press release · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -4241,11 +4364,17 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/840cf09e-6e9c-46ab-b680-579e9619b2a8.pdf",
    "source": "bse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": 0.0,
+    "nifty_pct": 0.24,
+    "excess_pct": -0.24,
+    "vol_ratio": 0.39
+   },
    "title": null,
    "score": 200,
-   "reason": "credit rating · Reaction pending",
+   "reason": "credit rating · −0.2% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -4264,17 +4393,17 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d43416ae-32cc-4b71-a842-e5811d34977b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-22",
     "move_pct": -1.33,
-    "nifty_pct": null,
-    "excess_pct": null,
+    "nifty_pct": -0.38,
+    "excess_pct": -0.95,
     "vol_ratio": 1.16
    },
    "title": null,
    "score": 200,
-   "reason": "press release · −1.3%",
+   "reason": "press release · −0.9% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -4293,17 +4422,17 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/706ed5dd-34d0-4fef-bd8c-947c56f8581d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-22",
     "move_pct": -0.91,
-    "nifty_pct": null,
-    "excess_pct": null,
+    "nifty_pct": -0.38,
+    "excess_pct": -0.53,
     "vol_ratio": 0.95
    },
    "title": null,
    "score": 200,
-   "reason": "dividend · −0.9%",
+   "reason": "dividend · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": false
   },
@@ -4322,7 +4451,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8019cc79-dd1a-4825-b496-2bef40161b58.pdf",
    "source": "bse",
    "reaction_day": "2026-12-21",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -0.8,
@@ -4351,7 +4480,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d83a40fb-24cd-48a5-9b36-d54d94e489af.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -1.11,
@@ -4380,7 +4509,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3e33e115-20f6-48db-a6fb-495f71f1bd77.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -0.5,
@@ -4409,7 +4538,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/62409f6f-a4cf-43ac-9b44-6e0fd500c52c.pdf",
    "source": "bse",
    "reaction_day": "2026-12-18",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-18",
     "move_pct": 1.8,
@@ -4438,7 +4567,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.32,
@@ -4467,7 +4596,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33f226db-a94b-40e6-911d-8b415df90b7c.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.68,
@@ -4496,7 +4625,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1634d66f-abd3-4558-9218-cbca52171e3b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -2.58,
@@ -4525,7 +4654,7 @@
    "url": "https://nsearchives.nseindia.in/corporate/CDSL_15122026113950_NV.pdf",
    "source": "nse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.62,
@@ -4554,7 +4683,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e82e276-9f19-487c-b44e-570dd1ea7785.pdf",
    "source": "bse",
    "reaction_day": "2026-12-14",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": 0.29,
@@ -4583,7 +4712,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/063b0181-a6ea-4891-ada1-20e0d812921b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-14",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": -1.21,
@@ -4612,7 +4741,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a4ca53-4d20-4132-a0dc-3bd2bcae664e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.46,
@@ -4641,7 +4770,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4ec238ae-8d5a-4c80-927e-2b1eb0e26717.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -0.85,
@@ -4670,7 +4799,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5df4c94a-fc0a-4cdb-be40-5bfa00cfdae7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -0.59,
@@ -4699,7 +4828,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/09b51343-c9b2-4535-aa4e-054bf6fcc855.pdf",
    "source": "bse",
    "reaction_day": "2026-12-09",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-09",
     "move_pct": 0.97,
@@ -4728,7 +4857,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.24,
@@ -4757,7 +4886,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ab214f0-94d4-4eed-a1b4-4b5fa3e42579.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.09,
@@ -4786,7 +4915,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 0.24,
@@ -4815,7 +4944,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a14d5d27-1f38-44cb-8633-de288b6f13e9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-07",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 2.58,
@@ -4843,7 +4972,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a63f741d-85b6-44fe-8485-8d5d3ca73316.pdf",
    "source": "bse",
    "reaction_day": "2026-12-06",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": -0.9,
@@ -4872,7 +5001,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/97780c89-7987-4987-9b46-9f0df17cf8af.pdf",
    "source": "bse",
    "reaction_day": "2026-12-04",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-04",
     "move_pct": 1.84,
@@ -4901,7 +5030,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8ee81630-c662-4a94-b204-1d996b285015.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.12,
@@ -4930,7 +5059,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/49e445be-fd95-46c1-9b24-b502b2dec1ae.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.12,
@@ -4959,7 +5088,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/df685dca-beea-4fa6-b4c8-8925c505b758.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -0.54,
@@ -4988,7 +5117,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/04c6cdaa-986b-4ace-82b4-d14fd59cf011.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -2.35,
@@ -5017,7 +5146,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cc4b310d-f239-442c-a600-b2a9538afb50.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -2.02,
@@ -5046,7 +5175,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7f724413-9bc0-4344-9a56-d96f213ea42e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -2.02,
@@ -5075,7 +5204,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/689168b7-d6ee-4385-9af3-209ad5499c41.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -1.61,
@@ -5104,7 +5233,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.41,
@@ -5132,7 +5261,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a9fbc5b-1ebb-4bf3-ad1b-7fd86c520564.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.82,
@@ -5160,7 +5289,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a0055d51-931d-4156-bcda-4e278bc60805.pdf",
    "source": "bse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.37,
@@ -5173,6 +5302,28 @@
    "reason": "press release · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "2e0e676f-4589-4b28-ab61-b0666415b267",
+   "symbol": "HDFCBANK",
+   "name": "HDFC Bank Ltd",
+   "filed": "2026-12-24T12:43",
+   "subject": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "headline": "Allotment of equity shares pursuant to exercise of ESOP/RSU",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/58acdab2-06e7-47a1-ae08-5017e98a618b.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-24",
+   "last_bar": "2026-12-23",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "389ea58e-4636-4e3d-90b2-952a91e9267b",
@@ -5189,7 +5340,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/032487df-20a9-43e0-9931-881930d6b88f.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "unclassified · Reaction pending",
@@ -5211,7 +5362,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/284a56b8-916d-4ff7-a1d4-2bf1409f82fc.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "unclassified · Reaction pending",
@@ -5233,7 +5384,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/76b78267-f31f-4182-acc7-1b6b13fcf5eb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "unclassified · Reaction pending",
@@ -5255,7 +5406,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8f55819d-4f42-4c36-980f-dedbd9c8c871.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "results · Reaction pending",
@@ -5277,7 +5428,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5b3eca0f-2111-482f-8484-8dc18b79555c.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "unclassified · Reaction pending",
@@ -5299,7 +5450,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/835432f3-bb7b-4481-9993-9e68c113c94a.pdf",
    "source": "bse",
    "reaction_day": "2026-12-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": null,
    "score": 100,
    "reason": "unclassified · Reaction pending",
@@ -5321,10 +5472,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7b7da7a-2163-4f43-b605-ade7ffd362e0.pdf",
    "source": "bse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": -1.15,
+    "nifty_pct": 0.24,
+    "excess_pct": -1.39,
+    "vol_ratio": 0.56
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −1.4% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5343,10 +5500,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1ad56702-1b5b-4ca5-98d9-11e558b411d6.pdf",
    "source": "bse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": -1.28,
+    "nifty_pct": 0.24,
+    "excess_pct": -1.52,
+    "vol_ratio": 1.32
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −1.5% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5365,10 +5528,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e620543f-7360-4daf-9c04-e6aaae08902e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-23",
-   "last_bar": "2026-12-22",
-   "reaction": null,
+   "last_bar": "2026-12-23",
+   "reaction": {
+    "date": "2026-12-23",
+    "move_pct": -1.15,
+    "nifty_pct": 0.24,
+    "excess_pct": -1.39,
+    "vol_ratio": 0.56
+   },
    "score": 100,
-   "reason": "unclassified · Reaction pending",
+   "reason": "unclassified · −1.4% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5387,16 +5556,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/574edd72-c0c8-4449-9c5a-2b363d79e934.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-22",
     "move_pct": -0.91,
-    "nifty_pct": null,
-    "excess_pct": null,
+    "nifty_pct": -0.38,
+    "excess_pct": -0.53,
     "vol_ratio": 0.95
    },
    "score": 100,
-   "reason": "unclassified · −0.9%",
+   "reason": "unclassified · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5415,16 +5584,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba08b8f3-256d-47c7-be33-6d287c4c51f2.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-22",
     "move_pct": -0.91,
-    "nifty_pct": null,
-    "excess_pct": null,
+    "nifty_pct": -0.38,
+    "excess_pct": -0.53,
     "vol_ratio": 0.95
    },
    "score": 100,
-   "reason": "unclassified · −0.9%",
+   "reason": "unclassified · −0.5% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5443,16 +5612,16 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0fab3ce-f364-4637-b120-8ce9ba682486.pdf",
    "source": "bse",
    "reaction_day": "2026-12-22",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-22",
     "move_pct": -0.43,
-    "nifty_pct": null,
-    "excess_pct": null,
+    "nifty_pct": -0.38,
+    "excess_pct": -0.05,
     "vol_ratio": 0.68
    },
    "score": 100,
-   "reason": "insider trading · −0.4%",
+   "reason": "insider trading · −0.1% vs Nifty",
    "boosted": false,
    "collapsed": true
   },
@@ -5471,7 +5640,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9e009973-3373-472d-9c1f-3fda62fea5eb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -0.84,
@@ -5499,7 +5668,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a17640da-f28f-4e96-bbbd-999380ba5a95.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -2.16,
@@ -5527,7 +5696,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/64115443-5aa8-4d94-b1d6-cc7f27e069e9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-19",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-21",
     "move_pct": -1.11,
@@ -5555,7 +5724,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dc501056-f3e2-4b92-88f8-dbe2e068dce9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-18",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-18",
     "move_pct": -1.75,
@@ -5583,7 +5752,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa5c0ad4-df9e-46f2-9378-11ca0d762800.pdf",
    "source": "bse",
    "reaction_day": "2026-12-18",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-18",
     "move_pct": 3.78,
@@ -5611,7 +5780,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.17,
@@ -5639,7 +5808,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d31dcc6a-4db3-4396-9049-13cb058b52ea.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.0,
@@ -5667,7 +5836,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 1.38,
@@ -5695,7 +5864,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b456988a-2e0c-46c0-9f8e-3a0d4c7e90ff.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 1.91,
@@ -5723,7 +5892,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5c78b9e7-fda7-4111-813f-e2f313e50f76.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 2.08,
@@ -5751,7 +5920,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bf186ceb-04bc-4b82-badb-76f744c1a613.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.32,
@@ -5779,7 +5948,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e79834ae-5c0f-43c3-915d-abb3fc347c73.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.85,
@@ -5807,7 +5976,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1e9dffef-e6c9-4bac-9470-8be6cfb85117.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 0.6,
@@ -5835,7 +6004,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb8b1618-5487-4dc5-a908-713226f9ad8b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": 2.08,
@@ -5863,7 +6032,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0874c7e4-431d-4726-a008-28f72cb6184f.pdf",
    "source": "bse",
    "reaction_day": "2026-12-17",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-17",
     "move_pct": -0.17,
@@ -5891,7 +6060,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5e1e8527-d788-4f95-b008-5d957e3c5a74.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -1.53,
@@ -5919,7 +6088,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -0.78,
@@ -5947,7 +6116,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bbf25abb-f313-43aa-bafe-d7cb20db3319.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -1.42,
@@ -5975,7 +6144,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -0.67,
@@ -6003,7 +6172,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b998e131-8594-426b-b0a8-d8971d8af2b4.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -0.39,
@@ -6031,7 +6200,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-16",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-16",
     "move_pct": -0.78,
@@ -6059,7 +6228,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f81808a0-9d3e-40b0-8cc2-57c46c0d37bb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": 0.72,
@@ -6087,7 +6256,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e5fc3f4a-4e35-4a6b-a3bc-60f09e055baa.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": 0.72,
@@ -6115,7 +6284,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e6944f03-e5e6-498a-b098-1212ed290ba9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": 1.27,
@@ -6143,7 +6312,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/15d45ee8-6e62-4da2-a3c8-b04f6634b670.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.09,
@@ -6171,7 +6340,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7dfcaf5-b026-4c36-ae51-ec9ac15345bd.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": -0.5,
@@ -6199,7 +6368,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/db933338-2d0d-4686-9de3-8933d5a65070.pdf",
    "source": "bse",
    "reaction_day": "2026-12-15",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-15",
     "move_pct": 0.59,
@@ -6227,7 +6396,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9ec556c2-8048-443e-9441-935c95d9d6a5.pdf",
    "source": "bse",
    "reaction_day": "2026-12-13",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": -0.69,
@@ -6255,7 +6424,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d2241d48-66ef-47f5-b555-015c2e7d9edc.pdf",
    "source": "bse",
    "reaction_day": "2026-12-12",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": 3.32,
@@ -6283,7 +6452,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cefcc62b-df93-4b85-afab-632a2c7d3ba8.pdf",
    "source": "bse",
    "reaction_day": "2026-12-12",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-14",
     "move_pct": -0.69,
@@ -6311,7 +6480,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/626e490b-c43c-4087-accf-47e1ca411e1d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.67,
@@ -6339,7 +6508,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/83568ee6-4222-44b1-bad4-00277abf1e58.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 1.71,
@@ -6367,7 +6536,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/484de70e-5b26-43c0-bd97-de2502cded57.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.67,
@@ -6395,7 +6564,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/F5D8682C_463A_4B1D_9A1B_7BD3BC327E19_132853.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.78,
@@ -6423,7 +6592,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.46,
@@ -6451,7 +6620,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a45cd68c-6412-455a-a160-4b27cd580aae.pdf",
    "source": "bse",
    "reaction_day": "2026-12-11",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-11",
     "move_pct": 0.33,
@@ -6479,7 +6648,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -0.12,
@@ -6507,7 +6676,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/118f949f-6550-42df-9214-a44214df2ba3.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -1.44,
@@ -6535,7 +6704,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/cf8a70bd-e148-4f4d-82bc-ee2037b07bdf.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -1.52,
@@ -6563,7 +6732,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-10",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-10",
     "move_pct": -1.44,
@@ -6591,7 +6760,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ff815bc0-0a20-498c-9c50-1388824b94f1.pdf",
    "source": "bse",
    "reaction_day": "2026-12-09",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-09",
     "move_pct": -5.64,
@@ -6619,7 +6788,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/baf5fb6b-f2b5-48d7-9486-a84bf8506e57.pdf",
    "source": "bse",
    "reaction_day": "2026-12-09",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-09",
     "move_pct": 0.0,
@@ -6647,7 +6816,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/80164b8a-ef86-4ac3-b244-dc82d6085faa.pdf",
    "source": "bse",
    "reaction_day": "2026-12-09",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-09",
     "move_pct": -1.42,
@@ -6675,7 +6844,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ceba5b64-c264-4276-940f-10495ddb18d0.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 1.4,
@@ -6703,7 +6872,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c1de28-c8d4-4a63-a93d-f9d1e4b131ae.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -1.03,
@@ -6731,7 +6900,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/93ab3d7e-f4e6-45c3-a145-ed76ffdf3069.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -1.03,
@@ -6759,7 +6928,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e24f559f-30d0-47d9-8504-b7200192fbf1.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 1.4,
@@ -6787,7 +6956,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/086c2408-b938-4127-83d1-5910134af87b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -0.68,
@@ -6815,7 +6984,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 1.4,
@@ -6843,7 +7012,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2c4e955-6cb3-40ae-b610-4ca06115ec21.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -1.03,
@@ -6871,7 +7040,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9822c397-8264-45f8-b422-102511759447.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": 4.64,
@@ -6899,7 +7068,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab7ac424-963b-4640-9255-6228f3051946.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -0.4,
@@ -6927,7 +7096,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f18c0552-e056-4c67-9999-8612ef60bb08.pdf",
    "source": "bse",
    "reaction_day": "2026-12-08",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-08",
     "move_pct": -0.58,
@@ -6955,7 +7124,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e4e93bb2-196f-45ab-843d-118787ff7080.pdf",
    "source": "bse",
    "reaction_day": "2026-12-06",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": -0.54,
@@ -6983,7 +7152,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/28e2df10-8a4b-418c-b60a-662926701eab.pdf",
    "source": "bse",
    "reaction_day": "2026-12-05",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 3.91,
@@ -7011,7 +7180,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8650bdd-e889-4894-849c-41408ddc3492.pdf",
    "source": "bse",
    "reaction_day": "2026-12-05",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 0.11,
@@ -7039,7 +7208,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/524759f2-4a15-4e74-a4b7-b9636b4124bb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-05",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 5.41,
@@ -7067,7 +7236,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7b69a8e-e1cb-4d62-8f23-fce13e9375cf.pdf",
    "source": "bse",
    "reaction_day": "2026-12-05",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 3.91,
@@ -7095,7 +7264,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/27987c75-ff4a-4131-a5b1-cf8969e16aa5.pdf",
    "source": "bse",
    "reaction_day": "2026-12-05",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-07",
     "move_pct": 1.08,
@@ -7123,7 +7292,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/815f2805-e0a9-4639-aae8-ec7ae6f77cb9.pdf",
    "source": "bse",
    "reaction_day": "2026-12-04",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-04",
     "move_pct": -2.63,
@@ -7151,7 +7320,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc176b68-de1c-4b91-9c21-e0c051328b9b.pdf",
    "source": "bse",
    "reaction_day": "2026-12-04",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-04",
     "move_pct": 0.2,
@@ -7179,7 +7348,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/79aa3511-9ef1-496a-9f2d-2e2f5c43e47d.pdf",
    "source": "bse",
    "reaction_day": "2026-12-04",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-04",
     "move_pct": 0.27,
@@ -7207,7 +7376,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c569857-6fd3-4fd6-af8e-7164b6e074eb.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.58,
@@ -7235,7 +7404,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6e764d5a-0ec6-45a6-8e79-079a1a2fd008.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.58,
@@ -7263,7 +7432,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/608f38b3-a035-4df5-8cbd-66d3a503aea7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.19,
@@ -7291,7 +7460,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7f56872d-0111-4e5a-9ded-fe5cd2b0c3e7.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.49,
@@ -7319,7 +7488,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b4ca51fd-4f0b-438c-a5cd-f396939d0ed1.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 2.02,
@@ -7347,7 +7516,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/75ecfa98-9e1a-4931-8fee-1d98bdc96bd4.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.63,
@@ -7375,7 +7544,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.26,
@@ -7403,7 +7572,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/20ee1ef5-4d9e-47cc-addf-f637d3b028a2.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": -0.57,
@@ -7431,7 +7600,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9b3ca407-42df-4e85-84d0-9636a9c07991.pdf",
    "source": "bse",
    "reaction_day": "2026-12-03",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-03",
     "move_pct": 0.58,
@@ -7459,7 +7628,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b94f9147-0ea4-45b4-8238-b22ed836820e.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -0.45,
@@ -7487,7 +7656,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -0.85,
@@ -7515,7 +7684,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6479c76e-5302-4211-a0ac-5c8dd38251ab.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": 3.76,
@@ -7543,7 +7712,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c58ab40b-544e-45bf-af59-5755223a8ac6.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": 0.0,
@@ -7571,7 +7740,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/82bf33a6-11e7-4136-8c94-f66c46967e26.pdf",
    "source": "bse",
    "reaction_day": "2026-12-02",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-02",
     "move_pct": -1.46,
@@ -7599,7 +7768,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/51a3be29-d00d-49b8-bcef-79293eb0f702.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -1.03,
@@ -7627,7 +7796,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6d68c58f-64c1-418f-9981-6bf94b0d83e8.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": -2.15,
@@ -7655,7 +7824,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/78a7cc45-0737-4fbd-af9e-a304f0372aef.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": 0.96,
@@ -7683,7 +7852,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
    "source": "bse",
    "reaction_day": "2026-12-01",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-12-01",
     "move_pct": 0.48,
@@ -7711,7 +7880,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
    "source": "bse",
    "reaction_day": "2026-11-30",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.99,
@@ -7739,7 +7908,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/013c693a-9a46-4ddc-b8e1-81942de82260.pdf",
    "source": "bse",
    "reaction_day": "2026-11-30",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": -0.15,
@@ -7767,7 +7936,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/65da902c-a983-4348-82f8-5aa6299ed755.pdf",
    "source": "bse",
    "reaction_day": "2026-11-29",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": -0.68,
@@ -7795,7 +7964,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/77ce40ed-ccd4-4c59-b454-b8da22611a0e.pdf",
    "source": "bse",
    "reaction_day": "2026-11-29",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.62,
@@ -7823,7 +7992,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/23349fbc-6c60-4348-baf0-e49bcc65d293.pdf",
    "source": "bse",
    "reaction_day": "2026-11-28",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.89,
@@ -7851,7 +8020,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2309ded-112f-4e57-9d7b-b4634d79834a.pdf",
    "source": "bse",
    "reaction_day": "2026-11-28",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-30",
     "move_pct": 1.99,
@@ -7879,7 +8048,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2343e196-9963-436b-a08b-1c8e0fcfac79.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -1.65,
@@ -7907,7 +8076,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0a988239-92e5-4001-b603-0ec1001b7add.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": 1.94,
@@ -7935,7 +8104,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aadf8dbb-e076-4ad2-8073-ac32514666fa.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": 3.3,
@@ -7963,7 +8132,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0a1640da-29a5-4bac-b022-ae8eed61042c.pdf",
    "source": "bse",
    "reaction_day": "2026-11-27",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-27",
     "move_pct": -0.41,
@@ -7991,7 +8160,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f08bb53a-9d0a-45fd-8b22-4229350d4720.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -1.72,
@@ -8019,7 +8188,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.0,
@@ -8047,7 +8216,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/29a62fe4-3921-46e1-a81e-5d9129f76c94.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -1.72,
@@ -8075,7 +8244,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/382a5cb7-2a3d-42ad-bb0e-ba1f7fa27e96.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.96,
@@ -8103,7 +8272,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/59854c76-de00-4260-845d-4dec60857bab.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.98,
@@ -8131,7 +8300,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fbd3b5bc-27f4-4acb-bca2-3b1ea57f0d9b.pdf",
    "source": "bse",
    "reaction_day": "2026-11-26",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-26",
     "move_pct": -2.0,
@@ -8159,7 +8328,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f8212d38-80c0-434c-993a-a5a7a13c84d4.pdf",
    "source": "bse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 3.27,
@@ -8187,7 +8356,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1b269ef-0a37-47bc-854a-aff99e44b066.pdf",
    "source": "bse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.36,
@@ -8215,7 +8384,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/18713bc5-f911-4144-abba-ce951a62052b.pdf",
    "source": "bse",
    "reaction_day": "2026-11-25",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.37,
@@ -8243,7 +8412,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf",
    "source": "bse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": 1.58,
@@ -8271,7 +8440,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/990083cd-3c00-47eb-8ffc-d8eb40c3322c.pdf",
    "source": "bse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -0.52,
@@ -8299,7 +8468,7 @@
    "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1dc4b1bc-18f7-4aad-a61a-6fc2bf9dc0ec.pdf",
    "source": "bse",
    "reaction_day": "2026-11-24",
-   "last_bar": "2026-12-22",
+   "last_bar": "2026-12-23",
    "reaction": {
     "date": "2026-11-25",
     "move_pct": -0.69,
@@ -8320,12 +8489,6 @@
    "kind": "filing",
    "id": "730df9b5-c7c4-4a01-830e-d30c7f1917cc",
    "text": "M&A: Acquisition of further stake in L&T-MHI Power Boilers Private Limited and L&T-MHI Power Turbine Generators Private Limited."
-  },
-  {
-   "symbol": "DEEPAKNTR",
-   "date": "2026-12-22",
-   "kind": "price",
-   "text": "−3.0%"
   },
   {
    "symbol": "BAJFINANCE",
@@ -8838,9 +9001,17 @@
    "symbol": "RELIANCE",
    "date": "2026-12-22",
    "move_pct": -0.04,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 0.34,
    "vol_ratio": 0.52
+  },
+  {
+   "symbol": "RELIANCE",
+   "date": "2026-12-23",
+   "move_pct": 0.0,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.24,
+   "vol_ratio": 0.39
   },
   {
    "symbol": "HDFCBANK",
@@ -8998,9 +9169,17 @@
    "symbol": "HDFCBANK",
    "date": "2026-12-22",
    "move_pct": -0.43,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.05,
    "vol_ratio": 0.68
+  },
+  {
+   "symbol": "HDFCBANK",
+   "date": "2026-12-23",
+   "move_pct": 0.03,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.2,
+   "vol_ratio": 0.67
   },
   {
    "symbol": "TCS",
@@ -9158,9 +9337,17 @@
    "symbol": "TCS",
    "date": "2026-12-22",
    "move_pct": 0.77,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 1.15,
    "vol_ratio": 0.45
+  },
+  {
+   "symbol": "TCS",
+   "date": "2026-12-23",
+   "move_pct": -1.3,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.54,
+   "vol_ratio": 0.59
   },
   {
    "symbol": "BHARTIARTL",
@@ -9318,9 +9505,17 @@
    "symbol": "BHARTIARTL",
    "date": "2026-12-22",
    "move_pct": -1.33,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.95,
    "vol_ratio": 1.16
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "date": "2026-12-23",
+   "move_pct": 0.0,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.24,
+   "vol_ratio": 0.8
   },
   {
    "symbol": "ITC",
@@ -9478,9 +9673,17 @@
    "symbol": "ITC",
    "date": "2026-12-22",
    "move_pct": 0.3,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 0.68,
    "vol_ratio": 0.47
+  },
+  {
+   "symbol": "ITC",
+   "date": "2026-12-23",
+   "move_pct": 0.66,
+   "nifty_pct": 0.24,
+   "excess_pct": 0.42,
+   "vol_ratio": 0.72
   },
   {
    "symbol": "LT",
@@ -9638,9 +9841,17 @@
    "symbol": "LT",
    "date": "2026-12-22",
    "move_pct": -0.72,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.34,
    "vol_ratio": 0.9
+  },
+  {
+   "symbol": "LT",
+   "date": "2026-12-23",
+   "move_pct": 0.62,
+   "nifty_pct": 0.24,
+   "excess_pct": 0.38,
+   "vol_ratio": 0.65
   },
   {
    "symbol": "SUNPHARMA",
@@ -9798,9 +10009,17 @@
    "symbol": "SUNPHARMA",
    "date": "2026-12-22",
    "move_pct": -0.46,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.08,
    "vol_ratio": 0.64
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "date": "2026-12-23",
+   "move_pct": 0.19,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.05,
+   "vol_ratio": 0.59
   },
   {
    "symbol": "MARUTI",
@@ -9958,9 +10177,17 @@
    "symbol": "MARUTI",
    "date": "2026-12-22",
    "move_pct": -0.1,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 0.28,
    "vol_ratio": 0.67
+  },
+  {
+   "symbol": "MARUTI",
+   "date": "2026-12-23",
+   "move_pct": -1.28,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.52,
+   "vol_ratio": 1.32
   },
   {
    "symbol": "BAJFINANCE",
@@ -10118,9 +10345,17 @@
    "symbol": "BAJFINANCE",
    "date": "2026-12-22",
    "move_pct": -1.59,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -1.21,
    "vol_ratio": 0.53
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "date": "2026-12-23",
+   "move_pct": 1.81,
+   "nifty_pct": 0.24,
+   "excess_pct": 1.57,
+   "vol_ratio": 0.57
   },
   {
    "symbol": "ASIANPAINT",
@@ -10278,9 +10513,17 @@
    "symbol": "ASIANPAINT",
    "date": "2026-12-22",
    "move_pct": -2.55,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -2.17,
    "vol_ratio": 0.61
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "date": "2026-12-23",
+   "move_pct": 1.21,
+   "nifty_pct": 0.24,
+   "excess_pct": 0.97,
+   "vol_ratio": 1.65
   },
   {
    "symbol": "TRENT",
@@ -10438,9 +10681,17 @@
    "symbol": "TRENT",
    "date": "2026-12-22",
    "move_pct": -0.3,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 0.08,
    "vol_ratio": 0.53
+  },
+  {
+   "symbol": "TRENT",
+   "date": "2026-12-23",
+   "move_pct": -0.67,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.91,
+   "vol_ratio": 0.47
   },
   {
    "symbol": "ETERNAL",
@@ -10598,9 +10849,17 @@
    "symbol": "ETERNAL",
    "date": "2026-12-22",
    "move_pct": -0.86,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.48,
    "vol_ratio": 1.29
+  },
+  {
+   "symbol": "ETERNAL",
+   "date": "2026-12-23",
+   "move_pct": 3.15,
+   "nifty_pct": 0.24,
+   "excess_pct": 2.91,
+   "vol_ratio": 0.86
   },
   {
    "symbol": "DIXON",
@@ -10758,9 +11017,17 @@
    "symbol": "DIXON",
    "date": "2026-12-22",
    "move_pct": -1.06,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.68,
    "vol_ratio": 0.51
+  },
+  {
+   "symbol": "DIXON",
+   "date": "2026-12-23",
+   "move_pct": -1.47,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.71,
+   "vol_ratio": 1.18
   },
   {
    "symbol": "PERSISTENT",
@@ -10918,9 +11185,17 @@
    "symbol": "PERSISTENT",
    "date": "2026-12-22",
    "move_pct": -0.08,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": 0.3,
    "vol_ratio": 0.55
+  },
+  {
+   "symbol": "PERSISTENT",
+   "date": "2026-12-23",
+   "move_pct": -1.5,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.74,
+   "vol_ratio": 0.44
   },
   {
    "symbol": "POLYCAB",
@@ -11078,9 +11353,17 @@
    "symbol": "POLYCAB",
    "date": "2026-12-22",
    "move_pct": -1.22,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.84,
    "vol_ratio": 0.82
+  },
+  {
+   "symbol": "POLYCAB",
+   "date": "2026-12-23",
+   "move_pct": -1.59,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.83,
+   "vol_ratio": 0.87
   },
   {
    "symbol": "TATAPOWER",
@@ -11238,9 +11521,17 @@
    "symbol": "TATAPOWER",
    "date": "2026-12-22",
    "move_pct": -0.55,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.17,
    "vol_ratio": 0.59
+  },
+  {
+   "symbol": "TATAPOWER",
+   "date": "2026-12-23",
+   "move_pct": -1.15,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.39,
+   "vol_ratio": 0.56
   },
   {
    "symbol": "IRCTC",
@@ -11398,9 +11689,17 @@
    "symbol": "IRCTC",
    "date": "2026-12-22",
    "move_pct": -0.91,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.53,
    "vol_ratio": 0.95
+  },
+  {
+   "symbol": "IRCTC",
+   "date": "2026-12-23",
+   "move_pct": 0.28,
+   "nifty_pct": 0.24,
+   "excess_pct": 0.04,
+   "vol_ratio": 0.77
   },
   {
    "symbol": "CDSL",
@@ -11558,9 +11857,17 @@
    "symbol": "CDSL",
    "date": "2026-12-22",
    "move_pct": -1.45,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -1.07,
    "vol_ratio": 0.56
+  },
+  {
+   "symbol": "CDSL",
+   "date": "2026-12-23",
+   "move_pct": -0.24,
+   "nifty_pct": 0.24,
+   "excess_pct": -0.48,
+   "vol_ratio": 0.39
   },
   {
    "symbol": "KPITTECH",
@@ -11718,9 +12025,17 @@
    "symbol": "KPITTECH",
    "date": "2026-12-22",
    "move_pct": -0.47,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -0.09,
    "vol_ratio": 0.53
+  },
+  {
+   "symbol": "KPITTECH",
+   "date": "2026-12-23",
+   "move_pct": -1.13,
+   "nifty_pct": 0.24,
+   "excess_pct": -1.37,
+   "vol_ratio": 0.34
   },
   {
    "symbol": "DEEPAKNTR",
@@ -11878,9 +12193,17 @@
    "symbol": "DEEPAKNTR",
    "date": "2026-12-22",
    "move_pct": -3.0,
-   "nifty_pct": null,
-   "excess_pct": null,
+   "nifty_pct": -0.38,
+   "excess_pct": -2.62,
    "vol_ratio": 0.82
+  },
+  {
+   "symbol": "DEEPAKNTR",
+   "date": "2026-12-23",
+   "move_pct": 1.45,
+   "nifty_pct": 0.24,
+   "excess_pct": 1.21,
+   "vol_ratio": 0.7
   }
  ],
  "failed": []
