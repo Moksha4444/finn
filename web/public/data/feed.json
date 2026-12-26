@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:48+05:30",
+ "generated_at": "2026-12-26T23:33+05:30",
  "window": [
   "2026-11-26",
   "2026-12-26"
@@ -5332,6 +5332,28 @@
    "reason": "results · +0.2% vs Nifty",
    "boosted": false,
    "collapsed": false
+  },
+  {
+   "id": "e033730b-e6d1-4430-a09a-0823a2525961",
+   "symbol": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Ltd",
+   "filed": "2026-12-26T20:28",
+   "subject": "Closure of Trading Window",
+   "headline": "Closure of Trading Window",
+   "note": null,
+   "category": "unclassified",
+   "tier": "P3",
+   "classified_by": "rule",
+   "classify_error": null,
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/27fed3bf-a7f1-4c6c-885e-f2c0abc7e7ab.pdf",
+   "source": "bse",
+   "reaction_day": "2026-12-27",
+   "last_bar": "2026-12-24",
+   "reaction": null,
+   "score": 100,
+   "reason": "unclassified · Reaction pending",
+   "boosted": false,
+   "collapsed": true
   },
   {
    "id": "ae6a07a7-73d6-4151-b549-e2a1e29b3d76",
